@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27",
+  "items": [
+    {
+      "id": "ca_20261227_1",
+      "title": "National Space Day — Chandrayaan-3 Legacy",
+      "summary": "23 August marks India's National Space Day commemorating Vikram Lander's touch down near the lunar south pole.",
+      "category": "Science",
+      "eventDate": "2026-08-23",
+      "source": "ISRO / PIB India",
+      "language": "English",
+      "examTip": "Very important for SSC, RRB NTPC & UPSC Prelims."
+    },
+    {
+      "id": "ca_20261227_2",
+      "title": "UPI डिजिटल भुगतान का वैश्विक विस्तार",
+      "summary": "NPCI द्वारा संचालित UPI अब कई अंतरराष्ट्रीय साझेदार देशों में त्वरित मोबाइल पेमेंट की सुविधा दे रहा है।",
+      "category": "Economy",
+      "eventDate": "2026-12-20",
+      "source": "RBI / NPCI",
+      "language": "Hindi",
+      "examTip": "IBPS PO, SBI Clerk और Banking Awareness में बार-बार पूछा जाता है।"
+    },
+    {
+      "id": "ca_20261227_3",
+      "title": "राष्ट्रीय मतदाता दिवस — 25 जनवरी",
+      "summary": "25 जनवरी 1950 को भारत के निर्वाचन आयोग (अनुच्छेद 324) की स्थापना हुई थी।",
+      "category": "National",
+      "eventDate": "2026-01-25",
+      "source": "Election Commission of India",
+      "language": "Hindi",
+      "examTip": "SSC, Bihar/UP Police & Defence परीक्षाओं का महत्वपूर्ण प्रश्न।"
+    }
+  ]
+}
