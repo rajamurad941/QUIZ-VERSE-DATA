@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27",
+  "notes": [
+    {
+      "id": "note_20261227_1",
+      "title": "Top Constitutional Articles for Govt Exams",
+      "subject": "Polity",
+      "type": "One-Liner",
+      "language": "English",
+      "content": "• Art 14: Equality before Law\n• Art 17: Abolition of Untouchability\n• Art 21: Life & Personal Liberty\n• Art 32: Constitutional Remedies\n• Art 108: Joint Sitting of Parliament\n• Art 324: Election Commission\n• Art 368: Amendment Procedure"
+    },
+    {
+      "id": "note_20261227_2",
+      "title": "SSC Maths — Speed, Distance & Time Formulas",
+      "subject": "Maths",
+      "type": "Formula",
+      "language": "English",
+      "content": "• km/h → m/s: × 5/18\n• m/s → km/h: × 18/5\n• Average Speed (equal distance): 2ab / (a + b)\n• Percentage Change: (Difference / Original) × 100"
+    },
+    {
+      "id": "note_20261227_3",
+      "title": "सामान्य विज्ञान — प्रमुख विटामिन और रोग",
+      "subject": "Biology",
+      "type": "Trick",
+      "language": "Hindi",
+      "content": "• A (रेटिनॉल) → रतौंधी\n• B1 (थायमिन) → बेरी-बेरी\n• C (एस्कॉर्बिक एसिड) → स्कर्वी\n• D (कैल्सीफेरॉल) → रिकेट्स\n• K (फिलोक्विनोन) → रक्त का थक्का न जमना"
+    }
+  ]
+}
