@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27",
+  "questions": [
+    {
+      "id": "ca_hi_20261227_1",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Daily CA • 2026",
+      "question": "भारत में 'राष्ट्रीय अंतरिक्ष दिवस' हर वर्ष किस तारीख को मनाया जाता है?",
+      "options": ["15 अगस्त", "23 अगस्त", "2 अक्टूबर", "25 जनवरी"],
+      "correctIndex": 1,
+      "explanation": "23 अगस्त 2023 को चंद्रयान-3 के चंद्रमा के दक्षिणी ध्रुव पर सफल लैंडिंग की स्मृति में राष्ट्रीय अंतरिक्ष दिवस मनाया जाता है।"
+    },
+    {
+      "id": "upsc_en_20261227_1",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims PYQ",
+      "question": "Which Writ is issued by a higher court to a lower court to prevent it from exceeding its jurisdiction?",
+      "options": ["Mandamus", "Prohibition", "Habeas Corpus", "Quo Warranto"],
+      "correctIndex": 1,
+      "explanation": "Prohibition ('to forbid') stops a lower court or tribunal from proceeding in a case beyond its jurisdiction."
+    },
+    {
+      "id": "upsc_hi_20261227_1",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims PYQ",
+      "question": "संविधान के किस अनुच्छेद के अंतर्गत उच्चतम न्यायालय को रिट (Writ) जारी करने का अधिकार है?",
+      "options": ["अनुच्छेद 14", "अनुच्छेद 21", "अनुच्छेद 32", "अनुच्छेद 226"],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 32 सर्वोच्च न्यायालय को 5 प्रकार की रिट जारी करने की शक्ति देता है; उच्च न्यायालय अनुच्छेद 226 के तहत रिट जारी करता है।"
+    },
+    {
+      "id": "ssc_hi_20261227_1",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL / CHSL",
+      "question": "भारतीय संविधान के किस अनुच्छेद द्वारा अस्पृश्यता (Untouchability) का अंत किया गया है?",
+      "options": ["अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18"],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 17 अस्पृश्यता का उन्मूलन करता है और किसी भी रूप में इसका आचरण दंडनीय अपराध है।"
+    },
+    {
+      "id": "ssc_en_20261227_1",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "SSC CGL PYQ",
+      "question": "What is the average speed of a car that travels equal distances at 40 km/h and 60 km/h?",
+      "options": ["45 km/h", "48 km/h", "50 km/h", "52 km/h"],
+      "correctIndex": 1,
+      "explanation": "For equal distances, Average Speed = 2ab / (a + b) = (2 × 40 × 60) / 100 = 48 km/h."
+    },
+    {
+      "id": "bank_en_20261227_1",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "IBPS / SBI PO",
+      "question": "What is the 5th character in every 11-character Indian Financial System Code (IFSC)?",
+      "options": ["Letter A", "Digit 0", "Digit 1", "Bank initial"],
+      "correctIndex": 1,
+      "explanation": "In IFSC, the first 4 letters identify the bank, the 5th character is always '0' (reserved for future use), and the last 6 identify the branch."
+    },
+    {
+      "id": "bank_hi_20261227_1",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "IBPS / RBI",
+      "question": "वह दर जिस पर RBI वाणिज्यिक बैंकों से अतिरिक्त नकदी लेता है, क्या कहलाती है?",
+      "options": ["रेपो रेट", "रिवर्स रेपो रेट", "बैंक रेट", "CRR"],
+      "correctIndex": 1,
+      "explanation": "रिवर्स रेपो रेट (Reverse Repo Rate) वह ब्याज दर है जिस पर RBI बैंकों से अल्पकालिक तरलता अवशोषित करता है।"
+    },
+    {
+      "id": "rrb_hi_20261227_1",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "RRB NTPC PYQ",
+      "question": "अंतर्राष्ट्रीय मानक प्रणाली (SI) में कार्य (Work) और ऊर्जा का मात्रक क्या है?",
+      "options": ["न्यूटन", "जूल (Joule)", "वाट", "पास्कल"],
+      "correctIndex": 1,
+      "explanation": "कार्य और ऊर्जा दोनों का SI मात्रक जूल (J) है। बल का मात्रक न्यूटन और शक्ति का मात्रक वाट है।"
+    },
+    {
+      "id": "rrb_en_20261227_1",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "RRB Group D PYQ",
+      "question": "Which organelle is known as the 'Powerhouse of the Cell'?",
+      "options": ["Ribosome", "Golgi Body", "Mitochondria", "Lysosome"],
+      "correctIndex": 2,
+      "explanation": "Mitochondria generate ATP (energy currency of the cell) through cellular respiration."
+    },
+    {
+      "id": "def_hi_20261227_1",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "Police / Defence PYQ",
+      "question": "भारत में तीनों सेनाओं (थल, वायु और नौसेना) का सर्वोच्च सेनापति कौन होता है?",
+      "options": ["प्रधानमंत्री", "रक्षा मंत्री", "भारत के राष्ट्रपति", "चीफ ऑफ डिफेंस स्टाफ"],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 53(2) के अनुसार भारत के राष्ट्रपति देश की तीनों सशस्त्र सेनाओं के सर्वोच्च कमांडर होते हैं।"
+    },
+    {
+      "id": "def_en_20261227_1",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "NDA / CDS PYQ",
+      "question": "Where is the headquarters of the Indian Military Academy (IMA) located?",
+      "options": ["Pune", "Dehradun", "Wellington", "Secunderabad"],
+      "correctIndex": 1,
+      "explanation": "The Indian Military Academy (established 1932) is located in Dehradun, Uttarakhand."
+    },
+    {
+      "id": "psc_hi_20261227_1",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "BPSC / UPPSC PYQ",
+      "question": "भारत के किस राज्य की तटरेखा (Coastline) सबसे लंबी है?",
+      "options": ["महाराष्ट्र", "तमिलनाडु", "गुजरात", "आंध्र प्रदेश"],
+      "correctIndex": 2,
+      "explanation": "गुजरात की तटरेखा भारत के सभी राज्यों में सबसे लंबी (~1,600 किमी) है।"
+    },
+    {
+      "id": "ssc_mr_20261227_1",
+      "category": "ssc",
+      "language": "Marathi",
+      "difficulty": "Easy",
+      "examTag": "SSC / MPSC",
+      "question": "भारतीय संविधानाच्या कोणत्या कलमाने अस्पृश्यता नष्ट केली आहे?",
+      "options": ["कलम 14", "कलम 15", "कलम 17", "कलम 19"],
+      "correctIndex": 2,
+      "explanation": "कलम 17 नुसार अस्पृश्यता कायद्याने नष्ट करण्यात आली आहे आणि तिचे पालन करणे गुन्हा आहे."
+    }
+  ]
+}
