@@ -9,7 +9,12 @@
       "difficulty": "Medium",
       "examTag": "Daily CA • 2026",
       "question": "भारत में 'राष्ट्रीय अंतरिक्ष दिवस' हर वर्ष किस तारीख को मनाया जाता है?",
-      "options": ["15 अगस्त", "23 अगस्त", "2 अक्टूबर", "25 जनवरी"],
+      "options": [
+        "15 अगस्त",
+        "23 अगस्त",
+        "2 अक्टूबर",
+        "25 जनवरी"
+      ],
       "correctIndex": 1,
       "explanation": "23 अगस्त 2023 को चंद्रयान-3 के चंद्रमा के दक्षिणी ध्रुव पर सफल लैंडिंग की स्मृति में राष्ट्रीय अंतरिक्ष दिवस मनाया जाता है।"
     },
@@ -20,7 +25,12 @@
       "difficulty": "Hard",
       "examTag": "UPSC Prelims PYQ",
       "question": "Which Writ is issued by a higher court to a lower court to prevent it from exceeding its jurisdiction?",
-      "options": ["Mandamus", "Prohibition", "Habeas Corpus", "Quo Warranto"],
+      "options": [
+        "Mandamus",
+        "Prohibition",
+        "Habeas Corpus",
+        "Quo Warranto"
+      ],
       "correctIndex": 1,
       "explanation": "Prohibition ('to forbid') stops a lower court or tribunal from proceeding in a case beyond its jurisdiction."
     },
@@ -31,7 +41,12 @@
       "difficulty": "Hard",
       "examTag": "UPSC Prelims PYQ",
       "question": "संविधान के किस अनुच्छेद के अंतर्गत उच्चतम न्यायालय को रिट (Writ) जारी करने का अधिकार है?",
-      "options": ["अनुच्छेद 14", "अनुच्छेद 21", "अनुच्छेद 32", "अनुच्छेद 226"],
+      "options": [
+        "अनुच्छेद 14",
+        "अनुच्छेद 21",
+        "अनुच्छेद 32",
+        "अनुच्छेद 226"
+      ],
       "correctIndex": 2,
       "explanation": "अनुच्छेद 32 सर्वोच्च न्यायालय को 5 प्रकार की रिट जारी करने की शक्ति देता है; उच्च न्यायालय अनुच्छेद 226 के तहत रिट जारी करता है।"
     },
@@ -42,7 +57,12 @@
       "difficulty": "Easy",
       "examTag": "SSC CGL / CHSL",
       "question": "भारतीय संविधान के किस अनुच्छेद द्वारा अस्पृश्यता (Untouchability) का अंत किया गया है?",
-      "options": ["अनुच्छेद 15", "अनुच्छेद 16", "अनुच्छेद 17", "अनुच्छेद 18"],
+      "options": [
+        "अनुच्छेद 15",
+        "अनुच्छेद 16",
+        "अनुच्छेद 17",
+        "अनुच्छेद 18"
+      ],
       "correctIndex": 2,
       "explanation": "अनुच्छेद 17 अस्पृश्यता का उन्मूलन करता है और किसी भी रूप में इसका आचरण दंडनीय अपराध है।"
     },
@@ -53,7 +73,12 @@
       "difficulty": "Medium",
       "examTag": "SSC CGL PYQ",
       "question": "What is the average speed of a car that travels equal distances at 40 km/h and 60 km/h?",
-      "options": ["45 km/h", "48 km/h", "50 km/h", "52 km/h"],
+      "options": [
+        "45 km/h",
+        "48 km/h",
+        "50 km/h",
+        "52 km/h"
+      ],
       "correctIndex": 1,
       "explanation": "For equal distances, Average Speed = 2ab / (a + b) = (2 × 40 × 60) / 100 = 48 km/h."
     },
@@ -64,7 +89,12 @@
       "difficulty": "Easy",
       "examTag": "IBPS / SBI PO",
       "question": "What is the 5th character in every 11-character Indian Financial System Code (IFSC)?",
-      "options": ["Letter A", "Digit 0", "Digit 1", "Bank initial"],
+      "options": [
+        "Letter A",
+        "Digit 0",
+        "Digit 1",
+        "Bank initial"
+      ],
       "correctIndex": 1,
       "explanation": "In IFSC, the first 4 letters identify the bank, the 5th character is always '0' (reserved for future use), and the last 6 identify the branch."
     },
@@ -75,7 +105,12 @@
       "difficulty": "Medium",
       "examTag": "IBPS / RBI",
       "question": "वह दर जिस पर RBI वाणिज्यिक बैंकों से अतिरिक्त नकदी लेता है, क्या कहलाती है?",
-      "options": ["रेपो रेट", "रिवर्स रेपो रेट", "बैंक रेट", "CRR"],
+      "options": [
+        "रेपो रेट",
+        "रिवर्स रेपो रेट",
+        "बैंक रेट",
+        "CRR"
+      ],
       "correctIndex": 1,
       "explanation": "रिवर्स रेपो रेट (Reverse Repo Rate) वह ब्याज दर है जिस पर RBI बैंकों से अल्पकालिक तरलता अवशोषित करता है।"
     },
@@ -86,7 +121,12 @@
       "difficulty": "Easy",
       "examTag": "RRB NTPC PYQ",
       "question": "अंतर्राष्ट्रीय मानक प्रणाली (SI) में कार्य (Work) और ऊर्जा का मात्रक क्या है?",
-      "options": ["न्यूटन", "जूल (Joule)", "वाट", "पास्कल"],
+      "options": [
+        "न्यूटन",
+        "जूल (Joule)",
+        "वाट",
+        "पास्कल"
+      ],
       "correctIndex": 1,
       "explanation": "कार्य और ऊर्जा दोनों का SI मात्रक जूल (J) है। बल का मात्रक न्यूटन और शक्ति का मात्रक वाट है।"
     },
@@ -97,7 +137,12 @@
       "difficulty": "Medium",
       "examTag": "RRB Group D PYQ",
       "question": "Which organelle is known as the 'Powerhouse of the Cell'?",
-      "options": ["Ribosome", "Golgi Body", "Mitochondria", "Lysosome"],
+      "options": [
+        "Ribosome",
+        "Golgi Body",
+        "Mitochondria",
+        "Lysosome"
+      ],
       "correctIndex": 2,
       "explanation": "Mitochondria generate ATP (energy currency of the cell) through cellular respiration."
     },
@@ -108,7 +153,12 @@
       "difficulty": "Easy",
       "examTag": "Police / Defence PYQ",
       "question": "भारत में तीनों सेनाओं (थल, वायु और नौसेना) का सर्वोच्च सेनापति कौन होता है?",
-      "options": ["प्रधानमंत्री", "रक्षा मंत्री", "भारत के राष्ट्रपति", "चीफ ऑफ डिफेंस स्टाफ"],
+      "options": [
+        "प्रधानमंत्री",
+        "रक्षा मंत्री",
+        "भारत के राष्ट्रपति",
+        "चीफ ऑफ डिफेंस स्टाफ"
+      ],
       "correctIndex": 2,
       "explanation": "अनुच्छेद 53(2) के अनुसार भारत के राष्ट्रपति देश की तीनों सशस्त्र सेनाओं के सर्वोच्च कमांडर होते हैं।"
     },
@@ -119,7 +169,12 @@
       "difficulty": "Medium",
       "examTag": "NDA / CDS PYQ",
       "question": "Where is the headquarters of the Indian Military Academy (IMA) located?",
-      "options": ["Pune", "Dehradun", "Wellington", "Secunderabad"],
+      "options": [
+        "Pune",
+        "Dehradun",
+        "Wellington",
+        "Secunderabad"
+      ],
       "correctIndex": 1,
       "explanation": "The Indian Military Academy (established 1932) is located in Dehradun, Uttarakhand."
     },
@@ -130,7 +185,12 @@
       "difficulty": "Medium",
       "examTag": "BPSC / UPPSC PYQ",
       "question": "भारत के किस राज्य की तटरेखा (Coastline) सबसे लंबी है?",
-      "options": ["महाराष्ट्र", "तमिलनाडु", "गुजरात", "आंध्र प्रदेश"],
+      "options": [
+        "महाराष्ट्र",
+        "तमिलनाडु",
+        "गुजरात",
+        "आंध्र प्रदेश"
+      ],
       "correctIndex": 2,
       "explanation": "गुजरात की तटरेखा भारत के सभी राज्यों में सबसे लंबी (~1,600 किमी) है।"
     },
@@ -141,9 +201,350 @@
       "difficulty": "Easy",
       "examTag": "SSC / MPSC",
       "question": "भारतीय संविधानाच्या कोणत्या कलमाने अस्पृश्यता नष्ट केली आहे?",
-      "options": ["कलम 14", "कलम 15", "कलम 17", "कलम 19"],
+      "options": [
+        "कलम 14",
+        "कलम 15",
+        "कलम 17",
+        "कलम 19"
+      ],
       "correctIndex": 2,
       "explanation": "कलम 17 नुसार अस्पृश्यता कायद्याने नष्ट करण्यात आली आहे आणि तिचे पालन करणे गुन्हा आहे."
+    },
+    {
+      "id": "upsc_hi_20261227_2",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "UPSC Prelims",
+      "question": "भारतीय संविधान में मौलिक कर्तव्य किस भाग में दिए गए हैं?",
+      "options": [
+        "भाग III",
+        "भाग IV",
+        "भाग IVA",
+        "भाग V"
+      ],
+      "correctIndex": 2,
+      "explanation": "मौलिक कर्तव्य संविधान के भाग IVA (अनुच्छेद 51A) में हैं। ये 42वें संशोधन अधिनियम, 1976 द्वारा जोड़े गए थे।"
+    },
+    {
+      "id": "upsc_en_20261227_2",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "The anti-defection provisions are contained in which Schedule of the Indian Constitution?",
+      "options": [
+        "Eighth Schedule",
+        "Ninth Schedule",
+        "Tenth Schedule",
+        "Eleventh Schedule"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Tenth Schedule contains the anti-defection provisions. It was added by the 52nd Constitutional Amendment Act, 1985."
+    },
+    {
+      "id": "upsc_mr_20261227_1",
+      "category": "upsc",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims",
+      "question": "संसदेचे अधिवेशन चालू नसताना राष्ट्रपतींना अध्यादेश काढण्याचा अधिकार संविधानाच्या कोणत्या कलमाने दिला आहे?",
+      "options": [
+        "कलम 72",
+        "कलम 123",
+        "कलम 213",
+        "कलम 356"
+      ],
+      "correctIndex": 1,
+      "explanation": "कलम 123 राष्ट्रपतींना संसदेचे अधिवेशन चालू नसताना अध्यादेश काढण्याचा अधिकार देते. कलम 213 हाच अधिकार राज्यपालांना देते."
+    },
+    {
+      "id": "ssc_en_20261227_2",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL",
+      "question": "What is the SI unit of electric current?",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "correctIndex": 1,
+      "explanation": "The SI unit of electric current is the ampere (A). Volt measures potential difference, ohm resistance, and watt power."
+    },
+    {
+      "id": "ssc_mr_20261227_2",
+      "category": "ssc",
+      "language": "Marathi",
+      "difficulty": "Medium",
+      "examTag": "SSC CGL / CHSL",
+      "question": "₹8,000 मुद्दलावर वार्षिक 5% दराने 3 वर्षांचे सरळव्याज किती होईल?",
+      "options": [
+        "₹800",
+        "₹1,000",
+        "₹1,200",
+        "₹1,500"
+      ],
+      "correctIndex": 2,
+      "explanation": "सरळव्याज = मुद्दल × दर × काळ ÷ 100 = 8,000 × 5 × 3 ÷ 100 = ₹1,200."
+    },
+    {
+      "id": "ssc_hi_20261227_2",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "SSC CGL",
+      "question": "यदि x + 1/x = 5 है, तो x² + 1/x² का मान क्या होगा?",
+      "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "x² + 1/x² = (x + 1/x)² − 2 = 5² − 2 = 23."
+    },
+    {
+      "id": "bank_mr_20261227_1",
+      "category": "banking",
+      "language": "Marathi",
+      "difficulty": "Easy",
+      "examTag": "IBPS Clerk",
+      "question": "भारतीय रिझर्व्ह बँकेची (RBI) स्थापना कोणत्या वर्षी झाली?",
+      "options": [
+        "1930",
+        "1935",
+        "1947",
+        "1950"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारतीय रिझर्व्ह बँकेची स्थापना 1 एप्रिल 1935 रोजी RBI अधिनियम, 1934 अंतर्गत झाली."
+    },
+    {
+      "id": "bank_hi_20261227_2",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "IBPS PO",
+      "question": "नकद आरक्षित अनुपात (CRR) के अंतर्गत बैंक अपनी जमा राशि का एक हिस्सा कहाँ रखते हैं?",
+      "options": [
+        "SEBI के पास",
+        "RBI के पास नकद के रूप में",
+        "वित्त मंत्रालय के पास",
+        "अपने लॉकर में सोने के रूप में"
+      ],
+      "correctIndex": 1,
+      "explanation": "CRR के तहत अनुसूचित बैंकों को अपनी निवल मांग व सावधि देयताओं (NDTL) का निर्धारित प्रतिशत RBI के पास नकद शेष के रूप में रखना होता है।"
+    },
+    {
+      "id": "bank_en_20261227_2",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "IBPS PO / SBI PO",
+      "question": "Under Basel III norms in India, the Capital Conservation Buffer (CCB) is what percentage of a bank's risk-weighted assets?",
+      "options": [
+        "1.5%",
+        "2.0%",
+        "2.5%",
+        "3.5%"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Capital Conservation Buffer under Basel III is 2.5% of risk-weighted assets, maintained in Common Equity Tier 1 capital over and above the minimum capital requirement."
+    },
+    {
+      "id": "rrb_bn_20261227_1",
+      "category": "railways",
+      "language": "Bengali",
+      "difficulty": "Easy",
+      "examTag": "RRB NTPC",
+      "question": "ভারতে প্রথম যাত্রীবাহী ট্রেন মুম্বাই থেকে থানে পর্যন্ত কোন সালে চলেছিল?",
+      "options": [
+        "1843",
+        "1853",
+        "1863",
+        "1873"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভারতের প্রথম যাত্রীবাহী ট্রেন ১৬ এপ্রিল ১৮৫৩ সালে বোম্বাই (মুম্বাই) থেকে থানে পর্যন্ত চলেছিল।"
+    },
+    {
+      "id": "rrb_en_20261227_2",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "What is 'Kavach' in Indian Railways?",
+      "options": [
+        "A new type of passenger coach",
+        "An automatic train protection system",
+        "A freight booking app",
+        "A station redevelopment scheme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kavach is India's indigenous Automatic Train Protection (ATP) system, developed to prevent collisions by automatically applying brakes when needed."
+    },
+    {
+      "id": "rrb_hi_20261227_2",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "RRB NTPC",
+      "question": "भारत में ब्रॉड गेज रेलवे ट्रैक की चौड़ाई कितनी होती है?",
+      "options": [
+        "1,000 मिमी",
+        "1,435 मिमी",
+        "1,600 मिमी",
+        "1,676 मिमी"
+      ],
+      "correctIndex": 3,
+      "explanation": "भारतीय ब्रॉड गेज की चौड़ाई 1,676 मिमी (5 फुट 6 इंच) होती है। 1,435 मिमी मानक गेज है।"
+    },
+    {
+      "id": "psc_hi_20261227_2",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "BPSC / UPPSC",
+      "question": "बिहार दिवस हर वर्ष किस तारीख को मनाया जाता है?",
+      "options": [
+        "15 नवंबर",
+        "22 मार्च",
+        "26 जनवरी",
+        "1 अप्रैल"
+      ],
+      "correctIndex": 1,
+      "explanation": "बिहार दिवस 22 मार्च को मनाया जाता है, क्योंकि 22 मार्च 1912 को बिहार को बंगाल प्रेसीडेंसी से अलग कर बिहार व उड़ीसा प्रांत बनाया गया था।"
+    },
+    {
+      "id": "psc_ta_20261227_1",
+      "category": "state_psc",
+      "language": "Tamil",
+      "difficulty": "Medium",
+      "examTag": "TNPSC / State PSC",
+      "question": "தமிழ்நாட்டின் மாநில விலங்கு எது?",
+      "options": [
+        "வங்காளப் புலி",
+        "நீலகிரி வரையாடு",
+        "இந்திய யானை",
+        "கருப்பு மான்"
+      ],
+      "correctIndex": 1,
+      "explanation": "நீலகிரி வரையாடு (Nilgiri Tahr) தமிழ்நாட்டின் மாநில விலங்கு ஆகும்."
+    },
+    {
+      "id": "psc_en_20261227_1",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "BPSC / UPPSC",
+      "question": "Which was the first state in India to implement the Panchayati Raj system?",
+      "options": [
+        "Andhra Pradesh",
+        "Rajasthan",
+        "Gujarat",
+        "Karnataka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rajasthan was the first state to implement Panchayati Raj, inaugurated at Nagaur on 2 October 1959. Andhra Pradesh followed the same year."
+    },
+    {
+      "id": "def_en_20261227_2",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "NDA / CDS",
+      "question": "Indian Navy Day is celebrated every year on which date?",
+      "options": [
+        "15 January",
+        "8 October",
+        "4 December",
+        "16 December"
+      ],
+      "correctIndex": 2,
+      "explanation": "Indian Navy Day is celebrated on 4 December, commemorating Operation Trident during the 1971 war. 15 January is Army Day and 8 October is Air Force Day."
+    },
+    {
+      "id": "def_hi_20261227_2",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Police / NDA",
+      "question": "भारत का सर्वोच्च युद्धकालीन वीरता पुरस्कार कौन-सा है?",
+      "options": [
+        "अशोक चक्र",
+        "महावीर चक्र",
+        "परमवीर चक्र",
+        "कीर्ति चक्र"
+      ],
+      "correctIndex": 2,
+      "explanation": "परमवीर चक्र भारत का सर्वोच्च युद्धकालीन वीरता पुरस्कार है, जिसकी स्थापना 26 जनवरी 1950 को हुई थी। अशोक चक्र सर्वोच्च शांतिकालीन वीरता पुरस्कार है।"
+    },
+    {
+      "id": "def_mr_20261227_1",
+      "category": "defence",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "NDA / CDS",
+      "question": "राष्ट्रीय संरक्षण प्रबोधिनी (National Defence Academy) कुठे स्थित आहे?",
+      "options": [
+        "डेहराडून",
+        "खडकवासला, पुणे",
+        "चेन्नई",
+        "हैदराबाद"
+      ],
+      "correctIndex": 1,
+      "explanation": "राष्ट्रीय संरक्षण प्रबोधिनी (NDA) पुण्याजवळील खडकवासला येथे स्थित आहे. तिथे तिन्ही दलांच्या कॅडेट्सना एकत्र प्रशिक्षण दिले जाते."
+    },
+    {
+      "id": "ca_mr_20261227_1",
+      "category": "current_affairs",
+      "language": "Marathi",
+      "difficulty": "Easy",
+      "examTag": "Daily CA",
+      "question": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 एकूण किती मुलांना प्रदान करण्यात आला?",
+      "options": [
+        "16",
+        "20",
+        "22",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "26 डिसेंबर 2026 रोजी वीर बाल दिनानिमित्त राष्ट्रपती द्रौपदी मुर्मू यांनी 16 राज्ये व केंद्रशासित प्रदेशांतील 22 मुलांना प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान केला. (स्रोत: PIB India)"
+    },
+    {
+      "id": "ca_te_20261227_1",
+      "category": "current_affairs",
+      "language": "Telugu",
+      "difficulty": "Medium",
+      "examTag": "Daily CA",
+      "question": "'One Pensioner, One Portal' పథకం కోసం ఆమోదించిన మొత్తం వ్యయం ఎంత?",
+      "options": [
+        "₹53 కోట్లు",
+        "₹83 కోట్లు",
+        "₹103 కోట్లు",
+        "₹183 కోట్లు"
+      ],
+      "correctIndex": 1,
+      "explanation": "2026–27 నుండి 2030–31 వరకు అమలు చేయనున్న 'One Pensioner, One Portal' కేంద్ర రంగ పథకానికి ₹83 కోట్లు ఆమోదించారు. ఇది పెన్షన్ సేవలన్నింటినీ ఒకే డిజిటల్ వేదికపైకి తెస్తుంది. (మూలం: PIB India, 25 డిసెంబర్ 2026)"
+    },
+    {
+      "id": "ca_mr_20261227_2",
+      "category": "current_affairs",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "Daily CA",
+      "question": "एप्रिल–नोव्हेंबर 2026-27 या कालावधीत भारताची एकूण निर्यात किती झाली?",
+      "options": [
+        "US$ 559.69 अब्ज",
+        "US$ 645.07 अब्ज",
+        "US$ 862.8 अब्ज",
+        "US$ 79.48 अब्ज"
+      ],
+      "correctIndex": 1,
+      "explanation": "PIB च्या 27 डिसेंबर 2026 च्या माहितीनुसार एप्रिल–नोव्हेंबर 2026-27 मध्ये भारताची एकूण निर्यात US$ 645.07 अब्ज झाली, जी मागील वर्षाच्या याच कालावधीपेक्षा 15.26% जास्त आहे."
     }
   ]
 }

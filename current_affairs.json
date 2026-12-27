@@ -3,6 +3,56 @@
   "updatedAt": "2026-12-27",
   "items": [
     {
+      "id": "ca_20261227_4",
+      "title": "India's exports reach US$ 645.07 billion in April–November 2026-27",
+      "summary": "PIB's year-end review on 27 December 2026 said India's total exports reached US$ 645.07 billion during April–November FY 2026-27, registering 15.26% growth over the same period last year. Total exports in FY 2025-26 had reached a record US$ 862.8 billion, the fifth consecutive year of record exports.",
+      "category": "Economy",
+      "eventDate": "2026-12-27",
+      "source": "PIB India",
+      "language": "English",
+      "examTip": "Banking/UPSC: memorize US$ 645.07 billion (Apr–Nov 2026-27) and the record US$ 862.8 billion total exports in FY 2025-26."
+    },
+    {
+      "id": "ca_20261227_5",
+      "title": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 — 22 बच्चों को सम्मान",
+      "summary": "26 दिसंबर 2026 को वीर बाल दिवस पर राष्ट्रपति द्रौपदी मुर्मू ने नई दिल्ली के विज्ञान भवन में 16 राज्यों व केंद्रशासित प्रदेशों के 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किया। यह पुरस्कार वीरता, कला व संस्कृति, पर्यावरण, विज्ञान व प्रौद्योगिकी, समाज सेवा और खेल — छह क्षेत्रों में दिया जाता है।",
+      "category": "National",
+      "eventDate": "2026-12-26",
+      "source": "PIB India",
+      "language": "Hindi",
+      "examTip": "SSC/State PSC: वीर बाल दिवस 26 दिसंबर को मनाया जाता है; 2026 में PMRBP 22 बच्चों (16 राज्य/UT) को मिला।"
+    },
+    {
+      "id": "ca_20261227_6",
+      "title": "All-India Inter-University Wushu Championship at Rashtriya Raksha University",
+      "summary": "Rashtriya Raksha University is hosting the All-India Inter-University Wushu Championship (Men and Women) 2026–27 from 25 to 30 December 2026 under the Association of Indian Universities. The championship, inaugurated on 26 December, has brought together 1,601 athletes from 139 universities across 24 States and Union Territories, competing in Sanda and Taolu.",
+      "category": "Sports",
+      "eventDate": "2026-12-26",
+      "source": "PIB India",
+      "language": "English",
+      "examTip": "SSC/Police GK: host is Rashtriya Raksha University; 1,601 athletes, 139 universities, disciplines are Sanda and Taolu."
+    },
+    {
+      "id": "ca_20261227_7",
+      "title": "रेलवे सुरक्षा — Kavach 2,010 रूट किमी और 4,551 लोकोमोटिव पर चालू",
+      "summary": "रेल मंत्रालय की वर्षांत समीक्षा (26 दिसंबर 2026) के अनुसार Kavach स्वचालित ट्रेन सुरक्षा प्रणाली इस वर्ष 2,010 रूट किलोमीटर और 4,551 लोकोमोटिव पर चालू की गई। नवंबर 2026 तक परिणामकारी ट्रेन दुर्घटनाएँ घटकर 7 रह गईं।",
+      "category": "Science",
+      "eventDate": "2026-12-26",
+      "source": "PIB India / Ministry of Railways",
+      "language": "Hindi",
+      "examTip": "RRB NTPC: Kavach भारत की स्वदेशी Automatic Train Protection प्रणाली है; आंकड़े याद रखें — 2,010 RKm, 4,551 लोकोमोटिव।"
+    },
+    {
+      "id": "ca_20261227_8",
+      "title": "'One Pensioner, One Portal' — ₹83-crore scheme for unified pension services",
+      "summary": "On 25 December 2026, the government announced 'One Pensioner, One Portal', a ₹83-crore Central Sector Scheme for 2026–27 to 2030–31 to integrate pension services of Central Civil Ministries, Railways and Defence on one digital platform. Pensioners will get a unique user ID and single sign-on, with phased integration of 19 pension disbursing banks, PFMS, SPARSH and IPAS by March 2031.",
+      "category": "Schemes",
+      "eventDate": "2026-12-25",
+      "source": "PIB India",
+      "language": "English",
+      "examTip": "Banking/SSC: scheme outlay ₹83 crore, period 2026–27 to 2030–31, announced on Good Governance Day (25 December)."
+    },
+    {
       "id": "ca_20261227_1",
       "title": "National Space Day — Chandrayaan-3 Legacy",
       "summary": "23 August marks India's National Space Day commemorating Vikram Lander's touch down near the lunar south pole.",
