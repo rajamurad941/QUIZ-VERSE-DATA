@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "questions": [
     {
       "id": "ca_hi_20261227_1",
@@ -545,6 +545,342 @@
       ],
       "correctIndex": 1,
       "explanation": "PIB च्या 27 डिसेंबर 2026 च्या माहितीनुसार एप्रिल–नोव्हेंबर 2026-27 मध्ये भारताची एकूण निर्यात US$ 645.07 अब्ज झाली, जी मागील वर्षाच्या याच कालावधीपेक्षा 15.26% जास्त आहे."
+    },
+    {
+      "id": "upsc_hi_20261228_1",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "UPSC Prelims",
+      "question": "भारत की संविधान सभा के अध्यक्ष कौन थे?",
+      "options": [
+        "डॉ. राजेंद्र प्रसाद",
+        "डॉ. बी. आर. अंबेडकर",
+        "पंडित जवाहरलाल नेहरू",
+        "सरदार वल्लभभाई पटेल"
+      ],
+      "correctIndex": 0,
+      "explanation": "संविधान सभा के अध्यक्ष डॉ. राजेंद्र प्रसाद थे, जबकि डॉ. बी. आर. अंबेडकर प्रारूप समिति के अध्यक्ष थे।"
+    },
+    {
+      "id": "upsc_en_20261228_1",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "Under which Article of the Indian Constitution is the Finance Commission constituted?",
+      "options": [
+        "Article 280",
+        "Article 263",
+        "Article 312",
+        "Article 368"
+      ],
+      "correctIndex": 0,
+      "explanation": "Article 280 provides for a Finance Commission, constituted by the President every fifth year or earlier, to recommend distribution of tax revenues between the Union and the States."
+    },
+    {
+      "id": "upsc_mr_20261228_1",
+      "category": "upsc",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims",
+      "question": "कोणत्या घटनादुरुस्तीने लोकसभा व विधानसभेच्या निवडणुकीसाठी मतदानाचे वय 21 वर्षांवरून 18 वर्षे केले?",
+      "options": [
+        "52वी घटनादुरुस्ती",
+        "73वी घटनादुरुस्ती",
+        "61वी घटनादुरुस्ती",
+        "86वी घटनादुरुस्ती"
+      ],
+      "correctIndex": 2,
+      "explanation": "61व्या घटनादुरुस्तीने (1988) कलम 326 मध्ये बदल करून मतदानाचे किमान वय 21 वरून 18 वर्षे केले."
+    },
+    {
+      "id": "ssc_en_20261228_1",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL",
+      "question": "What is the chemical symbol of gold?",
+      "options": [
+        "Ag",
+        "Fe",
+        "Au",
+        "Pb"
+      ],
+      "correctIndex": 2,
+      "explanation": "The chemical symbol of gold is Au, from its Latin name Aurum; Ag is silver and Fe is iron."
+    },
+    {
+      "id": "ssc_mr_20261228_1",
+      "category": "ssc",
+      "language": "Marathi",
+      "difficulty": "Medium",
+      "examTag": "SSC CGL",
+      "question": "एका वस्तूची किंमत 20% वाढल्यानंतर ₹600 झाली. त्या वस्तूची मूळ किंमत किती होती?",
+      "options": [
+        "₹500",
+        "₹480",
+        "₹520",
+        "₹540"
+      ],
+      "correctIndex": 0,
+      "explanation": "मूळ किंमत = 600 × 100/120 = ₹500; ₹500 वर 20% वाढ म्हणजे ₹100 वाढून किंमत ₹600 होते."
+    },
+    {
+      "id": "ssc_hi_20261228_1",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "SSC CGL",
+      "question": "यदि A : B = 2 : 3 और B : C = 4 : 5 है, तो A : C क्या होगा?",
+      "options": [
+        "2 : 5",
+        "3 : 5",
+        "4 : 15",
+        "8 : 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "A : C = (2 × 4) : (3 × 5) = 8 : 15, क्योंकि B को दोनों अनुपातों में समान बनाया गया है।"
+    },
+    {
+      "id": "bank_mr_20261228_1",
+      "category": "banking",
+      "language": "Marathi",
+      "difficulty": "Easy",
+      "examTag": "IBPS PO",
+      "question": "भारतात बँक ठेवींवर विमा संरक्षण देणारी संस्था कोणती आहे?",
+      "options": [
+        "SEBI",
+        "IRDAI",
+        "DICGC",
+        "NABARD"
+      ],
+      "correctIndex": 2,
+      "explanation": "DICGC (ठेव विमा व पत हमी महामंडळ) प्रत्येक ठेवीदाराला प्रत्येक बँकेत ₹5 लाखांपर्यंत ठेव विमा संरक्षण देते."
+    },
+    {
+      "id": "bank_hi_20261228_1",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "IBPS PO",
+      "question": "भारत में बैंक चेक जारी होने की तारीख से कितने समय तक वैध रहता है?",
+      "options": [
+        "3 माह",
+        "1 माह",
+        "6 माह",
+        "12 माह"
+      ],
+      "correctIndex": 0,
+      "explanation": "RBI के निर्देशों के अनुसार चेक जारी होने की तारीख से 3 माह तक वैध रहता है; उसके बाद वह पुराना (stale) चेक माना जाता है।"
+    },
+    {
+      "id": "bank_en_20261228_1",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "IBPS PO",
+      "question": "What is the overall priority sector lending target for domestic scheduled commercial banks in India?",
+      "options": [
+        "32% of ANBC",
+        "36% of ANBC",
+        "40% of ANBC",
+        "45% of ANBC"
+      ],
+      "correctIndex": 2,
+      "explanation": "Domestic scheduled commercial banks must lend 40% of Adjusted Net Bank Credit (ANBC) to priority sectors such as agriculture, MSMEs and weaker sections, as per RBI directions."
+    },
+    {
+      "id": "rrb_hi_20261228_1",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "RRB NTPC",
+      "question": "भारतीय रेलवे का मुख्यालय (रेल भवन) किस शहर में स्थित है?",
+      "options": [
+        "मुंबई",
+        "नई दिल्ली",
+        "कोलकाता",
+        "चेन्नई"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारतीय रेलवे का मुख्यालय रेल भवन, नई दिल्ली में स्थित है, जहाँ से रेलवे बोर्ड पूरे नेटवर्क का संचालन करता है।"
+    },
+    {
+      "id": "rrb_en_20261228_1",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "Where is the headquarters of South Eastern Railway located?",
+      "options": [
+        "Bhubaneswar",
+        "Patna",
+        "Guwahati",
+        "Kolkata"
+      ],
+      "correctIndex": 3,
+      "explanation": "South Eastern Railway is headquartered at Garden Reach, Kolkata; Bhubaneswar is the headquarters of East Coast Railway."
+    },
+    {
+      "id": "rrb_gu_20261228_1",
+      "category": "railways",
+      "language": "Gujarati",
+      "difficulty": "Hard",
+      "examTag": "RRB NTPC",
+      "question": "ભારતીય રેલવેમાં 'WAP-7' શું દર્શાવે છે?",
+      "options": [
+        "ડીઝલ માલગાડી એન્જિન",
+        "બ્રોડ ગેજ AC પેસેન્જર ઇલેક્ટ્રિક લોકોમોટિવ",
+        "નેરો ગેજ ડીઝલ એન્જિન",
+        "મેટ્રો ટ્રેન"
+      ],
+      "correctIndex": 1,
+      "explanation": "WAP-7 એ બ્રોડ ગેજ (W) AC (A) પેસેન્જર (P) ઇલેક્ટ્રિક લોકોમોટિવ છે, જે મુખ્યત્વે પેસેન્જર ટ્રેનો ખેંચવા માટે વપરાય છે."
+    },
+    {
+      "id": "psc_mr_20261228_1",
+      "category": "state_psc",
+      "language": "Marathi",
+      "difficulty": "Easy",
+      "examTag": "MPSC",
+      "question": "महाराष्ट्र दिन दरवर्षी कोणत्या तारखेला साजरा केला जातो?",
+      "options": [
+        "1 मे",
+        "15 ऑगस्ट",
+        "26 जानेवारी",
+        "1 नोव्हेंबर"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 मे 1960 रोजी महाराष्ट्र राज्याची स्थापना झाली, म्हणून दरवर्षी 1 मे हा महाराष्ट्र दिन म्हणून साजरा केला जातो."
+    },
+    {
+      "id": "psc_kn_20261228_1",
+      "category": "state_psc",
+      "language": "Kannada",
+      "difficulty": "Medium",
+      "examTag": "KPSC",
+      "question": "ಕರ್ನಾಟಕದ ರಾಜ್ಯ ಪ್ರಾಣಿ ಯಾವುದು?",
+      "options": [
+        "ಹುಲಿ",
+        "ಸಿಂಹ",
+        "ಚಿರತೆ",
+        "ಭಾರತೀಯ ಆನೆ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ಕರ್ನಾಟಕದ ರಾಜ್ಯ ಪ್ರಾಣಿ ಭಾರತೀಯ ಆನೆ; ರಾಜ್ಯ ಪಕ್ಷಿ ನೀಲಕಂಠ ಮತ್ತು ರಾಜ್ಯ ಹೂವು ಕಮಲ."
+    },
+    {
+      "id": "psc_hi_20261228_1",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "UPPSC",
+      "question": "उत्तर प्रदेश से लोकसभा की कुल कितनी सीटें हैं?",
+      "options": [
+        "78",
+        "85",
+        "80",
+        "42"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तर प्रदेश से लोकसभा की 80 सीटें हैं, जो किसी भी राज्य से सबसे अधिक हैं; राज्यसभा में उत्तर प्रदेश की 31 सीटें हैं।"
+    },
+    {
+      "id": "def_en_20261228_1",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "NDA / CDS",
+      "question": "Indian Army Day is celebrated every year on which date?",
+      "options": [
+        "26 January",
+        "15 August",
+        "4 December",
+        "15 January"
+      ],
+      "correctIndex": 3,
+      "explanation": "Indian Army Day is celebrated on 15 January, marking the day in 1949 when Lt Gen K. M. Cariappa became the first Indian Commander-in-Chief of the Indian Army."
+    },
+    {
+      "id": "def_mr_20261228_1",
+      "category": "defence",
+      "language": "Marathi",
+      "difficulty": "Medium",
+      "examTag": "NDA / CDS",
+      "question": "'INS Arihant' हे काय आहे?",
+      "options": [
+        "विमानवाहू युद्धनौका",
+        "अणुऊर्जेवर चालणारी बॅलिस्टिक क्षेपणास्त्र पाणबुडी",
+        "क्षेपणास्त्र विनाशिका",
+        "गस्ती नौका"
+      ],
+      "correctIndex": 1,
+      "explanation": "INS Arihant ही भारताची पहिली स्वदेशी अणुऊर्जेवर चालणारी बॅलिस्टिक क्षेपणास्त्र पाणबुडी (SSBN) आहे."
+    },
+    {
+      "id": "def_ml_20261228_1",
+      "category": "defence",
+      "language": "Malayalam",
+      "difficulty": "Hard",
+      "examTag": "NDA / CDS",
+      "question": "ഇന്ത്യയിലെ ആദ്യത്തെ ചീഫ് ഓഫ് ഡിഫൻസ് സ്റ്റാഫ് (CDS) ആരായിരുന്നു?",
+      "options": [
+        "ജനറൽ ബിപിൻ റാവത്ത്",
+        "അഡ്മിറൽ കരംബീർ സിംഗ്",
+        "എയർ ചീഫ് മാർഷൽ രാകേഷ് കുമാർ സിംഗ് ഭദൗരിയ",
+        "ജനറൽ മനോജ് മുകുന്ദ് നരവണെ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ജനറൽ ബിപിൻ റാവത്ത് 2020 ജനുവരി 1-ന് ഇന്ത്യയിലെ ആദ്യത്തെ ചീഫ് ഓഫ് ഡിഫൻസ് സ്റ്റാഫായി ചുമതലയേറ്റു."
+    },
+    {
+      "id": "ca_hi_20261228_1",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "Daily CA",
+      "question": "'मन की बात' का 141वां एपिसोड किस तारीख को प्रसारित हुआ?",
+      "options": [
+        "20 दिसंबर 2026",
+        "27 दिसंबर 2026",
+        "28 दिसंबर 2026",
+        "25 दिसंबर 2026"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रधानमंत्री के 'मन की बात' का 141वां एपिसोड 27 दिसंबर 2026 को प्रसारित हुआ, जिसमें भारत में रामसर स्थलों की संख्या 103 होने का उल्लेख था।"
+    },
+    {
+      "id": "ca_en_20261228_1",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "Daily CA",
+      "question": "Dweepotsav 2026, the five-day Island Tourism Festival inaugurated on 27 December 2026, is being held at which place?",
+      "options": [
+        "Kavaratti",
+        "Panaji",
+        "Kochi",
+        "Sri Vijaya Puram"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vice-President C. P. Radhakrishnan inaugurated Dweepotsav 2026 at Sri Vijaya Puram in the Andaman and Nicobar Islands on 27 December 2026 (PIB)."
+    },
+    {
+      "id": "ca_mr_20261228_1",
+      "category": "current_affairs",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "Daily CA",
+      "question": "ICAR च्या 2026 च्या वर्षअखेर आढाव्यानुसार, 2025-26 मध्ये किती पिकांच्या किती सुधारित जाती विकसित करण्यात आल्या?",
+      "options": [
+        "286 जाती, 34 पिके",
+        "386 जाती, 44 पिके",
+        "386 जाती, 54 पिके",
+        "486 जाती, 44 पिके"
+      ],
+      "correctIndex": 1,
+      "explanation": "ICAR ने 2025-26 मध्ये 44 पिकांच्या 386 सुधारित जाती विकसित केल्या, त्यापैकी 94% हवामान-प्रतिरोधक आहेत (PIB, 27 डिसेंबर 2026)."
     }
   ]
 }

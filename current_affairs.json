@@ -1,7 +1,57 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "items": [
+    {
+      "id": "ca_20261228_1",
+      "title": "Mann Ki Baat 141st episode: India now has 103 Ramsar sites and 45 World Heritage Sites",
+      "summary": "The 141st episode of Mann Ki Baat was broadcast on 27 December 2026. The Prime Minister noted that seven new Ramsar sites were added in 2026, taking India's total to 103, and that with Sarnath's inclusion India now has 45 UNESCO World Heritage Sites.",
+      "category": "National",
+      "eventDate": "2026-12-27",
+      "source": "PIB India (Prime Minister's Office)",
+      "language": "English",
+      "examTip": "SSC/UPSC CA: memorize 141st episode (27 Dec 2026), 103 Ramsar sites and 45 World Heritage Sites."
+    },
+    {
+      "id": "ca_20261228_2",
+      "title": "छठा राष्ट्रीय मुख्य सचिव सम्मेलन नई दिल्ली में संपन्न, 'नशा मुक्त भारत' को जन आंदोलन बनाने का आह्वान",
+      "summary": "प्रधानमंत्री ने 26–27 दिसंबर 2026 को नई दिल्ली में छठे राष्ट्रीय मुख्य सचिव सम्मेलन की अध्यक्षता की। सम्मेलन में 'नशा मुक्त भारत' को जन आंदोलन बनाने, मुक्त व्यापार समझौतों के लिए जिला-स्तरीय रणनीति और हर राज्य में कम से कम एक अंतरराष्ट्रीय स्तर का पर्यटन स्थल विकसित करने पर जोर दिया गया।",
+      "category": "National",
+      "eventDate": "2026-12-27",
+      "source": "PIB India (Prime Minister's Office)",
+      "language": "Hindi",
+      "examTip": "UPSC/State PSC: छठा मुख्य सचिव सम्मेलन, 26–27 दिसंबर 2026, नई दिल्ली — संस्करण और तारीख याद रखें।"
+    },
+    {
+      "id": "ca_20261228_3",
+      "title": "Dweepotsav 2026 inaugurated at Sri Vijaya Puram, Andaman and Nicobar Islands",
+      "summary": "Vice-President C. P. Radhakrishnan inaugurated Dweepotsav 2026, the five-day Island Tourism Festival, at Sri Vijaya Puram on 27 December 2026. The festival showcases the tourism potential of the Andaman and Nicobar Islands.",
+      "category": "National",
+      "eventDate": "2026-12-27",
+      "source": "PIB India (Vice President's Secretariat)",
+      "language": "English",
+      "examTip": "SSC/RRB CA: Dweepotsav 2026 = five-day Island Tourism Festival, Sri Vijaya Puram, inaugurated by the Vice-President."
+    },
+    {
+      "id": "ca_20261228_4",
+      "title": "भारत दुग्ध उत्पादन में विश्व में प्रथम; 2025-26 में उत्पादन 253.81 मिलियन टन",
+      "summary": "पशुपालन एवं डेयरी विभाग के 27 दिसंबर 2026 के कार्यक्रम में बताया गया कि भारत दुग्ध उत्पादन में प्रथम, अंडा उत्पादन में द्वितीय और मांस उत्पादन में चतुर्थ स्थान पर है। 2025-26 में दुग्ध उत्पादन 253.81 मिलियन टन, अंडा उत्पादन 156.88 अरब और मांस उत्पादन 10.63 मिलियन टन रहा।",
+      "category": "Economy",
+      "eventDate": "2026-12-27",
+      "source": "PIB India (Dept. of Animal Husbandry and Dairying)",
+      "language": "Hindi",
+      "examTip": "Banking/SSC GK: दूध में भारत प्रथम (253.81 MT, 2025-26), अंडे में द्वितीय, मांस में चतुर्थ — यह क्रम याद रखें।"
+    },
+    {
+      "id": "ca_20261228_5",
+      "title": "ICAR Year-End Review 2026: 386 improved crop varieties across 44 crops",
+      "summary": "ICAR and DARE released their Year-End Review 2026 on 27 December 2026. ICAR developed 386 improved varieties across 44 crops during 2025-26, of which 94% are climate-resilient, along with India's first indigenous H5N1 poultry vaccine and a telomere-to-telomere reference genome of pigeonpea variety Asha.",
+      "category": "Science",
+      "eventDate": "2026-12-27",
+      "source": "PIB India (Ministry of Agriculture and Farmers Welfare)",
+      "language": "English",
+      "examTip": "UPSC/SSC Science CA: 386 varieties, 44 crops, 94% climate-resilient; pigeonpea variety Asha genome."
+    },
     {
       "id": "ca_20261227_4",
       "title": "India's exports reach US$ 645.07 billion in April–November 2026-27",
