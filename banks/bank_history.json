@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "subjectId": "history",
+  "updatedAt": "2026-12-29",
+  "questions": [
+    {
+      "id": "his_modern_en_001",
+      "question": "In which year and city was the Indian National Congress founded?",
+      "options": [
+        "1905, Bombay",
+        "1919, Delhi",
+        "1885, Bombay",
+        "1885, Calcutta"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Indian National Congress was founded in 1885 and its first session was held at Bombay under W. C. Bonnerjee.",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Freedom Struggle",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs",
+        "rpsc_ras"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "INC Foundation",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_modern_en_002",
+      "question": "The Partition of Bengal in 1905 was carried out during the viceroyalty of:",
+      "options": [
+        "Lord Curzon",
+        "Lord Minto",
+        "Lord Hardinge",
+        "Lord Ripon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lord Curzon, the then Viceroy, partitioned Bengal in 1905, triggering the Swadeshi Movement.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Freedom Struggle",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs",
+        "rpsc_ras"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "Partition of Bengal",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_modern_en_003",
+      "question": "The Jallianwala Bagh massacre took place on which date?",
+      "options": [
+        "6 April 1919",
+        "13 March 1920",
+        "10 April 1919",
+        "13 April 1919"
+      ],
+      "correctIndex": 3,
+      "explanation": "On 13 April 1919, troops under General Dyer fired on a crowd at Jallianwala Bagh, Amritsar.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Freedom Struggle",
+      "examIds": [
+        "ssc_cgl",
+        "upsc_cse",
+        "bpsc_cce",
+        "bssc_cgl"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "Jallianwala Bagh",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_modern_en_004",
+      "question": "The Cabinet Mission came to India in which year?",
+      "options": [
+        "1945",
+        "1946",
+        "1947",
+        "1942"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Cabinet Mission arrived in India in 1946 to discuss the transfer of power and a constitutional framework.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Freedom Struggle",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs",
+        "rpsc_ras"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "Cabinet Mission",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_modern_hi_001",
+      "question": "असहयोग आंदोलन किस वर्ष प्रारंभ किया गया था?",
+      "options": [
+        "1930",
+        "1919",
+        "1920",
+        "1922"
+      ],
+      "correctIndex": 2,
+      "explanation": "महात्मा गांधी के नेतृत्व में असहयोग आंदोलन 1920 में प्रारंभ हुआ और 1922 में चौरी-चौरा घटना के बाद वापस लिया गया।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • स्वतंत्रता आंदोलन",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs",
+        "rpsc_ras"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "असहयोग आंदोलन",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_modern_hi_002",
+      "question": "साइमन कमीशन भारत कब पहुँचा था?",
+      "options": [
+        "1928",
+        "1929",
+        "1930",
+        "1927"
+      ],
+      "correctIndex": 0,
+      "explanation": "साइमन कमीशन 1927 में नियुक्त हुआ और 3 फरवरी 1928 को भारत पहुँचा; इसमें कोई भारतीय सदस्य नहीं था।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • स्वतंत्रता आंदोलन",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs",
+        "rpsc_ras"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "साइमन कमीशन",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_modern_hi_003",
+      "question": "दांडी मार्च किस तिथि को साबरमती आश्रम से प्रारंभ हुआ था?",
+      "options": [
+        "6 अप्रैल 1930",
+        "26 जनवरी 1930",
+        "2 मार्च 1930",
+        "12 मार्च 1930"
+      ],
+      "correctIndex": 3,
+      "explanation": "दांडी मार्च 12 मार्च 1930 को साबरमती आश्रम से प्रारंभ हुआ और 6 अप्रैल 1930 को गांधीजी ने दांडी में नमक कानून तोड़ा।",
+      "category": "ssc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • सविनय अवज्ञा",
+      "examIds": [
+        "ssc_cgl",
+        "upsc_cse",
+        "bpsc_cce",
+        "bssc_inter"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "दांडी मार्च",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_modern_hi_004",
+      "question": "'भारत छोड़ो' प्रस्ताव अखिल भारतीय कांग्रेस कमेटी द्वारा किस तिथि को पारित किया गया था?",
+      "options": [
+        "9 अगस्त 1942",
+        "8 अगस्त 1942",
+        "14 जुलाई 1942",
+        "26 जनवरी 1942"
+      ],
+      "correctIndex": 1,
+      "explanation": "'भारत छोड़ो' प्रस्ताव 8 अगस्त 1942 को बंबई में पारित हुआ; आंदोलन 9 अगस्त 1942 से व्यापक रूप से शुरू हुआ।",
+      "category": "upsc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • भारत छोड़ो आंदोलन",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs",
+        "rpsc_ras"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_modern",
+      "topic": "भारत छोड़ो आंदोलन",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    }
+  ]
+}

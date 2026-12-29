@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "subjectId": "polity",
+  "updatedAt": "2026-12-29",
+  "questions": [
+    {
+      "id": "pol_fr_dpsp_en_001",
+      "question": "How many freedoms are guaranteed to citizens under Article 19(1) of the Indian Constitution?",
+      "options": [
+        "Eight",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctIndex": 2,
+      "explanation": "Article 19(1) guarantees six freedoms (speech, assembly, association, movement, residence, profession) after the 44th Amendment removed the right to property.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Fundamental Rights",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "Article 19 Freedoms",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_en_002",
+      "question": "Article 21A provides free and compulsory education to children of which age group?",
+      "options": [
+        "6 to 14 years",
+        "5 to 15 years",
+        "6 to 18 years",
+        "3 to 6 years"
+      ],
+      "correctIndex": 0,
+      "explanation": "Article 21A, inserted by the 86th Amendment Act 2002, mandates free and compulsory education for children aged 6 to 14 years.",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Right to Education",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "ssc_cgl",
+        "ctet",
+        "bpsc_tre"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "Article 21A",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_en_003",
+      "question": "Which Article directs the State to secure a Uniform Civil Code for citizens?",
+      "options": [
+        "Article 46",
+        "Article 40",
+        "Article 42",
+        "Article 44"
+      ],
+      "correctIndex": 3,
+      "explanation": "Article 44, a Directive Principle in Part IV, directs the State to endeavour to secure a Uniform Civil Code throughout India.",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • DPSP",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "Uniform Civil Code",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_en_004",
+      "question": "The prohibition of traffic in human beings and forced labour is contained in which Article?",
+      "options": [
+        "Article 21",
+        "Article 23",
+        "Article 24",
+        "Article 29"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 23 prohibits traffic in human beings, begar and other similar forms of forced labour.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Right against Exploitation",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "Article 23",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_en_005",
+      "question": "Which Directive Principle relates to the organisation of village panchayats?",
+      "options": [
+        "Article 38",
+        "Article 39",
+        "Article 40",
+        "Article 43"
+      ],
+      "correctIndex": 2,
+      "explanation": "Article 40 directs the State to organise village panchayats and endow them with powers to function as units of self-government.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • DPSP",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "Village Panchayats DPSP",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_hi_001",
+      "question": "भारतीय संविधान के अनुच्छेद 25 से 28 मुख्यतः किस अधिकार से संबंधित हैं?",
+      "options": [
+        "धार्मिक स्वतंत्रता का अधिकार",
+        "शोषण के विरुद्ध अधिकार",
+        "संस्कृति और शिक्षा का अधिकार",
+        "समानता का अधिकार"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 25–28 धार्मिक स्वतंत्रता के अधिकार से संबंधित हैं, जिनमें अंतःकरण की स्वतंत्रता और धर्म के प्रचार-प्रसार का अधिकार शामिल है।",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • धार्मिक स्वतंत्रता",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "धार्मिक स्वतंत्रता",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_hi_002",
+      "question": "अनुच्छेद 50 के अनुसार राज्य को किसे पृथक करने का प्रयास करना चाहिए?",
+      "options": [
+        "केंद्र को राज्यों से",
+        "पंचायतों को नगरपालिकाओं से",
+        "विधायिका को कार्यपालिका से",
+        "न्यायपालिका को कार्यपालिका से"
+      ],
+      "correctIndex": 3,
+      "explanation": "अनुच्छेद 50 राज्य को लोक सेवाओं में न्यायपालिका को कार्यपालिका से पृथक करने का निर्देश देता है।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • नीति निर्देशक तत्व",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "न्यायपालिका-कार्यपालिका पृथक्करण",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_hi_003",
+      "question": "अनुच्छेद 15 के अंतर्गत राज्य किन आधारों पर नागरिकों के बीच भेदभाव नहीं कर सकता?",
+      "options": [
+        "केवल धर्म और जाति",
+        "धर्म, मूलवंश, जाति, लिंग, जन्मस्थान",
+        "केवल लिंग और भाषा",
+        "धर्म, भाषा, क्षेत्र, आय"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुच्छेद 15(1) धर्म, मूलवंश, जाति, लिंग और जन्मस्थान के आधार पर भेदभाव का निषेध करता है।",
+      "category": "ssc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • समानता का अधिकार",
+      "examIds": [
+        "ssc_cgl",
+        "bpsc_cce",
+        "upsc_cse",
+        "bssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "अनुच्छेद 15",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_hi_004",
+      "question": "अनुच्छेद 46 किस वर्ग के शैक्षणिक और आर्थिक हितों की विशेष सावधानी से अभिवृद्धि का निर्देश देता है?",
+      "options": [
+        "किसान और श्रमिक",
+        "अल्पसंख्यक वर्ग",
+        "अनुसूचित जातियाँ और अनुसूचित जनजातियाँ",
+        "महिलाएँ और बच्चे"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 46 अनुसूचित जातियों, अनुसूचित जनजातियों और अन्य दुर्बल वर्गों के शैक्षणिक व आर्थिक हितों की अभिवृद्धि का निर्देश देता है।",
+      "category": "upsc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • नीति निर्देशक तत्व",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "अनुच्छेद 46",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_fr_dpsp_hi_005",
+      "question": "अनुच्छेद 38 का मुख्य उद्देश्य क्या है?",
+      "options": [
+        "लोक कल्याण की अभिवृद्धि हेतु सामाजिक व्यवस्था",
+        "समान नागरिक संहिता",
+        "कृषि और पशुपालन का संगठन",
+        "ग्राम पंचायतों का संगठन"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 38 राज्य को लोक कल्याण की अभिवृद्धि के लिए सामाजिक, आर्थिक और राजनीतिक न्याय वाली व्यवस्था सुनिश्चित करने का निर्देश देता है।",
+      "category": "state_psc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • नीति निर्देशक तत्व",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl",
+        "jpsc_cce",
+        "mppsc_pcs"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_fr_dpsp",
+      "topic": "अनुच्छेद 38",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    }
+  ]
+}

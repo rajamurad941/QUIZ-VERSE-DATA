@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "subjectId": "bihar_gk",
+  "updatedAt": "2026-12-29",
+  "questions": [
+    {
+      "id": "bihar_gk_his_en_001",
+      "question": "The Champaran Satyagraha of 1917 was directed against which system?",
+      "options": [
+        "Mahalwari system",
+        "Ryotwari system",
+        "Tinkathia system of indigo cultivation",
+        "Permanent Settlement"
+      ],
+      "correctIndex": 2,
+      "explanation": "Champaran peasants were forced under the Tinkathia system to grow indigo on 3/20 of their land; Gandhi's 1917 satyagraha opposed it.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Bihar History",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl",
+        "bssc_inter",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "Champaran Satyagraha",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_his_en_002",
+      "question": "Nalanda University was founded during the reign of which Gupta ruler?",
+      "options": [
+        "Kumaragupta I",
+        "Skandagupta",
+        "Chandragupta I",
+        "Samudragupta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nalanda University was founded in the reign of Kumaragupta I (c. 415-455 CE) of the Gupta dynasty.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Bihar History",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl",
+        "bssc_inter",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "Nalanda University",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_his_en_003",
+      "question": "The tomb of Sher Shah Suri is located at which place in Bihar?",
+      "options": [
+        "Bihar Sharif",
+        "Rajgir",
+        "Patna",
+        "Sasaram"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sher Shah Suri's mausoleum, built in the Indo-Islamic style, stands in the middle of a lake at Sasaram in Rohtas district.",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "12TH • Bihar History",
+      "examIds": [
+        "bssc_inter",
+        "bihar_police",
+        "bpsc_cce",
+        "bihar_daroga"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "Sher Shah Tomb",
+      "level": "12th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_his_en_004",
+      "question": "The Battle of Buxar was fought in which year?",
+      "options": [
+        "1757",
+        "1764",
+        "1772",
+        "1782"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Battle of Buxar (1764) saw the British East India Company defeat the combined forces of Mir Qasim, Shuja-ud-Daula and Shah Alam II.",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Bihar History",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl",
+        "bssc_inter",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "Battle of Buxar",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_his_hi_001",
+      "question": "बिहार को बंगाल से पृथक प्रांत के रूप में कब गठित किया गया था?",
+      "options": [
+        "1947",
+        "1905",
+        "1912",
+        "1936"
+      ],
+      "correctIndex": 2,
+      "explanation": "1912 में बिहार और उड़ीसा को बंगाल से पृथक प्रांत के रूप में गठित किया गया था।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • बिहार इतिहास",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl",
+        "bssc_inter",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "बिहार प्रांत गठन",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_his_hi_002",
+      "question": "स्वतंत्र भारत में बिहार के प्रथम मुख्यमंत्री कौन थे?",
+      "options": [
+        "श्री कृष्ण सिंह",
+        "कर्पूरी ठाकुर",
+        "बिनोदानंद झा",
+        "अनुग्रह नारायण सिंह"
+      ],
+      "correctIndex": 0,
+      "explanation": "श्री कृष्ण सिंह स्वतंत्र भारत में बिहार के प्रथम मुख्यमंत्री बने और 1946 से 1961 तक इस पद पर रहे।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • बिहार इतिहास",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl",
+        "bssc_inter",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "प्रथम मुख्यमंत्री",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_his_hi_003",
+      "question": "डॉ. राजेंद्र प्रसाद का जन्म बिहार के किस स्थान पर हुआ था?",
+      "options": [
+        "छपरा",
+        "मुजफ्फरपुर",
+        "पटना",
+        "जीरादेई"
+      ],
+      "correctIndex": 3,
+      "explanation": "भारत के प्रथम राष्ट्रपति डॉ. राजेंद्र प्रसाद का जन्म 3 दिसंबर 1884 को सारण जिले के जीरादेई गाँव में हुआ था।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "12TH • बिहार इतिहास",
+      "examIds": [
+        "bssc_inter",
+        "bihar_police",
+        "bpsc_cce"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "राजेंद्र प्रसाद",
+      "level": "12th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_his_hi_004",
+      "question": "प्राचीन पाटलिपुत्र किस साम्राज्य की राजधानी थी?",
+      "options": [
+        "गुप्त साम्राज्य",
+        "मौर्य साम्राज्य",
+        "पाल साम्राज्य",
+        "कुषाण साम्राज्य"
+      ],
+      "correctIndex": 1,
+      "explanation": "पाटलिपुत्र मौर्य साम्राज्य की राजधानी थी, जहाँ से चंद्रगुप्त मौर्य और अशोक ने शासन किया।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • बिहार इतिहास",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl",
+        "bssc_inter",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_his",
+      "topic": "पाटलिपुत्र",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    }
+  ]
+}
