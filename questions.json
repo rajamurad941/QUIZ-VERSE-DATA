@@ -1217,6 +1217,262 @@
       ],
       "correctIndex": 1,
       "explanation": "RBI reported the GNPA ratio fell to a multi-decadal low of 1.5% at end-September 2026 (1.7% at end-March 2026)."
+    },
+    {
+      "id": "ca_hi_20261229_2",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "नवंबर 2026 में भारत के औद्योगिक उत्पादन सूचकांक (IIP) में वार्षिक वृद्धि कितनी दर्ज की गई?",
+      "options": [
+        "2.8%",
+        "5.1%",
+        "9.8%",
+        "13.2%"
+      ],
+      "correctIndex": 0,
+      "explanation": "नवंबर 2026 में IIP वृद्धि 2.8% रही, जो अक्टूबर 2026 के 13.2% से कम थी; सूचकांक 117.8 रहा (आधार वर्ष 2022-23)।"
+    },
+    {
+      "id": "ca_hi_20261229_3",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "India CA",
+      "question": "भौगोलिक संकेत (GI) संशोधन विधेयक, 2026 के अनुसार GI पंजीकरण की वैधता को लेकर क्या प्रस्ताव है?",
+      "options": [
+        "वैधता 5 वर्ष होगी",
+        "10 वर्षीय नवीनीकरण समाप्त कर वैधता स्थायी (रद्द होने तक) होगी",
+        "वैधता 20 वर्ष होगी",
+        "प्रत्येक वर्ष नवीनीकरण अनिवार्य होगा"
+      ],
+      "correctIndex": 1,
+      "explanation": "विधेयक में 10 वर्षीय नवीनीकरण की शर्त हटाकर GI वैधता रद्द किए जाने तक स्थायी रखने का प्रस्ताव है; मूल अधिनियम 1999 का है।"
+    },
+    {
+      "id": "ca_hi_20261229_4",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "India CA",
+      "question": "28 दिसंबर 2026 को भारतीय नौसेना के कंट्रोलर पर्सनल सर्विसेज (CPS) का कार्यभार किसने संभाला?",
+      "options": [
+        "वाइस एडमिरल राहुल विलास गोखले",
+        "एडमिरल दिनेश कुमार त्रिपाठी",
+        "वाइस एडमिरल संजय जे. सिंह",
+        "वाइस एडमिरल कृष्णा स्वामीनाथन"
+      ],
+      "correctIndex": 0,
+      "explanation": "वाइस एडमिरल राहुल विलास गोखले ने 28 दिसंबर 2026 को CPS का कार्यभार संभाला; पहले वे पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ थे।"
+    },
+    {
+      "id": "ca_hi_20261229_5",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "मेकांग-लंकांग सहयोग (MLC) की पांचवीं शिखर बैठक दिसंबर 2026 में कहाँ हुई, जहाँ गुइलिन घोषणा अपनाई गई?",
+      "options": [
+        "वियनतियाने, लाओस",
+        "बैंकॉक, थाईलैंड",
+        "गुइलिन, चीन",
+        "हनोई, वियतनाम"
+      ],
+      "correctIndex": 2,
+      "explanation": "पांचवीं MLC शिखर बैठक 28 दिसंबर 2026 को चीन के गुइलिन में हुई और गुइलिन घोषणा तथा MLC 2.0 अवधारणा पत्र अपनाया गया।"
+    },
+    {
+      "id": "ca_hi_20261229_6",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "Bihar CA / BPSC",
+      "question": "वित्त वर्ष 2026-27 में 22 दिसंबर 2026 तक बिहार को SASCI योजना के तहत कितनी राशि मिली?",
+      "options": [
+        "₹7,200 करोड़",
+        "₹7,975 करोड़",
+        "₹49,326 करोड़",
+        "₹96,116 करोड़"
+      ],
+      "correctIndex": 1,
+      "explanation": "बिहार को SASCI के तहत वित्त वर्ष 2026-27 में 22 दिसंबर तक ₹7,975 करोड़ ब्याज-मुक्त 50-वर्षीय ऋण मिला; ₹49,326 करोड़ 2020-21 से अब तक का कुल है।"
+    },
+    {
+      "id": "ca_hi_20261229_7",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "State CA / UPPSC",
+      "question": "उत्तर प्रदेश में आयुष्मान भारत और मुख्यमंत्री जन आरोग्य अभियान मिलाकर कुल कितने परिवारों को स्वास्थ्य सुरक्षा देने का लक्ष्य है?",
+      "options": [
+        "2.46 करोड़",
+        "3.46 करोड़",
+        "4.46 करोड़",
+        "5.46 करोड़"
+      ],
+      "correctIndex": 2,
+      "explanation": "दोनों योजनाओं से कुल 4.46 करोड़ परिवार कवर होंगे, जिससे राज्य की 90% से अधिक आबादी को स्वास्थ्य सुरक्षा मिलेगी।"
+    },
+    {
+      "id": "ca_hi_20261229_8",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "महाराष्ट्र रोजगार गारंटी योजना (EGS) के तहत सूखा प्रभावित क्षेत्रों में गारंटीकृत रोजगार दिवस 125 से बढ़ाकर कितने किए गए?",
+      "options": [
+        "150 दिन",
+        "175 दिन",
+        "200 दिन",
+        "100 दिन"
+      ],
+      "correctIndex": 1,
+      "explanation": "केंद्र ने महाराष्ट्र EGS में सूखा प्रभावित क्षेत्रों के लिए गारंटीकृत रोजगार 125 से बढ़ाकर 175 दिन (अतिरिक्त 50 दिन) करने की मंजूरी दी।"
+    },
+    {
+      "id": "ca_en_20261229_2",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "As per PLFS data reported in December 2026, what were India's labour force participation rate and unemployment rate in July–September 2026?",
+      "options": [
+        "LFPR 54.6%, unemployment 5.4%",
+        "LFPR 55.5%, unemployment 5.1%",
+        "LFPR 56.3%, unemployment 4.8%",
+        "LFPR 55.5%, unemployment 5.4%"
+      ],
+      "correctIndex": 1,
+      "explanation": "LFPR rose to 55.5% in July–September 2026 from 54.6% in April–June, while unemployment fell from 5.4% to 5.1%."
+    },
+    {
+      "id": "ca_en_20261229_3",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "India CA",
+      "question": "The Trade Marks (Amendment) Bill, 2026 proposes recognition of which new types of marks?",
+      "options": [
+        "Only word marks",
+        "Sensory (sound and smell) and digital marks",
+        "Only geographical marks",
+        "Only collective marks"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Bill widens definitions to recognise sensory (sound and smell) and digital marks, and cuts the opposition period from four to two months."
+    },
+    {
+      "id": "ca_en_20261229_4",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "The emergency UN Security Council meeting on the US airstrike on Cuba was scheduled for 29 December 2026 under the chairmanship of which country?",
+      "options": [
+        "Russia",
+        "China",
+        "Liberia",
+        "Cuba"
+      ],
+      "correctIndex": 2,
+      "explanation": "The emergency meeting was requested by Russia and China for 29 December 2026 at 1500 GMT, with Liberia as Security Council chair."
+    },
+    {
+      "id": "ca_en_20261229_5",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "World CA",
+      "question": "NASA's Artemis III rollout on 28 December 2026 was in 'short stack' configuration, which means it did NOT include:",
+      "options": [
+        "The core stage",
+        "Solid rocket boosters",
+        "The upper stage and Orion spacecraft",
+        "The mobile launcher"
+      ],
+      "correctIndex": 2,
+      "explanation": "Short stack = core stage plus solid rocket boosters only, without the upper stage or Orion; Artemis III is a low-Earth-orbit demonstration mission."
+    },
+    {
+      "id": "ca_en_20261229_6",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "Sports CA",
+      "question": "Who won the 2026 FIDE World Rapid Chess Championship open title in Istanbul?",
+      "options": [
+        "Magnus Carlsen",
+        "Viswanathan Anand",
+        "Pranav Venkatesh",
+        "Gukesh Dommaraju"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pranav Venkatesh scored 10/13 undefeated, ahead of Magnus Carlsen's 9.5, becoming the second Indian after Anand to win the title."
+    },
+    {
+      "id": "ca_en_20261229_7",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "Gujarat Tourism Policy 2026–2030, launched in December 2026, provides capital subsidy of what percentage?",
+      "options": [
+        "10%",
+        "15%",
+        "25%",
+        "40%"
+      ],
+      "correctIndex": 2,
+      "explanation": "The policy provides 25% capital subsidy including for hotels, conferences and exhibitions, focusing on Gujarat's 1,600-km coastline."
+    },
+    {
+      "id": "ca_en_20261229_8",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "State CA",
+      "question": "What is the number of Goa's AI-powered 24x7 CM Helpline launched in December 2026?",
+      "options": [
+        "1905",
+        "1930",
+        "112",
+        "181"
+      ],
+      "correctIndex": 0,
+      "explanation": "Goa launched the AI-powered CM Helpline 1905 with voice support in Konkani, English and Marathi, using Bhashini technology."
+    },
+    {
+      "id": "ca_mr_20261229_2",
+      "category": "current_affairs",
+      "language": "Marathi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "PMMSY आढाव्यानुसार भारत मत्स्य उत्पादनात जगात कितव्या क्रमांकावर आहे आणि जागतिक उत्पादनात त्याचा वाटा किती आहे?",
+      "options": [
+        "पहिला, 15%",
+        "दुसरा, सुमारे 8%",
+        "तिसरा, 5%",
+        "चौथा, 3%"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारत जगातील दुसरा सर्वात मोठा मत्स्य उत्पादक देश आहे, जागतिक उत्पादनात सुमारे 8% वाटा; 2024-25 मध्ये उत्पादन 197.75 लाख टन होते."
+    },
+    {
+      "id": "ca_mr_20261229_3",
+      "category": "current_affairs",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "India CA",
+      "question": "डिसेंबर 2026 पर्यंत भारतात कार्यरत 13 परदेशी उच्चशिक्षण संस्था (FHEI) परिसरांपैकी GIFT City मध्ये IFSCA अंतर्गत किती आहेत?",
+      "options": [
+        "10",
+        "5",
+        "3",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "13 FHEI परिसरांपैकी 10 UGC मान्यतेने आणि 3 GIFT City, गांधीनगरमध्ये IFSCA अंतर्गत कार्यरत आहेत."
     }
   ]
 }
