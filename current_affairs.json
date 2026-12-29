@@ -1,7 +1,57 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "items": [
+    {
+      "id": "ca_20261229_1",
+      "title": "7th National Water Awards conferred; Uttar Pradesh best state in water resource management",
+      "summary": "President Droupadi Murmu conferred the 7th National Water Awards 2025 on 69 winners at Vigyan Bhawan, New Delhi on 28 December 2026. Uttar Pradesh ranked first among states in water resource management, followed by Haryana and Gujarat, while Tamil Nadu topped the Jal Jeevan Mission category.",
+      "category": "National",
+      "eventDate": "2026-12-28",
+      "source": "PIB India",
+      "language": "English",
+      "examTip": "UPSC/SSC/State PSC: remember 7th edition, 69 winners, UP first in water resource management."
+    },
+    {
+      "id": "ca_20261229_2",
+      "title": "गगनयान G1 ऑर्बिटल मॉड्यूल का पर्यावरण परीक्षण पूर्ण",
+      "summary": "ISRO ने बताया कि गगनयान G1 मिशन के ऑर्बिटल मॉड्यूल ने 27 दिसंबर 2026 को बेंगलुरु के यू. आर. राव उपग्रह केंद्र में पर्यावरण परीक्षण सफलतापूर्वक पूरे किए। 450 से अधिक सेंसरों के साथ मॉड्यूल को अनुमानित प्रक्षेपण कंपन के 1.48 गुना स्तर पर परखा गया और पहला मानव-रहित G1 मिशन 2027 की पहली तिमाही में लक्षित है।",
+      "category": "Science",
+      "eventDate": "2026-12-27",
+      "source": "ISRO",
+      "language": "Hindi",
+      "examTip": "UPSC/SSC/NDA: G1 पहला मानव-रहित गगनयान मिशन है; परीक्षण केंद्र URSC बेंगलुरु याद रखें।"
+    },
+    {
+      "id": "ca_20261229_3",
+      "title": "RBI: Bank GNPA ratio falls to multi-decadal low of 1.5% at end-September 2026",
+      "summary": "The RBI released its Report on Trend and Progress of Banking in India 2025-26 on 28 December 2026 under Section 36(2) of the Banking Regulation Act, 1949. Scheduled commercial banks' GNPA ratio declined to 1.7% at end-March 2026 and 1.5% at end-September 2026, with CRAR at 17.6% in September 2026.",
+      "category": "Economy",
+      "eventDate": "2026-12-28",
+      "source": "RBI",
+      "language": "English",
+      "examTip": "Banking/RBI exams: GNPA 1.5% (Sep 2026) and CRAR 17.6% are key figures to memorize."
+    },
+    {
+      "id": "ca_20261229_4",
+      "title": "जनजातीय होमस्टे योजना: 495 होमस्टे के लिए ₹24.53 करोड़ की 8 परियोजनाएँ स्वीकृत",
+      "summary": "पर्यटन मंत्रालय ने 28 दिसंबर 2026 को लोकसभा में बताया कि धरती आबा जनजातीय ग्राम उत्कर्ष अभियान के अंतर्गत जनजातीय क्षेत्रों में होमस्टे विकास योजना में 1,000 होमस्टे का लक्ष्य है। अब तक ₹24.53 करोड़ की 8 परियोजनाएँ स्वीकृत हुई हैं, जिनमें 495 होमस्टे शामिल हैं।",
+      "category": "Schemes",
+      "eventDate": "2026-12-28",
+      "source": "PIB India",
+      "language": "Hindi",
+      "examTip": "UPSC/State PSC: DAJGUA के अंतर्गत 1,000 जनजातीय होमस्टे का लक्ष्य याद रखें।"
+    },
+    {
+      "id": "ca_20261229_5",
+      "title": "Public sector banks report 8% growth in export credit this financial year",
+      "summary": "The DFS Secretary chaired a meeting with heads of public sector banks on 28 December 2026 to review liquidity, export credit, credit guarantee claims and cyber security. PSBs reported 8% growth in export credit during the current financial year and expressed confidence of exceeding 20% growth.",
+      "category": "Economy",
+      "eventDate": "2026-12-28",
+      "source": "PIB India",
+      "language": "English",
+      "examTip": "Banking exams: PSB export credit growth 8% so far, expected above 20% this financial year."
+    },
     {
       "id": "ca_20261228_1",
       "title": "Mann Ki Baat 141st episode: India now has 103 Ramsar sites and 45 World Heritage Sites",

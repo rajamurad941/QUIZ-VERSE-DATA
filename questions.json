@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "questions": [
     {
       "id": "ca_hi_20261227_1",
@@ -881,6 +881,342 @@
       ],
       "correctIndex": 1,
       "explanation": "ICAR ने 2025-26 मध्ये 44 पिकांच्या 386 सुधारित जाती विकसित केल्या, त्यापैकी 94% हवामान-प्रतिरोधक आहेत (PIB, 27 डिसेंबर 2026)."
+    },
+    {
+      "id": "upsc_hi_20261229_1",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "UPSC Prelims",
+      "question": "राज्य के नीति निर्देशक तत्व (Directive Principles) संविधान के किस भाग में दिए गए हैं?",
+      "options": [
+        "भाग III",
+        "भाग IVA",
+        "भाग IV",
+        "भाग V"
+      ],
+      "correctIndex": 2,
+      "explanation": "भाग IV (अनुच्छेद 36–51) में राज्य के नीति निर्देशक तत्व दिए गए हैं; मौलिक अधिकार भाग III में हैं।"
+    },
+    {
+      "id": "upsc_en_20261229_1",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "The Tropic of Cancer passes through how many Indian states?",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Tropic of Cancer passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+    },
+    {
+      "id": "upsc_mr_20261229_1",
+      "category": "upsc",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims",
+      "question": "राष्ट्रीय हितासाठी राज्य सूचीतील विषयावर संसदेला कायदा करण्याचा अधिकार देणारे कलम कोणते?",
+      "options": [
+        "कलम 248",
+        "कलम 250",
+        "कलम 252",
+        "कलम 249"
+      ],
+      "correctIndex": 3,
+      "explanation": "कलम 249 नुसार राज्यसभा दोन-तृतीयांश बहुमताने ठराव केल्यास संसद राज्य सूचीतील विषयावर राष्ट्रीय हितासाठी कायदा करू शकते."
+    },
+    {
+      "id": "ssc_en_20261229_1",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL",
+      "question": "What is 15% of 200?",
+      "options": [
+        "20",
+        "30",
+        "25",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "15% of 200 = (15/100) × 200 = 30."
+    },
+    {
+      "id": "ssc_mr_20261229_1",
+      "category": "ssc",
+      "language": "Marathi",
+      "difficulty": "Medium",
+      "examTag": "SSC CGL",
+      "question": "एका आयताची लांबी 12 सेमी व रुंदी 5 सेमी असल्यास त्याचा कर्ण किती?",
+      "options": [
+        "15 सेमी",
+        "17 सेमी",
+        "10 सेमी",
+        "13 सेमी"
+      ],
+      "correctIndex": 3,
+      "explanation": "कर्ण = √(12² + 5²) = √(144 + 25) = √169 = 13 सेमी (पायथागोरस प्रमेय)."
+    },
+    {
+      "id": "ssc_hi_20261229_1",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "SSC CGL",
+      "question": "यदि a + b = 10 और ab = 21 है, तो a³ + b³ का मान क्या होगा?",
+      "options": [
+        "370",
+        "340",
+        "400",
+        "430"
+      ],
+      "correctIndex": 0,
+      "explanation": "a³ + b³ = (a+b)³ − 3ab(a+b) = 1000 − 3×21×10 = 1000 − 630 = 370।"
+    },
+    {
+      "id": "bank_mr_20261229_1",
+      "category": "banking",
+      "language": "Marathi",
+      "difficulty": "Easy",
+      "examTag": "IBPS Clerk",
+      "question": "ATM चे पूर्ण रूप काय आहे?",
+      "options": [
+        "Automated Transfer Money",
+        "Any Time Money",
+        "Automatic Teller Machine",
+        "Automatic Transaction Method"
+      ],
+      "correctIndex": 2,
+      "explanation": "ATM म्हणजे Automatic Teller Machine — बँक खात्यातून रोख रक्कम काढण्यासाठी वापरले जाणारे यंत्र."
+    },
+    {
+      "id": "bank_hi_20261229_1",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "IBPS PO",
+      "question": "RBI की मौद्रिक नीति समिति (Monetary Policy Committee) में कुल कितने सदस्य होते हैं?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "MPC में कुल 6 सदस्य होते हैं — 3 RBI से (गवर्नर सहित) और 3 केंद्र सरकार द्वारा नियुक्त।"
+    },
+    {
+      "id": "bank_en_20261229_1",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "IBPS PO",
+      "question": "Under RBI asset classification norms, an asset that has remained an NPA for a period of up to 12 months is classified as:",
+      "options": [
+        "Doubtful asset",
+        "Sub-standard asset",
+        "Loss asset",
+        "Standard asset"
+      ],
+      "correctIndex": 1,
+      "explanation": "A sub-standard asset is one that has remained an NPA for a period less than or equal to 12 months; beyond that it becomes doubtful."
+    },
+    {
+      "id": "rrb_hi_20261229_1",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "RRB NTPC",
+      "question": "भारत का राष्ट्रीय रेल संग्रहालय (National Rail Museum) किस शहर में स्थित है?",
+      "options": [
+        "नई दिल्ली",
+        "मुंबई",
+        "कोलकाता",
+        "चेन्नई"
+      ],
+      "correctIndex": 0,
+      "explanation": "राष्ट्रीय रेल संग्रहालय नई दिल्ली के चाणक्यपुरी में स्थित है, जिसकी स्थापना 1977 में हुई थी।"
+    },
+    {
+      "id": "rrb_en_20261229_1",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "The headquarters of East Central Railway is located at:",
+      "options": [
+        "Patna",
+        "Dhanbad",
+        "Hajipur",
+        "Danapur"
+      ],
+      "correctIndex": 2,
+      "explanation": "East Central Railway headquarters is at Hajipur, Bihar; it was formed in 1996 and became operational in 2002."
+    },
+    {
+      "id": "rrb_pa_20261229_1",
+      "category": "railways",
+      "language": "Punjabi",
+      "difficulty": "Hard",
+      "examTag": "RRB NTPC",
+      "question": "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਲੰਬੀ ਰੇਲਵੇ ਸੁਰੰਗ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਕਰਬੁਡੇ ਸੁਰੰਗ",
+        "ਅਟਲ ਸੁਰੰਗ",
+        "ਨਾਥੂਵਾਡੀ ਸੁਰੰਗ",
+        "ਪੀਰ ਪੰਜਾਲ ਸੁਰੰਗ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ਪੀਰ ਪੰਜਾਲ ਸੁਰੰਗ (ਲਗਭਗ 11.2 ਕਿਲੋਮੀਟਰ) ਜੰਮੂ-ਕਸ਼ਮੀਰ ਵਿੱਚ ਹੈ ਅਤੇ ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਲੰਬੀ ਰੇਲਵੇ ਸੁਰੰਗ ਹੈ।"
+    },
+    {
+      "id": "psc_en_20261229_1",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "State PSC",
+      "question": "What is the capital of Arunachal Pradesh?",
+      "options": [
+        "Shillong",
+        "Itanagar",
+        "Kohima",
+        "Aizawl"
+      ],
+      "correctIndex": 1,
+      "explanation": "Itanagar is the capital of Arunachal Pradesh; Shillong is Meghalaya's, Kohima is Nagaland's and Aizawl is Mizoram's capital."
+    },
+    {
+      "id": "psc_bn_20261229_1",
+      "category": "state_psc",
+      "language": "Bengali",
+      "difficulty": "Medium",
+      "examTag": "WBPSC",
+      "question": "পশ্চিমবঙ্গের রাজ্য পাখি কোনটি?",
+      "options": [
+        "ময়ূর",
+        "সারস",
+        "টিয়া",
+        "ধলাগলা মাছরাঙা"
+      ],
+      "correctIndex": 3,
+      "explanation": "ধলাগলা মাছরাঙা (White-throated Kingfisher) পশ্চিমবঙ্গের রাজ্য পাখি।"
+    },
+    {
+      "id": "psc_mr_20261229_1",
+      "category": "state_psc",
+      "language": "Marathi",
+      "difficulty": "Hard",
+      "examTag": "MPSC",
+      "question": "महाराष्ट्र विधानपरिषदेची सदस्य संख्या किती आहे?",
+      "options": [
+        "78",
+        "75",
+        "80",
+        "85"
+      ],
+      "correctIndex": 0,
+      "explanation": "महाराष्ट्र विधानपरिषदेत एकूण 78 सदस्य असतात; विधानसभेत 288 सदस्य असतात."
+    },
+    {
+      "id": "def_mr_20261229_1",
+      "category": "defence",
+      "language": "Marathi",
+      "difficulty": "Easy",
+      "examTag": "Police / NDA",
+      "question": "भारतीय वायुसेना दिवस दरवर्षी कोणत्या तारखेला साजरा केला जातो?",
+      "options": [
+        "15 जानेवारी",
+        "4 डिसेंबर",
+        "8 ऑक्टोबर",
+        "26 जानेवारी"
+      ],
+      "correctIndex": 2,
+      "explanation": "भारतीय वायुसेना दिवस 8 ऑक्टोबरला साजरा केला जातो; 1932 मध्ये याच दिवशी वायुसेनेची स्थापना झाली."
+    },
+    {
+      "id": "def_hi_20261229_1",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Police / NDA",
+      "question": "DRDO (रक्षा अनुसंधान एवं विकास संगठन) की स्थापना किस वर्ष हुई थी?",
+      "options": [
+        "1948",
+        "1958",
+        "1962",
+        "1971"
+      ],
+      "correctIndex": 1,
+      "explanation": "DRDO की स्थापना 1958 में हुई थी; इसका मुख्यालय नई दिल्ली में है।"
+    },
+    {
+      "id": "def_ta_20261229_1",
+      "category": "defence",
+      "language": "Tamil",
+      "difficulty": "Hard",
+      "examTag": "Police / NDA",
+      "question": "இந்தியாவின் முதல் விமானம் தாங்கி கப்பல் எது?",
+      "options": [
+        "INS விராட்",
+        "INS அரிஹந்த்",
+        "INS சக்ரா",
+        "INS விக்ராந்த்"
+      ],
+      "correctIndex": 3,
+      "explanation": "INS விக்ராந்த் (1961 இல் பணியில் சேர்க்கப்பட்டது) இந்தியாவின் முதல் விமானம் தாங்கி கப்பல் ஆகும்."
+    },
+    {
+      "id": "ca_hi_20261229_1",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "Daily CA",
+      "question": "7वें राष्ट्रीय जल पुरस्कार 2025 में जल संसाधन प्रबंधन श्रेणी में सर्वश्रेष्ठ राज्य का प्रथम स्थान किसे मिला?",
+      "options": [
+        "उत्तर प्रदेश",
+        "हरियाणा",
+        "गुजरात",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 0,
+      "explanation": "28 दिसंबर 2026 को दिए गए 7वें राष्ट्रीय जल पुरस्कारों में जल संसाधन प्रबंधन में उत्तर प्रदेश प्रथम, हरियाणा द्वितीय और गुजरात तृतीय रहा (PIB)।"
+    },
+    {
+      "id": "ca_mr_20261229_1",
+      "category": "current_affairs",
+      "language": "Marathi",
+      "difficulty": "Medium",
+      "examTag": "Daily CA",
+      "question": "27 डिसेंबर 2026 रोजी गगनयान G1 ऑर्बिटल मॉड्यूलच्या पर्यावरण चाचण्या कोणत्या केंद्रात पूर्ण झाल्या?",
+      "options": [
+        "विक्रम साराभाई अंतराळ केंद्र, तिरुवनंतपुरम",
+        "सतीश धवन अंतराळ केंद्र, श्रीहरिकोटा",
+        "यू. आर. राव उपग्रह केंद्र, बेंगळुरू",
+        "द्रव प्रणोदन प्रणाली केंद्र, तिरुवनंतपुरम"
+      ],
+      "correctIndex": 2,
+      "explanation": "ISRO नुसार G1 ऑर्बिटल मॉड्यूलच्या पर्यावरण चाचण्या 27 डिसेंबर 2026 रोजी बेंगळुरूच्या यू. आर. राव उपग्रह केंद्रात पूर्ण झाल्या."
+    },
+    {
+      "id": "ca_en_20261229_1",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "Daily CA",
+      "question": "As per RBI's Report on Trend and Progress of Banking in India 2025-26, the GNPA ratio of scheduled commercial banks at end-September 2026 was:",
+      "options": [
+        "1.7%",
+        "1.5%",
+        "1.8%",
+        "2.1%"
+      ],
+      "correctIndex": 1,
+      "explanation": "RBI reported the GNPA ratio fell to a multi-decadal low of 1.5% at end-September 2026 (1.7% at end-March 2026)."
     }
   ]
 }
