@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "subjectId": "maths",
+  "updatedAt": "2026-12-30",
+  "questions": [
+    {
+      "id": "mth_arith_en_001",
+      "question": "What is 25% of 480?",
+      "options": [
+        "100",
+        "110",
+        "120",
+        "140"
+      ],
+      "correctIndex": 2,
+      "explanation": "480 x 25/100 = 120.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Arithmetic",
+      "examIds": [
+        "ssc_gd",
+        "ssc_mts",
+        "rrb_group_d"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Percentage",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_en_002",
+      "question": "If a train travels 180 km in 3 hours, its average speed is:",
+      "options": [
+        "50 km/h",
+        "55 km/h",
+        "60 km/h",
+        "65 km/h"
+      ],
+      "correctIndex": 2,
+      "explanation": "Speed = 180/3 = 60 km/h.",
+      "category": "railways",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "10TH • Arithmetic",
+      "examIds": [
+        "rrb_ntpc",
+        "rrb_group_d",
+        "ssc_gd"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Speed Time Distance",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "RRB Official Syllabus - Mathematics",
+      "verified": true
+    },
+    {
+      "id": "mth_comm_en_001",
+      "question": "Simple interest on Rs 5,000 at 8% per annum for 2 years is:",
+      "options": [
+        "Rs 600",
+        "Rs 700",
+        "Rs 800",
+        "Rs 900"
+      ],
+      "correctIndex": 2,
+      "explanation": "SI = 5000x8x2/100 = Rs 800.",
+      "category": "banking",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "12TH • Commercial Maths",
+      "examIds": [
+        "ibps_clerk",
+        "ssc_chsl",
+        "sbi_po"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_comm",
+      "topic": "Simple Interest",
+      "level": "12th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS Official Syllabus - Quantitative Aptitude",
+      "verified": true
+    },
+    {
+      "id": "mth_adv_en_001",
+      "question": "If x + y = 12 and xy = 35, then x^2 + y^2 equals:",
+      "options": [
+        "64",
+        "74",
+        "84",
+        "94"
+      ],
+      "correctIndex": 1,
+      "explanation": "x^2+y^2=(x+y)^2-2xy=144-70=74.",
+      "category": "ssc",
+      "difficulty": "Hard",
+      "language": "en",
+      "examTag": "GRADUATION • Algebra",
+      "examIds": [
+        "ssc_cgl",
+        "upsc_cse"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_adv",
+      "topic": "Algebra",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC CGL Official Syllabus - Algebra",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_hi_001",
+      "question": "45 और 60 का लघुत्तम समापवर्त्य (LCM) क्या है?",
+      "options": [
+        "120",
+        "150",
+        "180",
+        "240"
+      ],
+      "correctIndex": 2,
+      "explanation": "45=3^2x5, 60=2^2x3x5; LCM=2^2x3^2x5=180।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Arithmetic",
+      "examIds": [
+        "ssc_gd",
+        "bihar_police",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "HCF LCM",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_hi_002",
+      "question": "एक वस्तु ₹450 में बेचने पर 10% हानि होती है। क्रय मूल्य क्या था?",
+      "options": [
+        "₹480",
+        "₹500",
+        "₹520",
+        "₹550"
+      ],
+      "correctIndex": 1,
+      "explanation": "क्रय मूल्य = 450/0.90 = ₹500।",
+      "category": "ssc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "10TH • Arithmetic",
+      "examIds": [
+        "ssc_chsl",
+        "rrb_ntpc",
+        "bssc_inter"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Profit Loss",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude",
+      "verified": true
+    },
+    {
+      "id": "mth_comm_hi_001",
+      "question": "₹10,000 पर 10% वार्षिक चक्रवृद्धि ब्याज से 2 वर्ष का मिश्रधन होगा:",
+      "options": [
+        "₹11,000",
+        "₹12,000",
+        "₹12,100",
+        "₹12,200"
+      ],
+      "correctIndex": 2,
+      "explanation": "मिश्रधन=10000x(1.10)^2=₹12,100।",
+      "category": "banking",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "12TH • Commercial Maths",
+      "examIds": [
+        "ibps_po",
+        "sbi_po",
+        "ssc_cgl"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_comm",
+      "topic": "Compound Interest",
+      "level": "12th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS Official Syllabus - Quantitative Aptitude",
+      "verified": true
+    },
+    {
+      "id": "mth_adv_hi_001",
+      "question": "यदि sinθ = 3/5 और θ न्यूनकोण है, तो cosθ का मान होगा:",
+      "options": [
+        "3/4",
+        "4/5",
+        "5/4",
+        "5/3"
+      ],
+      "correctIndex": 1,
+      "explanation": "sin^2θ+cos^2θ=1 से cosθ=4/5 (न्यूनकोण में धनात्मक)।",
+      "category": "ssc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • Trigonometry",
+      "examIds": [
+        "ssc_cgl",
+        "upsc_nda"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_adv",
+      "topic": "Trigonometry",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC CGL Official Syllabus - Trigonometry",
+      "verified": true
+    }
+  ]
+}

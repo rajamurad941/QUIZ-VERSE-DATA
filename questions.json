@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "questions": [
     {
       "id": "ca_hi_20261227_1",
@@ -1473,6 +1473,614 @@
       ],
       "correctIndex": 2,
       "explanation": "13 FHEI परिसरांपैकी 10 UGC मान्यतेने आणि 3 GIFT City, गांधीनगरमध्ये IFSCA अंतर्गत कार्यरत आहेत."
+    },
+    {
+      "id": "ca_hi_20261230_1",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "अटल पेंशन योजना के सकल नामांकन दिसंबर 2026 में कितने पार कर गए?",
+      "options": [
+        "8 करोड़",
+        "9 करोड़",
+        "10 करोड़",
+        "12 करोड़"
+      ],
+      "correctIndex": 2,
+      "explanation": "16 दिसंबर 2026 तक APY सकल नामांकन 10 करोड़ पार कर गए; FY 2026-27 में महिलाओं की हिस्सेदारी 55.35% रही।"
+    },
+    {
+      "id": "ca_en_20261230_1",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "The first co-originated TReDS receivables ABS transaction was executed on which platform?",
+      "options": [
+        "M1xchange",
+        "RXIL",
+        "InvoiceMart",
+        "GeM"
+      ],
+      "correctIndex": 1,
+      "explanation": "It was executed on RXIL on 29 Dec 2026; M1xchange and RXIL are now live for ABS deals."
+    },
+    {
+      "id": "ca_hi_20261230_2",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "India CA",
+      "question": "तटरक्षक के नए Fast Patrol Vessels 'पराक्रम' और 'प्रशस्त' कहाँ लॉन्च हुए?",
+      "options": [
+        "गोवा शिपयार्ड",
+        "कोचीन शिपयार्ड",
+        "मझगांव डॉक, मुंबई",
+        "गार्डन रीच, कोलकाता"
+      ],
+      "correctIndex": 2,
+      "explanation": "दोनों FPV 29 दिसंबर 2026 को Mazagon Dock Shipbuilders, मुंबई में लॉन्च हुए।"
+    },
+    {
+      "id": "ca_en_20261230_2",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "India's trial Index of Services Production grew by how much in October 2026 year-on-year?",
+      "options": [
+        "7.9%",
+        "8.6%",
+        "9.9%",
+        "11.2%"
+      ],
+      "correctIndex": 2,
+      "explanation": "ISP rose 9.9% in Oct 2026 to 128.5 (base 2024-25), MoSPI reported."
+    },
+    {
+      "id": "ca_hi_20261230_3",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "PM E-DRIVE के तहत कितने सार्वजनिक EV चार्जरों के लिए ₹1,177 करोड़ स्वीकृत हुए?",
+      "options": [
+        "8,864",
+        "10,864",
+        "11,864",
+        "14,864"
+      ],
+      "correctIndex": 2,
+      "explanation": "14 राज्यों व 3 UTs में 11,864 सार्वजनिक EV चार्जरों के लिए ₹1,177 करोड़ स्वीकृत हुए।"
+    },
+    {
+      "id": "ca_en_20261230_3",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "Defence CA",
+      "question": "DRDO flight-tested the Pinaka Long Range Guided Rocket on 29 Dec 2026 from where?",
+      "options": [
+        "Pokhran",
+        "Chandipur, Odisha",
+        "Balasore port",
+        "Sriharikota"
+      ],
+      "correctIndex": 1,
+      "explanation": "The test was from Integrated Test Range, Chandipur in Odisha."
+    },
+    {
+      "id": "ca_hi_20261230_4",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "2025-26 में भारत का इलेक्ट्रॉनिक सामान निर्यात कितना रहा?",
+      "options": [
+        "₹3.27 लाख करोड़",
+        "₹4.24 लाख करोड़",
+        "₹2.41 लाख करोड़",
+        "₹5.10 लाख करोड़"
+      ],
+      "correctIndex": 1,
+      "explanation": "इलेक्ट्रॉनिक्स निर्यात 2025-26 में ₹4,24,086 करोड़ रहा, 2024-25 के ₹3,26,987 करोड़ से अधिक।"
+    },
+    {
+      "id": "ca_en_20261230_4",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "How many SVAMITVA Property Cards had been generated as on 22 December 2026?",
+      "options": [
+        "2.29 crore",
+        "3.28 crore",
+        "3.63 crore",
+        "4.10 crore"
+      ],
+      "correctIndex": 2,
+      "explanation": "3.63 crore cards were generated for 2.29 lakh villages; drone survey covered 3.28 lakh villages."
+    },
+    {
+      "id": "ca_hi_20261230_5",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "World CA",
+      "question": "Globe Soccer Awards 2026 में Best Men's Player कौन बना?",
+      "options": [
+        "लामिन यामाल",
+        "क्रिस्टियानो रोनाल्डो",
+        "किलियन एमबापे",
+        "हैरी केन"
+      ],
+      "correctIndex": 2,
+      "explanation": "दुबई में 28 दिसंबर 2026 को एमबापे Best Men's Player और Best Forward बने।"
+    },
+    {
+      "id": "ca_en_20261230_5",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "Who won Serbia's presidential election with 84.75% of votes in December 2026?",
+      "options": [
+        "Ivica Dacic",
+        "Bogoljub Karic",
+        "Radomir Saicic",
+        "Aleksandar Vucic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chemistry professor Radomir Saicic, backed by the student movement, won 84.75%."
+    },
+    {
+      "id": "ca_hi_20261230_6",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Bihar CA / BPSC",
+      "question": "बिहार सरस मेला 2026 में कुल कितने का कारोबार हुआ?",
+      "options": [
+        "₹21 करोड़ से अधिक",
+        "₹31 करोड़ से अधिक",
+        "₹41 करोड़ से अधिक",
+        "₹11 करोड़ से अधिक"
+      ],
+      "correctIndex": 1,
+      "explanation": "गांधी मैदान, पटना में 12-28 दिसंबर के मेले में ₹31 करोड़ से अधिक कारोबार और 18 लाख से अधिक आगंतुक हुए।"
+    },
+    {
+      "id": "ca_en_20261230_6",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "Bihar CA / BPSC",
+      "question": "Patna Junction's new subway was named after whom on 29 December 2026?",
+      "options": [
+        "Rajendra Prasad",
+        "Acharya Kishore Kunal",
+        "Jayaprakash Narayan",
+        "Dashrath Manjhi"
+      ],
+      "correctIndex": 1,
+      "explanation": "It was named 'Padma Shri Acharya Kishore Kunal Underground Path' on his second death anniversary."
+    },
+    {
+      "id": "ca_hi_20261230_7",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "तमिलनाडु ने दिसंबर 2026 में कुल कितने जिलों को सूखा प्रभावित घोषित किया?",
+      "options": [
+        "24",
+        "30",
+        "35",
+        "38"
+      ],
+      "correctIndex": 3,
+      "explanation": "29 दिसंबर को शेष 14 जिले जोड़कर सभी 38 जिले सूखा प्रभावित घोषित हुए; ₹6,000 करोड़ राहत स्वीकृत हुई।"
+    },
+    {
+      "id": "ca_en_20261230_7",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "Rashtrapati Udyan inaugurated at Dehradun on 29 Dec 2026 is spread over about how many acres?",
+      "options": [
+        "52 acres",
+        "82 acres",
+        "132 acres",
+        "212 acres"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rashtrapati Udyan, Dehradun covers about 132 acres and opens to public from 1 Jan 2027."
+    },
+    {
+      "id": "ca_hi_20261230_8",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "महाराष्ट्र मंत्रिमंडल ने बॉम्बे हाई कोर्ट के लिए कितने अतिरिक्त पद स्वीकृत किए?",
+      "options": [
+        "2,313",
+        "3,313",
+        "4,313",
+        "1,313"
+      ],
+      "correctIndex": 1,
+      "explanation": "29 दिसंबर 2026 को बॉम्बे हाई कोर्ट व खंडपीठों के लिए 3,313 अतिरिक्त पद स्वीकृत हुए।"
+    },
+    {
+      "id": "ca_en_20261230_8",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "State CA",
+      "question": "How many limestone blocks in J&K were put up for e-auction in Tranche III?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 blocks: Anantnag 4, Poonch 3 and Rajouri 3."
+    },
+    {
+      "id": "ca_hi_20261230_9",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "29 दिसंबर 2026 को महिला T20I में दक्षिण अफ्रीका ने भारत को कितने रन से हराया?",
+      "options": [
+        "19 रन",
+        "29 रन",
+        "39 रन",
+        "9 रन"
+      ],
+      "correctIndex": 1,
+      "explanation": "दक्षिण अफ्रीका 179/6, भारत 150/9 — अंतर 29 रन रहा।"
+    },
+    {
+      "id": "ca_en_20261230_9",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "Ayushman Vay Vandana cards created for senior citizens aged 70+ by 30 Nov 2026 numbered:",
+      "options": [
+        "1.01 crore",
+        "1.41 crore",
+        "2.41 crore",
+        "0.61 crore"
+      ],
+      "correctIndex": 1,
+      "explanation": "1.41 crore Ayushman Vay Vandana cards had been created by 30 November 2026."
+    },
+    {
+      "id": "ca_hi_20261230_10",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "India CA",
+      "question": "2025-26 में कितने जिलों ने कुष्ठ संचरण अवरोध (Interruption of Transmission) प्राप्त किया?",
+      "options": [
+        "114",
+        "128",
+        "148",
+        "168"
+      ],
+      "correctIndex": 2,
+      "explanation": "148 जिलों ने पिछले पाँच वर्षों में कोई बाल मामला न होने का मानक पूरा किया।"
+    },
+    {
+      "id": "ca_en_20261230_10",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "Lakshadweep won which prize in Best State – Jal Jeevan Mission at the 7th National Water Awards?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Special Mention"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tamil Nadu was first, Lakshadweep second and Haryana third in JJM category."
+    },
+    {
+      "id": "ssc_en_20261230_1",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL",
+      "question": "What is the HCF of 24 and 36?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "24=2^3x3 and 36=2^2x3^2, so HCF=2^2x3=12."
+    },
+    {
+      "id": "ssc_hi_20261230_1",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "SSC GD",
+      "question": "यदि 3x - 7 = 11 है, तो x का मान क्या होगा?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "3x=18, इसलिए x=6।"
+    },
+    {
+      "id": "ssc_en_20261230_2",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "SSC CHSL",
+      "question": "A shopkeeper buys an article for Rs 800 and sells it for Rs 920. Profit percentage is:",
+      "options": [
+        "12%",
+        "15%",
+        "18%",
+        "20%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Profit=120; 120/800x100=15%."
+    },
+    {
+      "id": "rrb_en_20261230_1",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "RRB NTPC",
+      "question": "Headquarters of Northern Railway is located at:",
+      "options": [
+        "Mumbai",
+        "Delhi",
+        "Kolkata",
+        "Chennai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Northern Railway headquarters is at Baroda House, New Delhi."
+    },
+    {
+      "id": "rrb_hi_20261230_1",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "कोंकण रेलवे का मुख्यालय कहाँ स्थित है?",
+      "options": [
+        "मुंबई",
+        "पुणे",
+        "नवी मुंबई",
+        "रत्नागिरी"
+      ],
+      "correctIndex": 2,
+      "explanation": "कोंकण रेलवे कॉर्पोरेशन का मुख्यालय CBD बेलापुर, नवी मुंबई में है।"
+    },
+    {
+      "id": "rrb_en_20261230_2",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "RRB Group D",
+      "question": "Which is the longest railway platform in India by length, at Hubballi?",
+      "options": [
+        "Shri Siddharoodha Swamiji Hubballi",
+        "Gorakhpur",
+        "Kollam",
+        "Kharagpur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hubballi platform is about 1,507 m, recognised as the longest railway platform."
+    },
+    {
+      "id": "upsc_en_20261230_1",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "Money Bill is defined under which Article of the Indian Constitution?",
+      "options": [
+        "Article 110",
+        "Article 112",
+        "Article 368",
+        "Article 324"
+      ],
+      "correctIndex": 0,
+      "explanation": "Article 110 defines Money Bill; Speaker certifies it."
+    },
+    {
+      "id": "upsc_hi_20261230_1",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "संविधान की सातवीं अनुसूची किससे संबंधित है?",
+      "options": [
+        "मौलिक अधिकार",
+        "संघ, राज्य और समवर्ती सूची",
+        "राजभाषा",
+        "पंचायत"
+      ],
+      "correctIndex": 1,
+      "explanation": "सातवीं अनुसूची में संघ सूची, राज्य सूची और समवर्ती सूची हैं।"
+    },
+    {
+      "id": "upsc_en_20261230_2",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims",
+      "question": "The President of India is elected by an electoral college consisting of:",
+      "options": [
+        "All MPs and MLAs",
+        "Elected MPs and elected MLAs of states and UTs with legislatures",
+        "Only Lok Sabha members",
+        "Governors and MPs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 54: elected members of both Houses of Parliament and elected MLAs of states and UTs having legislatures."
+    },
+    {
+      "id": "bank_en_20261230_1",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "IBPS Clerk",
+      "question": "SLR in banking stands for:",
+      "options": [
+        "Statutory Liquidity Ratio",
+        "Standard Lending Rate",
+        "State Liquidity Reserve",
+        "Short Loan Ratio"
+      ],
+      "correctIndex": 0,
+      "explanation": "SLR is Statutory Liquidity Ratio maintained by banks."
+    },
+    {
+      "id": "bank_hi_20261230_1",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "IBPS PO",
+      "question": "NABARD का मुख्यालय कहाँ स्थित है?",
+      "options": [
+        "नई दिल्ली",
+        "मुंबई",
+        "हैदराबाद",
+        "लखनऊ"
+      ],
+      "correctIndex": 1,
+      "explanation": "NABARD (राष्ट्रीय कृषि और ग्रामीण विकास बैंक) का मुख्यालय मुंबई में है; स्थापना 1982 में हुई।"
+    },
+    {
+      "id": "bank_en_20261230_2",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "SBI PO",
+      "question": "UPI was launched in India in which year by NPCI?",
+      "options": [
+        "2014",
+        "2015",
+        "2016",
+        "2018"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unified Payments Interface was launched in 2016 by National Payments Corporation of India."
+    },
+    {
+      "id": "psc_hi_20261230_1",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "BPSC",
+      "question": "बिहार विधान परिषद के कुल सदस्य कितने हैं?",
+      "options": [
+        "63",
+        "75",
+        "78",
+        "96"
+      ],
+      "correctIndex": 1,
+      "explanation": "बिहार विधान परिषद की सदस्य संख्या 75 है।"
+    },
+    {
+      "id": "psc_en_20261230_1",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "State PSC",
+      "question": "Which is the largest district of Rajasthan by area?",
+      "options": [
+        "Bikaner",
+        "Barmer",
+        "Jaisalmer",
+        "Jodhpur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jaisalmer is Rajasthan's largest district by area."
+    },
+    {
+      "id": "psc_hi_20261230_2",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "UPPSC",
+      "question": "उत्तर प्रदेश का राजकीय पशु कौन-सा है?",
+      "options": [
+        "बाघ",
+        "बारहसिंगा",
+        "हाथी",
+        "काला हिरण"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तर प्रदेश का राजकीय पशु बारहसिंगा (Swamp Deer) है।"
+    },
+    {
+      "id": "def_en_20261230_1",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "NDA / CDS",
+      "question": "INS Vikramaditya is a/an:",
+      "options": [
+        "Submarine",
+        "Aircraft carrier",
+        "Destroyer",
+        "Frigate"
+      ],
+      "correctIndex": 1,
+      "explanation": "INS Vikramaditya is an aircraft carrier of the Indian Navy."
+    },
+    {
+      "id": "def_hi_20261230_1",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Agniveer",
+      "question": "सियाचिन ग्लेशियर किस पर्वत श्रेणी में स्थित है?",
+      "options": [
+        "हिंदूकुश",
+        "काराकोरम",
+        "पीर पंजाल",
+        "शिवालिक"
+      ],
+      "correctIndex": 1,
+      "explanation": "सियाचिन ग्लेशियर काराकोरम श्रेणी में स्थित है।"
+    },
+    {
+      "id": "def_en_20261230_2",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "NDA",
+      "question": "The motto of the Indian Air Force, 'Nabha Sparsham Diptam', is taken from:",
+      "options": [
+        "Rigveda",
+        "Bhagavad Gita",
+        "Upanishads",
+        "Ramayana"
+      ],
+      "correctIndex": 1,
+      "explanation": "It is from Chapter 11 of the Bhagavad Gita, meaning 'Touch the sky with glory'."
     }
   ]
 }

@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "subjectId": "up_gk",
+  "updatedAt": "2026-12-30",
+  "questions": [
+    {
+      "id": "up_gk_geo_en_001",
+      "question": "Which river forms the southern boundary of Uttar Pradesh with Madhya Pradesh in the Bundelkhand region?",
+      "options": [
+        "Gomti",
+        "Betwa",
+        "Ghaghara",
+        "Rapti"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Betwa flows through Bundelkhand along the UP-Madhya Pradesh border region.",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • UP Geography",
+      "examIds": [
+        "uppsc_pcs",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_geo",
+      "topic": "Rivers of UP",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - UP Geography",
+      "verified": true
+    },
+    {
+      "id": "up_gk_geo_en_002",
+      "question": "Dudhwa National Park in Uttar Pradesh is located in which district?",
+      "options": [
+        "Pilibhit",
+        "Lakhimpur Kheri",
+        "Bahraich",
+        "Shravasti"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dudhwa National Park lies in Lakhimpur Kheri district near the Nepal border.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • UP Geography",
+      "examIds": [
+        "uppsc_pcs",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_geo",
+      "topic": "National Parks",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - UP Geography & Environment",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_en_001",
+      "question": "The Kakori train action of 1925 took place near which city?",
+      "options": [
+        "Kanpur",
+        "Lucknow",
+        "Agra",
+        "Meerut"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kakori is near Lucknow; revolutionaries looted the train on 9 August 1925.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • UP History",
+      "examIds": [
+        "uppsc_pcs",
+        "up_police_si"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "Freedom Struggle in UP",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - Modern History of UP",
+      "verified": true
+    },
+    {
+      "id": "up_gk_pol_en_001",
+      "question": "How many members are there in the Uttar Pradesh Legislative Assembly?",
+      "options": [
+        "404",
+        "403",
+        "425",
+        "386"
+      ],
+      "correctIndex": 1,
+      "explanation": "UP Vidhan Sabha has 403 elected members.",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • UP Polity",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_pol",
+      "topic": "State Legislature",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - UP Polity",
+      "verified": true
+    },
+    {
+      "id": "up_gk_geo_hi_001",
+      "question": "उत्तर प्रदेश में सबसे अधिक वर्षा वाला क्षेत्र सामान्यतः कौन-सा है?",
+      "options": [
+        "बुंदेलखंड",
+        "तराई क्षेत्र",
+        "पश्चिमी मैदान",
+        "विंध्य क्षेत्र"
+      ],
+      "correctIndex": 1,
+      "explanation": "हिमालय की तलहटी का तराई क्षेत्र UP में सर्वाधिक वर्षा पाता है।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • UP Geography",
+      "examIds": [
+        "uppsc_pcs",
+        "up_police_constable"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_geo",
+      "topic": "Climate of UP",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - UP Geography",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_hi_001",
+      "question": "1857 के विद्रोह में कानपुर से नेतृत्व किसने किया था?",
+      "options": [
+        "रानी लक्ष्मीबाई",
+        "नाना साहेब",
+        "कुंवर सिंह",
+        "बेगम हज़रत महल"
+      ],
+      "correctIndex": 1,
+      "explanation": "कानपुर में नाना साहेब ने 1857 के विद्रोह का नेतृत्व किया; तात्या टोपे उनके सहयोगी थे।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • UP History",
+      "examIds": [
+        "uppsc_pcs",
+        "up_police_si"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "Revolt of 1857",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - Modern History of UP",
+      "verified": true
+    },
+    {
+      "id": "up_gk_pol_hi_001",
+      "question": "उत्तर प्रदेश लोक सेवा आयोग (UPPSC) का मुख्यालय कहाँ है?",
+      "options": [
+        "लखनऊ",
+        "प्रयागराज",
+        "कानपुर",
+        "वाराणसी"
+      ],
+      "correctIndex": 1,
+      "explanation": "UPPSC का मुख्यालय प्रयागराज में स्थित है।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • UP Polity",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_pol",
+      "topic": "Constitutional Bodies",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - UP Polity",
+      "verified": true
+    },
+    {
+      "id": "up_gk_geo_hi_002",
+      "question": "उत्तर प्रदेश का कौन-सा जिला उत्तराखंड और नेपाल दोनों से सीमा साझा करता है?",
+      "options": [
+        "पीलीभीत",
+        "महराजगंज",
+        "बलरामपुर",
+        "श्रावस्ती"
+      ],
+      "correctIndex": 0,
+      "explanation": "पीलीभीत उत्तर प्रदेश के उत्तर-पश्चिमी तराई में उत्तराखंड और नेपाल दोनों से सीमा साझा करता है।",
+      "category": "state_psc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • UP Geography",
+      "examIds": [
+        "uppsc_pcs"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_geo",
+      "topic": "District Geography",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - UP Geography",
+      "verified": true
+    }
+  ]
+}

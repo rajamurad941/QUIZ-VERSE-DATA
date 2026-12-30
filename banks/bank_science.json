@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "subjectId": "science",
+  "updatedAt": "2026-12-30",
+  "questions": [
+    {
+      "id": "sci_phy_en_001",
+      "question": "Which law states that every action has an equal and opposite reaction?",
+      "options": [
+        "Newton's first law",
+        "Newton's second law",
+        "Newton's third law",
+        "Law of gravitation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Newton's third law of motion: action and reaction are equal and opposite.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Physics",
+      "examIds": [
+        "ssc_gd",
+        "rrb_group_d",
+        "agniveer"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_phy",
+      "topic": "Laws of Motion",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Physics",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_en_001",
+      "question": "Chemical formula of baking soda is:",
+      "options": [
+        "Na2CO3",
+        "NaHCO3",
+        "CaCO3",
+        "NaOH"
+      ],
+      "correctIndex": 1,
+      "explanation": "Baking soda is sodium bicarbonate, NaHCO3; washing soda is Na2CO3.10H2O.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Chemistry",
+      "examIds": [
+        "ssc_gd",
+        "rrb_ntpc",
+        "ssc_mts"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Acids Bases Salts",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_bio_en_001",
+      "question": "Which blood cells carry oxygen in the human body?",
+      "options": [
+        "White blood cells",
+        "Platelets",
+        "Red blood cells",
+        "Plasma cells"
+      ],
+      "correctIndex": 2,
+      "explanation": "Red blood cells contain haemoglobin which carries oxygen.",
+      "category": "railways",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "10TH • Biology",
+      "examIds": [
+        "rrb_group_d",
+        "ssc_gd",
+        "agniveer"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_bio",
+      "topic": "Human Body",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "RRB Official Syllabus - General Science Biology",
+      "verified": true
+    },
+    {
+      "id": "sci_phy_en_002",
+      "question": "Unit of electrical resistance is:",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Resistance is measured in ohm; V=IR (Ohm's law).",
+      "category": "railways",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "12TH • Physics",
+      "examIds": [
+        "rrb_alp",
+        "ssc_cgl"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_phy",
+      "topic": "Electricity",
+      "level": "12th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "RRB ALP Official Syllabus - Physics",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_hi_001",
+      "question": "नींबू में मुख्यतः कौन-सा अम्ल पाया जाता है?",
+      "options": [
+        "एसिटिक अम्ल",
+        "साइट्रिक अम्ल",
+        "लैक्टिक अम्ल",
+        "ऑक्सैलिक अम्ल"
+      ],
+      "correctIndex": 1,
+      "explanation": "नींबू व खट्टे फलों में साइट्रिक अम्ल होता है; सिरके में एसिटिक अम्ल।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Chemistry",
+      "examIds": [
+        "ssc_gd",
+        "rrb_group_d",
+        "bihar_police"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Acids in Daily Life",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_bio_hi_001",
+      "question": "मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?",
+      "options": [
+        "अग्न्याशय",
+        "यकृत (लीवर)",
+        "थायरॉइड",
+        "पिट्यूटरी"
+      ],
+      "correctIndex": 1,
+      "explanation": "यकृत मानव शरीर की सबसे बड़ी ग्रंथि है और पित्त बनाती है।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Biology",
+      "examIds": [
+        "ssc_gd",
+        "rrb_ntpc",
+        "up_police_constable"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_bio",
+      "topic": "Human Body",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - General Science Biology",
+      "verified": true
+    },
+    {
+      "id": "sci_phy_hi_001",
+      "question": "प्रकाश की चाल निर्वात में लगभग कितनी है?",
+      "options": [
+        "3×10^6 m/s",
+        "3×10^8 m/s",
+        "3×10^10 m/s",
+        "1.5×10^8 m/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "निर्वात में प्रकाश की चाल लगभग 3×10^8 मीटर प्रति सेकंड है।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "12TH • Physics",
+      "examIds": [
+        "upsc_nda",
+        "ssc_cgl",
+        "rrb_alp"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_phy",
+      "topic": "Optics",
+      "level": "12th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "NDA Official Syllabus - Physics",
+      "verified": true
+    },
+    {
+      "id": "sci_bio_hi_002",
+      "question": "DNA की द्विकुंडली (double helix) संरचना का मॉडल किसने दिया?",
+      "options": [
+        "डार्विन और लैमार्क",
+        "वाटसन और क्रिक",
+        "मेंडल और मॉर्गन",
+        "पाश्चर और कोच"
+      ],
+      "correctIndex": 1,
+      "explanation": "वाटसन और क्रिक ने 1953 में DNA double helix मॉडल प्रस्तावित किया।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "12TH • Biology",
+      "examIds": [
+        "upsc_cse",
+        "ssc_cgl",
+        "cuet_ug"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_bio",
+      "topic": "Genetics",
+      "level": "12th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC Official Syllabus - General Science",
+      "verified": true
+    }
+  ]
+}
