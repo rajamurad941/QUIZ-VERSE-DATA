@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "subjectId": "pedagogy",
+  "updatedAt": "2026-12-31",
+  "questions": [
+    {
+      "id": "ped_cdp_en_001",
+      "question": "According to Piaget, a child in the concrete operational stage (about 7-11 years) is characteristically able to:",
+      "options": [
+        "Reason purely hypothetically about abstract propositions",
+        "Show object permanence for the first time",
+        "Use only reflex actions to explore the world",
+        "Apply logical, reversible operations such as conservation to concrete objects and events"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Piaget's concrete operational stage, children master conservation and reversible logical operations on concrete material, while abstract hypothetical reasoning develops in the formal operational stage.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "kvs_nvs",
+        "bpsc_tre"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "Piaget Cognitive Development",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    },
+    {
+      "id": "ped_cdp_en_002",
+      "question": "In Vygotsky's theory, the Zone of Proximal Development (ZPD) refers to:",
+      "options": [
+        "The age range in which a child learns fastest",
+        "The gap between what a learner can do independently and what the learner can do with guidance from a more knowledgeable other",
+        "The physical space in a classroom reserved for group work",
+        "The difference between a child's height and weight development"
+      ],
+      "correctIndex": 1,
+      "explanation": "The ZPD is the distance between a learner's independent problem-solving level and the higher level achievable with guidance from a teacher or more capable peer.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "kvs_nvs",
+        "bpsc_tre"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "Vygotsky and Social Learning",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    },
+    {
+      "id": "ped_cdp_en_003",
+      "question": "A person who judges right and wrong mainly by upholding law, duty and social order is, in Kohlberg's theory, at which level of moral development?",
+      "options": [
+        "Pre-conventional level",
+        "Post-conventional level",
+        "Conventional level",
+        "Sensorimotor level"
+      ],
+      "correctIndex": 2,
+      "explanation": "Maintaining law and social order is Stage 4 of Kohlberg's conventional level; sensorimotor is a Piagetian stage, not a Kohlberg level.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "kvs_nvs"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "Kohlberg Moral Development",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    },
+    {
+      "id": "ped_cdp_en_004",
+      "question": "Under Section 12(1)(c) of the RTE Act, 2009, private unaided schools must admit children from weaker sections and disadvantaged groups to at least what share of entry-level seats?",
+      "options": [
+        "25%",
+        "10%",
+        "15%",
+        "50%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Section 12(1)(c) of the RTE Act requires at least 25% of entry-level seats in private unaided schools for children from weaker sections and disadvantaged groups, with free education.",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "kvs_nvs",
+        "bpsc_tre"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "RTE Act Provisions",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    },
+    {
+      "id": "ped_cdp_hi_001",
+      "question": "पियाजे के अनुसार वस्तु-स्थायित्व (object permanence) — छिपी हुई वस्तु का अस्तित्व बने रहने की समझ — मुख्यतः किस अवस्था में विकसित होती है?",
+      "options": [
+        "पूर्व-संक्रियात्मक अवस्था",
+        "संवेदी-गत्यात्मक (sensorimotor) अवस्था",
+        "मूर्त संक्रियात्मक अवस्था",
+        "औपचारिक संक्रियात्मक अवस्था"
+      ],
+      "correctIndex": 1,
+      "explanation": "वस्तु-स्थायित्व पियाजे की संवेदी-गत्यात्मक अवस्था (जन्म से लगभग 2 वर्ष) की प्रमुख उपलब्धि है, जब शिशु समझता है कि वस्तुएँ दृष्टि से ओझल होने पर भी विद्यमान रहती हैं।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "kvs_nvs",
+        "bpsc_tre"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "Piaget Cognitive Development",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    },
+    {
+      "id": "ped_cdp_hi_002",
+      "question": "वायगोत्सकी के संदर्भ में 'मचान' (scaffolding) का अर्थ है:",
+      "options": [
+        "शिक्षक द्वारा दी जाने वाली अस्थायी सहायता, जो शिक्षार्थी की क्षमता बढ़ने पर धीरे-धीरे हटाई जाती है",
+        "शिक्षार्थी को स्थायी रूप से तैयार उत्तर देना",
+        "कक्षा में अनुशासन हेतु दंड का प्रयोग",
+        "केवल परीक्षा के समय सहायता देना"
+      ],
+      "correctIndex": 0,
+      "explanation": "Scaffolding में शिक्षक या अधिक जानकार साथी अस्थायी सहारा देता है और शिक्षार्थी के आत्मनिर्भर होते ही वह सहारा क्रमशः हटा लिया जाता है।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "kvs_nvs"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "Vygotsky and Social Learning",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    },
+    {
+      "id": "ped_cdp_hi_003",
+      "question": "राष्ट्रीय पाठ्यचर्या रूपरेखा (NCF) 2005 का एक मार्गदर्शक सिद्धांत कौन-सा है?",
+      "options": [
+        "रटकर याद करने को बढ़ावा देना",
+        "पाठ्यपुस्तक को ही ज्ञान का एकमात्र स्रोत मानना",
+        "ज्ञान को विद्यालय के बाहर के जीवन से जोड़ना",
+        "परीक्षा का बोझ बढ़ाना"
+      ],
+      "correctIndex": 2,
+      "explanation": "NCF 2005 के मार्गदर्शक सिद्धांतों में ज्ञान को विद्यालय के बाहर के जीवन से जोड़ना और रटने की प्रवृत्ति से हटकर समझ आधारित अधिगम शामिल है।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "kvs_nvs",
+        "bpsc_tre"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "NCF 2005",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    },
+    {
+      "id": "ped_cdp_hi_004",
+      "question": "RTE अधिनियम, 2009 की अनुसूची के अनुसार प्राथमिक स्तर (कक्षा 1-5) पर छात्र-शिक्षक अनुपात (PTR) कितना निर्धारित है?",
+      "options": [
+        "20:1",
+        "25:1",
+        "35:1",
+        "30:1"
+      ],
+      "correctIndex": 3,
+      "explanation": "RTE अनुसूची में प्राथमिक स्तर (कक्षा 1-5) के लिए PTR 30:1 और उच्च प्राथमिक स्तर (कक्षा 6-8) के लिए 35:1 निर्धारित है।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • Pedagogy",
+      "examIds": [
+        "ctet",
+        "uptet_supertet",
+        "bihar_stet",
+        "maha_tet",
+        "bpsc_tre"
+      ],
+      "subjectId": "pedagogy",
+      "chapterId": "ped_cdp",
+      "topic": "RTE Act Provisions",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "CTET Official Syllabus - Child Development and Pedagogy (ped_cdp)",
+      "verified": true
+    }
+  ]
+}

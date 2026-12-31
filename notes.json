@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "notes": [
     {
       "id": "note_20261227_1",
@@ -73,6 +73,22 @@
       "type": "One-Liner",
       "language": "English",
       "content": "• pH 7 = neutral (pure water at 25°C)\n• pH < 7 = acidic; pH > 7 = alkaline/basic\n• Lemon juice pH ~2; vinegar ~3; milk ~6.5\n• Human blood pH ~7.4; sea water ~8.1\n• pH scale was given by S.P.L. Sørensen (1909)"
+    },
+    {
+      "id": "note_20261231_1",
+      "title": "हिंदी व्याकरण — संधि पहचान की आसान ट्रिक",
+      "subject": "Hindi Grammar",
+      "type": "Trick",
+      "language": "Hindi",
+      "content": "• दीर्घ संधि: अ/आ + अ/आ = आ — विद्या + आलय = विद्यालय\n• गुण संधि: अ/आ + इ/ई = ए, अ/आ + उ/ऊ = ओ — महा + उत्सव = महोत्सव\n• वृद्धि संधि: अ/आ + ए/ऐ = ऐ, अ/आ + ओ/औ = औ — सदा + एव = सदैव\n• यण संधि: इ/ई के बाद भिन्न स्वर आए तो 'य्' बनता है — इति + आदि = इत्यादि\n• ट्रिक: पहले शब्द का अंतिम स्वर + दूसरे शब्द का पहला स्वर देखो, संधि खुद पहचान में आएगी"
+    },
+    {
+      "id": "note_20261231_2",
+      "title": "Banking Terms — KYC, PAN, MICR, SWIFT & More",
+      "subject": "Banking",
+      "type": "One-Liner",
+      "language": "English",
+      "content": "• KYC — Know Your Customer: identity/address verification before opening an account\n• PAN — Permanent Account Number: 10-character alphanumeric ID issued by the Income Tax Department\n• MICR — Magnetic Ink Character Recognition: 9-digit code printed on cheques\n• BBPS — Bharat Bill Payment System: one-stop platform for utility and other bill payments\n• SWIFT — Society for Worldwide Interbank Financial Telecommunication: used for international transfers\n• CTS — Cheque Truncation System: electronic image of a cheque instead of physical movement\n• NACH — National Automated Clearing House: bulk, repetitive transactions like EMI and salary\n• AePS — Aadhaar enabled Payment System: banking using Aadhaar number and fingerprint"
     }
   ]
 }

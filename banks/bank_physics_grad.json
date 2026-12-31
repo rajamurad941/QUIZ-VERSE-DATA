@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "subjectId": "physics_grad",
+  "updatedAt": "2026-12-31",
+  "questions": [
+    {
+      "id": "sci_g_mech_en_001",
+      "question": "For a Hamiltonian H(q,p,t), Hamilton's equations of motion are:",
+      "options": [
+        "q̇ = -∂H/∂p and ṗ = ∂H/∂q",
+        "q̇ = ∂H/∂p and ṗ = -∂H/∂q",
+        "q̇ = ∂H/∂q and ṗ = ∂H/∂p",
+        "q̇ = -∂H/∂q and ṗ = -∂H/∂p"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hamilton's equations are q̇ = ∂H/∂p and ṗ = -∂H/∂q for each generalised coordinate q and its conjugate momentum p.",
+      "category": "upsc",
+      "difficulty": "Hard",
+      "language": "en",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Hamiltonian Mechanics",
+      "level": "Technical/PG",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    },
+    {
+      "id": "sci_g_mech_en_002",
+      "question": "A particle moves under a central force directed along its position vector from a fixed centre. Which quantity is necessarily conserved?",
+      "options": [
+        "Its linear momentum",
+        "Its kinetic energy alone",
+        "Its angular momentum about the centre",
+        "Its speed"
+      ],
+      "correctIndex": 2,
+      "explanation": "For a central force, torque about the centre is r × F = 0 because F is parallel to r, so angular momentum about the centre is conserved.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Central Force Motion",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    },
+    {
+      "id": "sci_g_mech_en_003",
+      "question": "The moment of inertia of a uniform solid sphere of mass M and radius R about a diameter is:",
+      "options": [
+        "(2/5)MR²",
+        "(2/3)MR²",
+        "(1/2)MR²",
+        "(7/5)MR²"
+      ],
+      "correctIndex": 0,
+      "explanation": "A uniform solid sphere has moment of inertia (2/5)MR² about a diameter; (2/3)MR² is for a thin hollow spherical shell.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Rigid Body Dynamics",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    },
+    {
+      "id": "sci_g_mech_en_004",
+      "question": "For a free particle of rest mass m, momentum p and total relativistic energy E, the correct relation is:",
+      "options": [
+        "E = pc for every particle",
+        "E² = p²c² - (mc²)²",
+        "E = mc² + pc",
+        "E² = p²c² + (mc²)²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The relativistic energy-momentum relation is E² = p²c² + (mc²)²; it reduces to E = pc only when m = 0.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Special Relativity Basics",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    },
+    {
+      "id": "sci_g_mech_hi_001",
+      "question": "यदि किसी तंत्र का लैग्रेंजियन L किसी व्यापीकृत निर्देशांक q_k पर निर्भर नहीं करता (q_k चक्रीय है), तो क्या संरक्षित रहता है?",
+      "options": [
+        "स्वयं निर्देशांक q_k",
+        "कुल गतिज ऊर्जा",
+        "q_k का संयुग्मी संवेग p_k = ∂L/∂q̇_k",
+        "विभव ऊर्जा"
+      ],
+      "correctIndex": 2,
+      "explanation": "q_k चक्रीय होने पर ∂L/∂q_k = 0, अतः लैग्रेंज समीकरण से संयुग्मी संवेग p_k = ∂L/∂q̇_k समय के साथ संरक्षित रहता है।",
+      "category": "upsc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Lagrangian Mechanics",
+      "level": "Technical/PG",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    },
+    {
+      "id": "sci_g_mech_hi_002",
+      "question": "अवमंदित दोलक का समीकरण ẍ + 2βẋ + ω₀²x = 0 है। हल्के अवमंदन में इसका गुणता गुणांक (Q-factor) होगा:",
+      "options": [
+        "2β/ω₀",
+        "ω₀/(2β)",
+        "ω₀/β",
+        "β/ω₀"
+      ],
+      "correctIndex": 1,
+      "explanation": "दिए गए रूप ẍ + 2βẋ + ω₀²x = 0 में गुणता गुणांक Q = ω₀/(2β) होता है; β जितना छोटा, दोलन उतना ही तीक्ष्ण और दीर्घजीवी होता है।",
+      "category": "upsc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Damped Oscillations",
+      "level": "Technical/PG",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    },
+    {
+      "id": "sci_g_mech_hi_003",
+      "question": "द्रव्यमान m₁ और m₂ वाले दो पिंडों के तंत्र का समानीत द्रव्यमान (reduced mass) μ क्या है?",
+      "options": [
+        "m₁ + m₂",
+        "(m₁ + m₂)/(m₁m₂)",
+        "√(m₁m₂)",
+        "m₁m₂/(m₁ + m₂)"
+      ],
+      "correctIndex": 3,
+      "explanation": "दो-पिंड समस्या में समानीत द्रव्यमान μ = m₁m₂/(m₁ + m₂) होता है, जिससे सापेक्ष गति एक-पिंड समस्या में बदल जाती है।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Two-Body Problem",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    },
+    {
+      "id": "sci_g_mech_hi_004",
+      "question": "एक घड़ी प्रेक्षक के सापेक्ष नियत चाल v से चल रही है। घड़ी का उचित समय अंतराल Δτ है और γ = 1/√(1 - v²/c²) > 1 है। प्रेक्षक द्वारा मापा गया समय अंतराल Δt होगा:",
+      "options": [
+        "Δt = γΔτ, अर्थात Δτ से अधिक",
+        "Δt = Δτ/γ, अर्थात Δτ से कम",
+        "Δt = Δτ, कोई परिवर्तन नहीं",
+        "Δt = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "काल-विस्तारण (time dilation) के अनुसार गतिमान घड़ी धीमी चलती प्रतीत होती है: Δt = γΔτ, जहाँ γ > 1 है।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • Mechanics",
+      "examIds": [
+        "ugc_net",
+        "upsc_cse"
+      ],
+      "subjectId": "physics_grad",
+      "chapterId": "sci_g_mech",
+      "topic": "Special Relativity Basics",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UGC NET Physical Sciences Official Syllabus - Classical Mechanics (sci_g_mech)",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "subjectId": "banking_awareness",
+  "updatedAt": "2026-12-31",
+  "questions": [
+    {
+      "id": "bnk_rbi_en_001",
+      "question": "Which statement about the Standing Deposit Facility (SDF) of the RBI is correct?",
+      "options": [
+        "It is the ceiling of the LAF corridor at which banks borrow from the RBI",
+        "It provides long-term refinance to banks against infrastructure loans",
+        "Introduced in April 2022, it is the floor of the LAF corridor where banks park surplus funds with the RBI without collateral",
+        "It is a reserve requirement maintained by banks in gold"
+      ],
+      "correctIndex": 2,
+      "explanation": "The SDF, introduced in April 2022, replaced the fixed-rate reverse repo as the floor of the liquidity adjustment facility corridor; banks deposit surplus funds with the RBI without collateral.",
+      "category": "banking",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "sbi_po",
+        "rbi_grade_b"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "Monetary Policy Tools - SDF",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    },
+    {
+      "id": "bnk_rbi_en_002",
+      "question": "Under the Marginal Standing Facility (MSF), scheduled commercial banks can:",
+      "options": [
+        "Borrow overnight from the RBI at a penal rate above the repo rate, dipping into their SLR holdings up to a prescribed limit",
+        "Deposit surplus funds with the RBI below the repo rate without collateral",
+        "Borrow from the RBI for five years at the repo rate",
+        "Claim exemption from maintaining the CRR"
+      ],
+      "correctIndex": 0,
+      "explanation": "MSF is an overnight emergency borrowing window at a penal rate above the repo rate, against SLR securities up to a prescribed limit; it forms the ceiling of the LAF corridor.",
+      "category": "banking",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "sbi_po",
+        "ibps_clerk",
+        "rbi_grade_b"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "Monetary Policy Tools - MSF",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    },
+    {
+      "id": "bnk_rbi_en_003",
+      "question": "India's flexible inflation targeting framework requires the RBI to keep inflation at:",
+      "options": [
+        "5% WPI inflation with a tolerance of ±1 percentage point",
+        "2% CPI inflation with a tolerance of ±1 percentage point",
+        "6% GDP-deflator inflation with a tolerance of ±2 percentage points",
+        "4% CPI inflation with a tolerance of ±2 percentage points"
+      ],
+      "correctIndex": 3,
+      "explanation": "The inflation target under the amended RBI Act framework is 4% consumer price index (CPI) inflation with a tolerance band of ±2 percentage points.",
+      "category": "banking",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "sbi_po",
+        "rbi_grade_b"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "Inflation Targeting",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    },
+    {
+      "id": "bnk_rbi_en_004",
+      "question": "Which expert committee recommended adopting CPI inflation as the nominal anchor of monetary policy and setting up a Monetary Policy Committee in India?",
+      "options": [
+        "Narasimham Committee",
+        "Urjit Patel Committee",
+        "Nachiket Mor Committee",
+        "P. J. Nayak Committee"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Expert Committee chaired by Urjit Patel recommended a CPI-based inflation anchor and a Monetary Policy Committee, leading to India's flexible inflation targeting framework.",
+      "category": "banking",
+      "difficulty": "Hard",
+      "language": "en",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "rbi_grade_b"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "Banking and Monetary Policy Committees",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    },
+    {
+      "id": "bnk_rbi_hi_001",
+      "question": "भारतीय रिज़र्व बैंक (RBI) का राष्ट्रीयकरण कब हुआ था?",
+      "options": [
+        "1 जनवरी 1949",
+        "1 अप्रैल 1935",
+        "15 अगस्त 1947",
+        "1 जनवरी 1950"
+      ],
+      "correctIndex": 0,
+      "explanation": "RBI की स्थापना 1 अप्रैल 1935 को हुई थी, जबकि उसका राष्ट्रीयकरण 1 जनवरी 1949 को हुआ और वह पूर्णतः सरकार के स्वामित्व में आया।",
+      "category": "banking",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "sbi_po",
+        "ibps_clerk",
+        "rbi_grade_b"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "RBI History and Functions",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    },
+    {
+      "id": "bnk_rbi_hi_002",
+      "question": "नकद आरक्षित अनुपात (CRR) के अंतर्गत RBI के पास रखे गए बैंकों के नकद शेष पर ब्याज के संबंध में सही कथन है:",
+      "options": [
+        "RBI रेपो दर से ब्याज देता है",
+        "RBI बचत खाता दर से ब्याज देता है",
+        "RBI केवल अनुसूचित बैंकों को ब्याज देता है",
+        "RBI इस शेष पर कोई ब्याज नहीं देता"
+      ],
+      "correctIndex": 3,
+      "explanation": "CRR के तहत RBI के पास रखे नकद शेष पर बैंकों को कोई ब्याज नहीं मिलता; यह मौद्रिक नीति का एक आरक्षित-आधारित साधन है।",
+      "category": "banking",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "sbi_po",
+        "ibps_clerk",
+        "rbi_grade_b"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "Monetary Policy Tools - CRR",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    },
+    {
+      "id": "bnk_rbi_hi_003",
+      "question": "भारत में एक रुपये के नोट और सिक्के कौन जारी करता है?",
+      "options": [
+        "भारतीय रिज़र्व बैंक",
+        "भारत सरकार का वित्त मंत्रालय",
+        "भारतीय स्टेट बैंक",
+        "वित्त आयोग"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक रुपये के नोट और सभी सिक्के भारत सरकार (वित्त मंत्रालय) जारी करती है; RBI इन्हें परिचालन में डालता है, जबकि अन्य करेंसी नोट RBI जारी करता है।",
+      "category": "banking",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "ibps_clerk",
+        "sbi_po"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "RBI Currency Function",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    },
+    {
+      "id": "bnk_rbi_hi_004",
+      "question": "1991 में गठित किस समिति ने भारत में बैंकिंग क्षेत्र सुधारों (जैसे ब्याज दरों का विनियमन-मुक्तीकरण और विवेकपूर्ण मानदंड) की सिफ़ारिश की थी?",
+      "options": [
+        "उर्जित पटेल समिति",
+        "नचिकेत मोर समिति",
+        "नरसिंहम समिति",
+        "पी. जे. नायक समिति"
+      ],
+      "correctIndex": 2,
+      "explanation": "एम. नरसिंहम की अध्यक्षता वाली वित्तीय प्रणाली समिति (1991) ने बैंकिंग क्षेत्र सुधारों की नींव रखी, जिनमें ब्याज दरों का क्रमिक विनियमन-मुक्तीकरण और विवेकपूर्ण मानदंड शामिल थे।",
+      "category": "banking",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • Banking Awareness",
+      "examIds": [
+        "ibps_po",
+        "sbi_po",
+        "rbi_grade_b"
+      ],
+      "subjectId": "banking_awareness",
+      "chapterId": "bnk_rbi",
+      "topic": "Banking Reform Committees",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "IBPS PO / RBI Grade B Official Syllabus - Banking Awareness: RBI and Monetary Policy (bnk_rbi)",
+      "verified": true
+    }
+  ]
+}

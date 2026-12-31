@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "questions": [
     {
       "id": "ca_hi_20261227_1",
@@ -2081,6 +2081,550 @@
       ],
       "correctIndex": 1,
       "explanation": "It is from Chapter 11 of the Bhagavad Gita, meaning 'Touch the sky with glory'."
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 1,
+      "difficulty": "Easy",
+      "examTag": "India CA",
+      "explanation": "सही उत्तर पवन कपूर है; 1990 बैच के IFS अधिकारी कपूर ने 30 दिसंबर 2026 को विक्रम मिसरी का स्थान लिया, जैसा कि विदेश मंत्रालय ने बताया।",
+      "id": "ca_hi_20261231_1",
+      "language": "Hindi",
+      "options": [
+        "विक्रम मिसरी",
+        "पवन कपूर",
+        "रंधीर जायसवाल",
+        "अजीत डोभाल"
+      ],
+      "question": "30 दिसंबर 2026 को भारत के 36वें विदेश सचिव का कार्यभार किसने संभाला?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 2,
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "explanation": "Seven Bills were passed by both Houses in the Winter Session ending 30 December 2026, according to the Ministry of Parliamentary Affairs.",
+      "id": "ca_en_20261231_1",
+      "language": "English",
+      "options": [
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "question": "How many Bills were passed by both Houses in Parliament's Winter Session that ended on 30 December 2026?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 1,
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "explanation": "सही उत्तर 31.8% है; PIB के 30 दिसंबर 2026 के बैकग्राउंडर के अनुसार यह अनुपात 2005-06 के 67% से घटकर 2019-21 में 31.8% हुआ।",
+      "id": "ca_hi_20261231_2",
+      "language": "Hindi",
+      "options": [
+        "11.7%",
+        "31.8%",
+        "34.8%",
+        "67%"
+      ],
+      "question": "PIB के अनुसार 2019-21 में अनुसूचित जनजातियों में बहुआयामी गरीबी मुख्य गणना अनुपात कितना रह गया?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 3,
+      "difficulty": "Easy",
+      "examTag": "India CA",
+      "explanation": "The draft proposes 75 years, up from 70 years, as reported by PIB on 30 December 2026.",
+      "id": "ca_en_20261231_2",
+      "language": "English",
+      "options": [
+        "72 years",
+        "73 years",
+        "74 years",
+        "75 years"
+      ],
+      "question": "The NMC draft reported on 30 December 2026 proposes raising the upper age limit for medical faculty to what age?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 2,
+      "difficulty": "Hard",
+      "examTag": "India CA",
+      "explanation": "सही उत्तर ₹900 करोड़ है; ₹2,814 करोड़ की योजना में निकेल हेतु सीमा ₹900 करोड़ और लिथियम हेतु ₹500 करोड़ प्रति लाभार्थी है।",
+      "id": "ca_hi_20261231_3",
+      "language": "Hindi",
+      "options": [
+        "₹500 करोड़",
+        "₹750 करोड़",
+        "₹900 करोड़",
+        "₹2,814 करोड़"
+      ],
+      "question": "महत्वपूर्ण खनिज प्रसंस्करण योजना में निकेल संयंत्र हेतु प्रति लाभार्थी अधिकतम पूंजी सहायता कितनी है?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 1,
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "explanation": "The train's power output is 2,400 kW, as stated by the Railways Minister in the Lok Sabha on 30 December 2026.",
+      "id": "ca_en_20261231_3",
+      "language": "English",
+      "options": [
+        "1,200 kW",
+        "2,400 kW",
+        "3,600 kW",
+        "750 kW"
+      ],
+      "question": "What is the power output of India's indigenous hydrogen train whose Sonipat-Delhi testing was completed in December 2026?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 3,
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "explanation": "सही उत्तर ₹32,505 करोड़ है; MSME मंत्रालय के 30 दिसंबर 2026 के आंकड़ों में पाँच वर्ष की कुल खादी बिक्री यही बताई गई।",
+      "id": "ca_hi_20261231_4",
+      "language": "Hindi",
+      "options": [
+        "₹7,868.74 करोड़",
+        "₹15,421.97 करोड़",
+        "₹21,416.34 करोड़",
+        "₹32,505 करोड़"
+      ],
+      "question": "2021-22 से 2025-26 के पाँच वर्षों में कुल खादी बिक्री कितनी रही?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 0,
+      "difficulty": "Hard",
+      "examTag": "India CA",
+      "explanation": "Report No. 290 is titled 'Sentencing Policy in India: Principles, Guidelines and Institutional Reforms' and was submitted on 30 December 2026.",
+      "id": "ca_en_20261231_4",
+      "language": "English",
+      "options": [
+        "Sentencing policy in India",
+        "Electoral reforms",
+        "Uniform civil code",
+        "Data protection"
+      ],
+      "question": "Law Commission Report No. 290, submitted on 30 December 2026, deals with which subject?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 2,
+      "difficulty": "Easy",
+      "examTag": "World CA",
+      "explanation": "सही उत्तर कांगो लोकतांत्रिक गणराज्य है; UN News ने 30 दिसंबर 2026 को वहाँ 14,000 से अधिक मामले और 7,184 मौतें बताईं।",
+      "id": "ca_hi_20261231_5",
+      "language": "Hindi",
+      "options": [
+        "सूडान",
+        "यमन",
+        "कांगो लोकतांत्रिक गणराज्य",
+        "थाईलैंड"
+      ],
+      "question": "दिसंबर 2026 में इबोला के 14,000 से अधिक पुष्ट मामले किस देश में दर्ज किए गए?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 0,
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "explanation": "UNIFIL is deployed in southern Lebanon; UN News reported on 30 December 2026 that its mandate expires on 31 December.",
+      "id": "ca_en_20261231_5",
+      "language": "English",
+      "options": [
+        "Lebanon",
+        "Syria",
+        "Cyprus",
+        "Mali"
+      ],
+      "question": "UNIFIL, whose mandate was ending on 31 December 2026, is a UN peacekeeping force deployed in which country?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 2,
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "explanation": "सही उत्तर 2-1 है; दक्षिण अफ्रीका ने पोटचेफस्ट्रूम में तीसरा T20I सात विकेट से जीतकर श्रृंखला अपने नाम की।",
+      "id": "ca_hi_20261231_6",
+      "language": "Hindi",
+      "options": [
+        "1-0",
+        "2-0",
+        "2-1",
+        "3-0"
+      ],
+      "question": "30 दिसंबर 2026 को तीसरा महिला T20I जीतकर दक्षिण अफ्रीका ने भारत के विरुद्ध श्रृंखला किस अंतर से जीती?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 1,
+      "difficulty": "Easy",
+      "examTag": "Bihar CA / BPSC",
+      "explanation": "Licchavi University will be established in Vaishali district under the Bihar Special Universities Act, 2026, as approved on 30 December 2026.",
+      "id": "ca_en_20261231_6",
+      "language": "English",
+      "options": [
+        "Nalanda",
+        "Vaishali",
+        "Patna",
+        "Buxar"
+      ],
+      "question": "Licchavi University, approved by the Bihar Cabinet on 30 December 2026, will be established in which district?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 2,
+      "difficulty": "Medium",
+      "examTag": "Bihar CA / BPSC",
+      "explanation": "सही उत्तर 1,00,000 है; 30 दिसंबर 2026 को स्वीकृत योजना में तीन वर्षों में एक लाख संयंत्र और ₹350 करोड़ व्यय प्रस्तावित है।",
+      "id": "ca_hi_20261231_7",
+      "language": "Hindi",
+      "options": [
+        "50,000",
+        "75,000",
+        "1,00,000",
+        "2,00,000"
+      ],
+      "question": "मुख्यमंत्री बायोगैस दीदी योजना के तहत बिहार में कितने बायोगैस संयंत्र लगाए जाने हैं?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 2,
+      "difficulty": "Hard",
+      "examTag": "State CA",
+      "explanation": "Each eligible woman will receive ₹20,000 in two instalments of ₹10,000 under the Baini-Bhuli scheme launched in Rudraprayag on 30 December 2026.",
+      "id": "ca_en_20261231_7",
+      "language": "English",
+      "options": [
+        "₹10,000",
+        "₹15,000",
+        "₹20,000",
+        "₹25,000"
+      ],
+      "question": "Under Uttarakhand's Baini-Bhuli scheme launched on 30 December 2026, what total assistance will each eligible woman receive?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 2,
+      "difficulty": "Easy",
+      "examTag": "State CA",
+      "explanation": "सही उत्तर ₹6,000 है; मुख्यमंत्री ने 30 दिसंबर 2026 को 71 लाख किसानों को ₹9,000 करोड़ देने की घोषणा करते हुए यह दर बताई।",
+      "id": "ca_hi_20261231_8",
+      "language": "Hindi",
+      "options": [
+        "₹4,000",
+        "₹5,000",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "question": "रायथु भरोसा योजना के तहत तेलंगाना में प्रति एकड़ प्रति फसल मौसम कितनी सहायता दी जाती है?"
+    },
+    {
+      "category": "current_affairs",
+      "correctIndex": 1,
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "explanation": "The plan covers 1,089 government schools, with two caretakers for schools having more than 1,500 students.",
+      "id": "ca_en_20261231_8",
+      "language": "English",
+      "options": [
+        "989",
+        "1,089",
+        "1,500",
+        "2,080"
+      ],
+      "question": "Delhi's campus caretaker plan announced on 30 December 2026 covers how many government schools?"
+    },
+    {
+      "id": "ssc_en_20261231_1",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL",
+      "question": "Choose the correctly spelt word:",
+      "options": [
+        "Ocurrence",
+        "Occurrance",
+        "Occurrence",
+        "Ocurence"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Occurrence' is spelt with double 'c' and double 'r': o-c-c-u-r-r-e-n-c-e."
+    },
+    {
+      "id": "ssc_hi_20261231_1",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "SSC CGL",
+      "question": "श्रृंखला 3, 8, 15, 24, 35, ? में अगली संख्या क्या होगी?",
+      "options": [
+        "48",
+        "44",
+        "46",
+        "50"
+      ],
+      "correctIndex": 0,
+      "explanation": "पैटर्न n²−1 है: 2²−1=3, 3²−1=8, 4²−1=15, 5²−1=24, 6²−1=35, इसलिए अगली संख्या 7²−1=48 है।"
+    },
+    {
+      "id": "ssc_en_20261231_2",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "SSC CGL",
+      "question": "Which Harappan site in present-day Gujarat is famous for an ancient dockyard?",
+      "options": [
+        "Kalibangan",
+        "Banawali",
+        "Rakhigarhi",
+        "Lothal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lothal, a Harappan port town in Gujarat (excavated from 1955), had a large brick dockyard connected to the Bhogava river system."
+    },
+    {
+      "id": "railways_hi_20261231_1",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "RRB NTPC",
+      "question": "भारत में मीटर गेज रेलवे ट्रैक की चौड़ाई कितनी होती है?",
+      "options": [
+        "762 मिमी",
+        "1,000 मिमी",
+        "1,435 मिमी",
+        "1,676 मिमी"
+      ],
+      "correctIndex": 1,
+      "explanation": "मीटर गेज की चौड़ाई 1,000 मिमी (1 मीटर) होती है, जबकि ब्रॉड गेज 1,676 मिमी का होता है।"
+    },
+    {
+      "id": "railways_hi_20261231_2",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "भारत का सबसे ऊँचाई पर स्थित रेलवे स्टेशन कौन-सा है?",
+      "options": [
+        "घूम",
+        "दार्जिलिंग",
+        "ऊटी (उदगमंडलम)",
+        "शिमला"
+      ],
+      "correctIndex": 0,
+      "explanation": "दार्जिलिंग हिमालयन रेलवे का घूम स्टेशन समुद्र तल से लगभग 2,258 मीटर ऊँचा है और भारत का सबसे ऊँचा रेलवे स्टेशन माना जाता है।"
+    },
+    {
+      "id": "railways_en_20261231_1",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "RRB NTPC",
+      "question": "Two trains 180 m and 220 m long run in opposite directions at 54 km/h and 36 km/h. In how many seconds will they cross each other completely?",
+      "options": [
+        "14 seconds",
+        "15 seconds",
+        "16 seconds",
+        "18 seconds"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relative speed = 54+36 = 90 km/h = 90×5/18 = 25 m/s. Total length = 180+220 = 400 m, so time = 400/25 = 16 seconds."
+    },
+    {
+      "id": "upsc_en_20261231_1",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "UPSC Prelims",
+      "question": "Which strait separates India from Sri Lanka?",
+      "options": [
+        "Palk Strait",
+        "Malacca Strait",
+        "Hormuz Strait",
+        "Bering Strait"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Palk Strait lies between Tamil Nadu (India) and the Jaffna Peninsula of Sri Lanka, connecting the Bay of Bengal with the Gulf of Mannar."
+    },
+    {
+      "id": "upsc_hi_20261231_1",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "विजयनगर साम्राज्य की स्थापना 1336 ई. में किन दो भाइयों ने की थी?",
+      "options": [
+        "कृष्णदेव राय और अच्युतदेव राय",
+        "हरिहर और बुक्का",
+        "राजराजा और राजेंद्र",
+        "बलबन और अलाउद्दीन"
+      ],
+      "correctIndex": 1,
+      "explanation": "विजयनगर साम्राज्य की स्थापना 1336 ई. में संगम वंश के हरिहर और बुक्का ने तुंगभद्रा नदी के तट पर की थी।"
+    },
+    {
+      "id": "upsc_en_20261231_2",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims",
+      "question": "Under which Article of the Indian Constitution can the President establish an Inter-State Council?",
+      "options": [
+        "Article 262",
+        "Article 280",
+        "Article 312",
+        "Article 263"
+      ],
+      "correctIndex": 3,
+      "explanation": "Article 263 empowers the President to establish an Inter-State Council to inquire into and advise upon inter-state disputes and coordination."
+    },
+    {
+      "id": "banking_hi_20261231_1",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "IBPS PO",
+      "question": "किसान क्रेडिट कार्ड (KCC) योजना भारत में किस वर्ष शुरू की गई थी?",
+      "options": [
+        "1998",
+        "2004",
+        "2010",
+        "2015"
+      ],
+      "correctIndex": 0,
+      "explanation": "किसान क्रेडिट कार्ड योजना 1998 में शुरू की गई थी ताकि किसानों को फसल ऋण समय पर और सरल प्रक्रिया से मिल सके।"
+    },
+    {
+      "id": "banking_hi_20261231_2",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "IBPS PO",
+      "question": "लीड बैंक योजना (Lead Bank Scheme) किस वर्ष लागू की गई थी?",
+      "options": [
+        "1955",
+        "1969",
+        "1980",
+        "1991"
+      ],
+      "correctIndex": 1,
+      "explanation": "लीड बैंक योजना 1969 में लागू की गई, जिसमें प्रत्येक जिले के लिए एक बैंक को ऋण-योजना समन्वय की जिम्मेदारी दी गई।"
+    },
+    {
+      "id": "banking_en_20261231_1",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "IBPS PO",
+      "question": "Regional Rural Banks in India were established under which Act?",
+      "options": [
+        "Banking Regulation Act, 1949",
+        "NABARD Act, 1981",
+        "Regional Rural Banks Act, 1976",
+        "RBI Act, 1934"
+      ],
+      "correctIndex": 2,
+      "explanation": "Regional Rural Banks were established under the Regional Rural Banks Act, 1976, to serve rural credit needs."
+    },
+    {
+      "id": "state_psc_en_20261231_1",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "BPSC / UPPSC",
+      "question": "Chhattisgarh was formed as a separate state on 1 November 2000 by carving it out of which state?",
+      "options": [
+        "Madhya Pradesh",
+        "Bihar",
+        "Uttar Pradesh",
+        "Odisha"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chhattisgarh became India's 26th state on 1 November 2000, formed from the eastern part of Madhya Pradesh."
+    },
+    {
+      "id": "state_psc_hi_20261231_1",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "BPSC / UPPSC",
+      "question": "केरल की सबसे लंबी नदी कौन-सी है?",
+      "options": [
+        "भरतपुझा",
+        "पेरियार",
+        "पंबा",
+        "चालियार"
+      ],
+      "correctIndex": 1,
+      "explanation": "पेरियार केरल की सबसे लंबी नदी है, जिसकी लंबाई लगभग 244 किमी है; यह पश्चिमी घाट से निकलकर अरब सागर में गिरती है।"
+    },
+    {
+      "id": "state_psc_en_20261231_2",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "BPSC / UPPSC",
+      "question": "The Sardar Sarovar Dam in Gujarat is built on which river?",
+      "options": [
+        "Godavari",
+        "Krishna",
+        "Tapti",
+        "Narmada"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sardar Sarovar Dam, near Kevadia in Gujarat, is built on the Narmada river; its foundation stone was laid in 1961."
+    },
+    {
+      "id": "defence_hi_20261231_1",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "Police / NDA",
+      "question": "1999 के कारगिल युद्ध में भारतीय सेना के अभियान का नाम क्या था?",
+      "options": [
+        "ऑपरेशन विजय",
+        "ऑपरेशन ब्लू स्टार",
+        "ऑपरेशन मेघदूत",
+        "ऑपरेशन ट्राइडेंट"
+      ],
+      "correctIndex": 0,
+      "explanation": "1999 के कारगिल युद्ध में भारतीय थल सेना का अभियान 'ऑपरेशन विजय' था; विजय दिवस हर वर्ष 26 जुलाई को मनाया जाता है।"
+    },
+    {
+      "id": "defence_hi_20261231_2",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Police / NDA",
+      "question": "'ब्रह्मोस' मिसाइल का नाम किन दो नदियों के नामों को जोड़कर बनाया गया है?",
+      "options": [
+        "गंगा और वोल्गा",
+        "सिंधु और नेवा",
+        "ब्रह्मपुत्र और मोस्कवा",
+        "यमुना और डॉन"
+      ],
+      "correctIndex": 2,
+      "explanation": "ब्रह्मोस भारत-रूस संयुक्त उद्यम है; इसका नाम भारत की ब्रह्मपुत्र और रूस की मोस्कवा नदियों से लिया गया है।"
+    },
+    {
+      "id": "defence_en_20261231_1",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "Police / NDA",
+      "question": "A Vice Admiral in the Indian Navy is equivalent in rank to which officer in the Indian Army?",
+      "options": [
+        "Major General",
+        "Brigadier",
+        "Colonel",
+        "Lieutenant General"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vice Admiral (Navy) is equivalent to Lieutenant General (Army) and Air Marshal (Air Force) — all three-star ranks."
     }
   ]
 }
