@@ -1,7 +1,7 @@
 {
   "version": 1,
   "subjectId": "polity",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "questions": [
     {
       "id": "pol_fr_dpsp_en_001",
@@ -308,6 +308,238 @@
       "level": "Graduation",
       "sourceType": "Official Syllabus Original MCQ",
       "sourceRef": "UPSC/BPSC Official Polity Syllabus - Fundamental Rights & DPSP (Art. 12-51A)",
+      "verified": true
+    },
+    {
+      "id": "pol_union_en_001",
+      "question": "What is the term of office of the President of India under Article 56?",
+      "options": [
+        "Four years",
+        "Five years",
+        "Six years",
+        "Seven years"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 56 provides that the President holds office for a term of five years from the date of entering office.",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Union Executive",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "President of India",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
+      "verified": true
+    },
+    {
+      "id": "pol_union_en_002",
+      "question": "What is the maximum strength of the Rajya Sabha as fixed by the Constitution?",
+      "options": [
+        "238",
+        "245",
+        "250",
+        "260"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Rajya Sabha can have at most 250 members: 238 representing States/UTs and 12 nominated by the President.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Parliament",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "Rajya Sabha",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
+      "verified": true
+    },
+    {
+      "id": "pol_union_en_003",
+      "question": "The quorum to constitute a meeting of either House of Parliament is:",
+      "options": [
+        "One-tenth of total members",
+        "One-fourth of total members",
+        "One-third of total members",
+        "Half of total members"
+      ],
+      "correctIndex": 0,
+      "explanation": "Article 100(3) fixes quorum at one-tenth of the total number of members of the House.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Parliament",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "Parliamentary Procedure",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
+      "verified": true
+    },
+    {
+      "id": "pol_union_en_004",
+      "question": "Under Article 85, the maximum gap between two sessions of Parliament cannot exceed:",
+      "options": [
+        "Three months",
+        "Four months",
+        "Six months",
+        "One year"
+      ],
+      "correctIndex": 2,
+      "explanation": "Article 85 requires Parliament to meet so that six months do not intervene between the last sitting of one session and the first sitting of the next.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Parliament",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "Sessions of Parliament",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
+      "verified": true
+    },
+    {
+      "id": "pol_union_hi_001",
+      "question": "संविधान के अनुच्छेद 64 के अनुसार राज्यसभा का पदेन सभापति कौन होता है?",
+      "options": [
+        "प्रधानमंत्री",
+        "उपराष्ट्रपति",
+        "लोकसभा अध्यक्ष",
+        "राष्ट्रपति"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुच्छेद 64 के तहत भारत का उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • संसद",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "उपराष्ट्रपति",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
+      "verified": true
+    },
+    {
+      "id": "pol_union_hi_002",
+      "question": "केंद्रीय मंत्रिपरिषद सामूहिक रूप से किसके प्रति उत्तरदायी होती है?",
+      "options": [
+        "राष्ट्रपति",
+        "राज्यसभा",
+        "लोकसभा",
+        "उच्चतम न्यायालय"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 75(3) के अनुसार मंत्रिपरिषद सामूहिक रूप से लोकसभा के प्रति उत्तरदायी होती है।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • केंद्रीय कार्यपालिका",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "मंत्रिपरिषद",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
+      "verified": true
+    },
+    {
+      "id": "pol_union_hi_003",
+      "question": "राष्ट्रपति पर महाभियोग की प्रक्रिया संविधान के किस अनुच्छेद में दी गई है?",
+      "options": [
+        "अनुच्छेद 61",
+        "अनुच्छेद 72",
+        "अनुच्छेद 123",
+        "अनुच्छेद 356"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 61 में राष्ट्रपति के महाभियोग की प्रक्रिया दी गई है, जो संविधान के उल्लंघन पर चलाई जा सकती है।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • राष्ट्रपति",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "राष्ट्रपति",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
+      "verified": true
+    },
+    {
+      "id": "pol_union_hi_004",
+      "question": "प्रधानमंत्री की नियुक्ति संविधान के किस अनुच्छेद के तहत राष्ट्रपति द्वारा की जाती है?",
+      "options": [
+        "अनुच्छेद 74",
+        "अनुच्छेद 75",
+        "अनुच्छेद 76",
+        "अनुच्छेद 78"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुच्छेद 75(1) के अनुसार प्रधानमंत्री की नियुक्ति राष्ट्रपति करता है और अन्य मंत्री प्रधानमंत्री की सलाह पर नियुक्त होते हैं।",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • केंद्रीय कार्यपालिका",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "polity",
+      "chapterId": "pol_union",
+      "topic": "प्रधानमंत्री",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official Polity Syllabus - Union Executive & Parliament",
       "verified": true
     }
   ]

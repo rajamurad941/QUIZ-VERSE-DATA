@@ -1,7 +1,7 @@
 {
   "version": 1,
   "subjectId": "history",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "questions": [
     {
       "id": "his_modern_en_001",
@@ -251,6 +251,231 @@
       "level": "Graduation",
       "sourceType": "Official Syllabus Original MCQ",
       "sourceRef": "UPSC/BPSC Official History Syllabus - Modern India & Freedom Struggle",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_en_001",
+      "question": "The Greek ambassador Megasthenes, author of 'Indica', was sent to the court of:",
+      "options": [
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Harshavardhana",
+        "Samudragupta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Megasthenes was the ambassador of Seleucus Nicator to the court of Chandragupta Maurya at Pataliputra.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Mauryan Empire",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs",
+        "ssc_cgl"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "Mauryan Empire",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_en_002",
+      "question": "Which is the oldest of the four Vedas?",
+      "options": [
+        "Samaveda",
+        "Yajurveda",
+        "Atharvaveda",
+        "Rigveda"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Rigveda is the oldest Veda, a collection of hymns composed in the early Vedic period.",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Vedic Age",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "ssc_cgl"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "Vedic Literature",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_en_003",
+      "question": "The Allahabad Pillar inscription describing Samudragupta's conquests was composed by:",
+      "options": [
+        "Kalidasa",
+        "Banabhatta",
+        "Harisena",
+        "Vishakhadatta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Harisena, court poet of Samudragupta, composed the Allahabad Pillar inscription (Prayaga Prashasti).",
+      "category": "upsc",
+      "difficulty": "Hard",
+      "language": "en",
+      "examTag": "GRADUATION • Gupta Empire",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "Gupta Empire",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_en_004",
+      "question": "Alexander the Great invaded India in which year?",
+      "options": [
+        "326 BCE",
+        "327 CE",
+        "261 BCE",
+        "185 BCE"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alexander invaded north-western India in 326 BCE and fought the Battle of Hydaspes against King Porus.",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Ancient Invasions",
+      "examIds": [
+        "upsc_cse",
+        "ssc_cgl",
+        "bpsc_cce"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "Alexander's Invasion",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_hi_001",
+      "question": "भगवान बुद्ध ने अपना पहला उपदेश (धर्मचक्र प्रवर्तन) कहाँ दिया था?",
+      "options": [
+        "बोधगया",
+        "सारनाथ",
+        "कुशीनगर",
+        "लुंबिनी"
+      ],
+      "correctIndex": 1,
+      "explanation": "बुद्ध ने ज्ञान प्राप्ति के बाद पहला उपदेश सारनाथ में दिया, जिसे धर्मचक्र प्रवर्तन कहा जाता है; लुंबिनी जन्मस्थान और कुशीनगर महापरिनिर्वाण स्थल है।",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • बौद्ध धर्म",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "ssc_cgl"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "बौद्ध धर्म",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_hi_002",
+      "question": "जैन धर्म के 24वें (अंतिम) तीर्थंकर कौन थे?",
+      "options": [
+        "ऋषभदेव",
+        "पार्श्वनाथ",
+        "महावीर",
+        "नेमिनाथ"
+      ],
+      "correctIndex": 2,
+      "explanation": "महावीर जैन धर्म के 24वें तीर्थंकर थे; ऋषभदेव प्रथम और पार्श्वनाथ 23वें तीर्थंकर थे।",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • जैन धर्म",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "ssc_cgl"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "जैन धर्म",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_hi_003",
+      "question": "'अर्थशास्त्र' नामक प्रसिद्ध ग्रंथ के रचयिता कौन माने जाते हैं?",
+      "options": [
+        "कौटिल्य (चाणक्य)",
+        "पाणिनि",
+        "पतंजलि",
+        "कालिदास"
+      ],
+      "correctIndex": 0,
+      "explanation": "अर्थशास्त्र के रचयिता कौटिल्य (चाणक्य/विष्णुगुप्त) माने जाते हैं, जो चंद्रगुप्त मौर्य के मंत्री थे।",
+      "category": "upsc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • मौर्य काल",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "uppsc_pcs"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "मौर्य काल",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
+      "verified": true
+    },
+    {
+      "id": "his_ancient_hi_004",
+      "question": "संगम साहित्य किस भाषा में रचित है?",
+      "options": [
+        "संस्कृत",
+        "प्राकृत",
+        "तेलुगु",
+        "तमिल"
+      ],
+      "correctIndex": 3,
+      "explanation": "संगम साहित्य प्राचीन तमिल भाषा में रचित है और दक्षिण भारत के प्रारंभिक इतिहास का प्रमुख स्रोत है।",
+      "category": "upsc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • संगम काल",
+      "examIds": [
+        "upsc_cse",
+        "bpsc_cce",
+        "tnpsc_group"
+      ],
+      "subjectId": "history",
+      "chapterId": "his_ancient",
+      "topic": "संगम काल",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPSC/BPSC Official History Syllabus - Ancient India",
       "verified": true
     }
   ]

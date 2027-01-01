@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "notes": [
     {
       "id": "note_20261227_1",
@@ -89,6 +89,22 @@
       "type": "One-Liner",
       "language": "English",
       "content": "• KYC — Know Your Customer: identity/address verification before opening an account\n• PAN — Permanent Account Number: 10-character alphanumeric ID issued by the Income Tax Department\n• MICR — Magnetic Ink Character Recognition: 9-digit code printed on cheques\n• BBPS — Bharat Bill Payment System: one-stop platform for utility and other bill payments\n• SWIFT — Society for Worldwide Interbank Financial Telecommunication: used for international transfers\n• CTS — Cheque Truncation System: electronic image of a cheque instead of physical movement\n• NACH — National Automated Clearing House: bulk, repetitive transactions like EMI and salary\n• AePS — Aadhaar enabled Payment System: banking using Aadhaar number and fingerprint"
+    },
+    {
+      "id": "note_20270101_1",
+      "title": "अंग्रेज़ी व्याकरण — Articles (a/an/the) की आसान ट्रिक",
+      "subject": "English Grammar",
+      "type": "Trick",
+      "language": "Hindi",
+      "content": "• A/An = कोई एक (अनिश्चित): a book, an hour (ध्वनि स्वर से शुरू)\n• An का प्रयोग स्वर-ध्वनि से पहले: an MBA, an honest man; a university (ध्वनि 'yu')\n• The = निश्चित/विशेष: the sun, the Ganga, the first, the best\n• नदियाँ, महासागर, पर्वत-श्रृंखलाएँ, अख़बार: the Ganga, the Himalayas, The Hindu\n• देशों के नाम से पहले सामान्यतः कोई article नहीं: India, Japan (पर the USA, the UK)\n• Trick: पहली बार उल्लेख = a/an, दूसरी बार = the"
+    },
+    {
+      "id": "note_20270101_2",
+      "title": "Geography — Tropic of Cancer Through India",
+      "subject": "Geography",
+      "type": "Short Note",
+      "language": "English",
+      "content": "• Tropic of Cancer (23.5°N) passes through 8 Indian states\n• West to east: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram\n• Trick: 'GRMCJ WTM' — Gujarat-Rajasthan-MP-Chhattisgarh-Jharkhand-West Bengal-Tripura-Mizoram\n• It passes closest to Mahi river (crosses it twice) in MP/Gujarat region\n• Standard meridian 82.5°E and Tropic of Cancer intersect in Chhattisgarh (near Surajpur)"
     }
   ]
 }

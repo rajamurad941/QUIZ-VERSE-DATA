@@ -36,7 +36,7 @@ Schedule: every day at 06:00 AM IST. Publishing uses the repo deploy key (`Jadug
 2. `questions.json` — **~35–40 fresh objective MCQs/day**, appended (never wipe earlier questions):
    - 15–20 `"category": "current_affairs"` converted from the day's major verified World/India/Bihar/State news
    - 3 each for `ssc`, `railways`, `upsc`, `banking`, `state_psc`, `defence`
-   - ~70% Hindi + English, ~30% Marathi & other Indian languages; mix Easy/Medium/Hard.
+   - Bilingual Hindi + English only (v4 locked 2026-12-29, supersedes the earlier ~70/30 language mix); mix Easy/Medium/Hard.
 3. `banks/bank_<subjectId>.json` — **20–30 official-syllabus MCQs/day** across 2–3 chapters, bilingual Hindi (`hi`) + English (`en`), append-only (see v4 banks section below).
 4. `notes.json` — **1–2 study notes/day**, appended (Polity Articles, Maths/Reasoning tricks, Science formulas/SI units, RBI/Banking terms, Bihar/State static GK, Hindi/English grammar, History dates, Geography).
 
@@ -81,7 +81,7 @@ Commit message: `Daily verified update YYYY-MM-DD (Full World + India + States)`
 ### 2. `questions.json`
 - Allowed `category` values (exact lowercase): `upsc`, `ssc`, `banking`, `railways`, `state_psc`, `defence`, `current_affairs`
 - Allowed `difficulty` values: `Easy`, `Medium`, `Hard`
-- Allowed `language` values: `Hindi`, `English`, `Marathi` (primary), plus rotation of `Bengali`, `Tamil`, `Telugu`, `Gujarati`, `Kannada`, `Malayalam`, `Punjabi`
+- Allowed `language` values for NEW questions: `Hindi`, `English` only (bilingual, v4). Legacy questions in other languages stay untouched.
 - `options`: EXACTLY 4 distinct choices. Objective MCQs only, never subjective/essay.
 - `correctIndex`: 0-based integer (`0`=first, `1`=second, `2`=third, `3`=fourth); verify it strictly matches the `explanation`. If unsure about a fact, do not include that question.
 - `id`: unique with date, e.g. `ca_hi_20261229_2`, `ssc_en_20261229_1`.

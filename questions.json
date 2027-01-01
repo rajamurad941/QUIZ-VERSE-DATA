@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "questions": [
     {
       "id": "ca_hi_20261227_1",
@@ -2625,6 +2625,582 @@
       ],
       "correctIndex": 3,
       "explanation": "Vice Admiral (Navy) is equivalent to Lieutenant General (Army) and Air Marshal (Air Force) — all three-star ranks."
+    },
+    {
+      "id": "ca_en_20270101_1",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "Who took charge as Chairperson of the Delimitation Commission on 31 December 2026?",
+      "options": [
+        "Justice Ranjan Gogoi",
+        "Justice Satish Chandra Sharma",
+        "Justice D. Y. Chandrachud",
+        "Justice Arjan Kumar Sikri"
+      ],
+      "correctIndex": 1,
+      "explanation": "Former Supreme Court judge Justice Satish Chandra Sharma (Retd.) took charge as Delimitation Commission Chairperson on 31 December 2026; the Commission has a two-year tenure."
+    },
+    {
+      "id": "ca_hi_20270101_1",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "31 दिसंबर 2026 को हरियाणा के राज्यपाल का अतिरिक्त प्रभार किसे दिया गया?",
+      "options": [
+        "गुलाब चंद कटारिया",
+        "बंडारू दत्तात्रेय",
+        "सत्यदेव नारायण आर्य",
+        "कप्तान सिंह सोलंकी"
+      ],
+      "correctIndex": 0,
+      "explanation": "पंजाब के राज्यपाल गुलाब चंद कटारिया को हरियाणा के राज्यपाल के कार्य निर्वहन का अतिरिक्त प्रभार दिया गया।"
+    },
+    {
+      "id": "ca_en_20270101_2",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA / Schemes",
+      "question": "Under PMMVY, how much assistance is given for a second child if the child is a girl?",
+      "options": [
+        "₹5,000",
+        "₹4,000",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pradhan Mantri Matru Vandana Yojana gives ₹5,000 for the first child and ₹6,000 for a second child if it is a girl."
+    },
+    {
+      "id": "ca_hi_20270101_2",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "India CA",
+      "question": "केंद्रीय स्वास्थ्य मंत्रालय ने दिसंबर 2026 में NDPS दवाओं की बिक्री को लेकर क्या दोहराया?",
+      "options": [
+        "ऑनलाइन बिक्री अनुमत है",
+        "केवल लाइसेंस प्राप्त भौतिक फार्मेसी से बिक्री होगी",
+        "बिना पर्चे बिक्री होगी",
+        "केवल सरकारी अस्पतालों में बिक्री होगी"
+      ],
+      "correctIndex": 1,
+      "explanation": "NDPS दवाएं केवल लाइसेंस प्राप्त भौतिक फार्मेसियों से दी जा सकती हैं; ऑनलाइन बिक्री या डिलीवरी अनुमत नहीं है।"
+    },
+    {
+      "id": "ca_en_20270101_3",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "India CA / Economy",
+      "question": "What was the services sector's share in India's GVA in Q2 of FY 2026-27?",
+      "options": [
+        "45.2%",
+        "50.6%",
+        "60.4%",
+        "55.8%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Services contributed 55.8% to Gross Value Added in Q2 FY 2026-27, while accounting for about 30% of employment."
+    },
+    {
+      "id": "ca_hi_20270101_3",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "31 दिसंबर 2026 को 'My Stamp' किस सेवा के 50 वर्ष पूरे होने पर जारी किया गया?",
+      "options": [
+        "भारतीय सिविल लेखा सेवा (ICAS)",
+        "भारतीय प्रशासनिक सेवा (IAS)",
+        "भारतीय पुलिस सेवा (IPS)",
+        "भारतीय विदेश सेवा (IFS)"
+      ],
+      "correctIndex": 0,
+      "explanation": "वित्त मंत्री ने भारतीय सिविल लेखा सेवा (ICAS) के स्वर्ण जयंती वर्ष पर My Stamp जारी किया; ICAS के प्रमुख महालेखा नियंत्रक (CGA) होते हैं।"
+    },
+    {
+      "id": "ca_en_20270101_4",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA / Awards",
+      "question": "The C. R. Rao National Award is given in which field?",
+      "options": [
+        "Literature",
+        "Statistics",
+        "Medicine",
+        "Agriculture"
+      ],
+      "correctIndex": 1,
+      "explanation": "The C. R. Rao National Award in Statistics, instituted in 2000 by MoSPI, is presented on Statistics Day, 29 June."
+    },
+    {
+      "id": "ca_hi_20270101_4",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "India CA / Defence",
+      "question": "वित्त वर्ष 2025-26 में भारत का रक्षा निर्यात कितना रहा?",
+      "options": [
+        "₹21,083 करोड़",
+        "₹38,424 करोड़",
+        "₹15,920 करोड़",
+        "₹50,000 करोड़"
+      ],
+      "correctIndex": 1,
+      "explanation": "रक्षा मंत्रालय की वर्षांत समीक्षा के अनुसार FY 2025-26 में रक्षा निर्यात रिकॉर्ड ₹38,424 करोड़ रहा और रक्षा उत्पादन ₹1.78 लाख करोड़ रहा।"
+    },
+    {
+      "id": "ca_en_20270101_5",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "Who became the first woman to lead the United Nations, as Caretaker Secretary-General from 1 January 2027?",
+      "options": [
+        "Amina Mohammed",
+        "Michelle Bachelet",
+        "Catherine Pollard",
+        "Kristalina Georgieva"
+      ],
+      "correctIndex": 2,
+      "explanation": "Guyanese diplomat Catherine Pollard serves as UN Caretaker Secretary-General from 1 January to 28 February 2027, the first woman to lead the UN."
+    },
+    {
+      "id": "ca_hi_20270101_5",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Hard",
+      "examTag": "World CA",
+      "question": "1 जनवरी 2027 से संयुक्त राष्ट्र सुरक्षा परिषद के अस्थायी सदस्य के रूप में कौन-सा देश पहली बार शामिल हुआ?",
+      "options": [
+        "पुर्तगाल",
+        "ऑस्ट्रिया",
+        "ज़िम्बाब्वे",
+        "किर्गिस्तान"
+      ],
+      "correctIndex": 3,
+      "explanation": "ऑस्ट्रिया, किर्गिस्तान, पुर्तगाल, त्रिनिदाद और टोबैगो तथा ज़िम्बाब्वे 2027-28 के लिए अस्थायी सदस्य बने; किर्गिस्तान पहली बार शामिल हुआ।"
+    },
+    {
+      "id": "ca_en_20270101_6",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "Which country assumed the Presidency of the Council of the European Union on 1 January 2027?",
+      "options": [
+        "Lithuania",
+        "Ireland",
+        "Greece",
+        "Poland"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lithuania took over the six-month rotating EU Council Presidency from Ireland on 1 January 2027, until 30 June 2027."
+    },
+    {
+      "id": "ca_hi_20270101_6",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "वर्ष 2027 के लिए ASEAN की अध्यक्षता किस देश के पास है?",
+      "options": [
+        "फ़िलीपींस",
+        "सिंगापुर",
+        "वियतनाम",
+        "थाईलैंड"
+      ],
+      "correctIndex": 1,
+      "explanation": "सिंगापुर ने 1 जनवरी 2027 को फ़िलीपींस से ASEAN की वार्षिक अध्यक्षता संभाली; 2027 ASEAN की 60वीं वर्षगांठ का वर्ष है।"
+    },
+    {
+      "id": "ca_en_20270101_7",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "World CA",
+      "question": "Which country holds the BRICS chairship in 2027?",
+      "options": [
+        "India",
+        "Brazil",
+        "China",
+        "Russia"
+      ],
+      "correctIndex": 2,
+      "explanation": "China assumed the BRICS chairship for 2027 from India and will host the 19th BRICS Summit."
+    },
+    {
+      "id": "ca_hi_20270101_7",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "World CA / Sports",
+      "question": "दिसंबर 2026 में इस्तांबुल में अपना दसवां विश्व ब्लिट्ज शतरंज खिताब किसने जीता?",
+      "options": [
+        "हिकारू नाकामुरा",
+        "फ़ैबियानो कारुआना",
+        "डी. गुकेश",
+        "मैग्नस कार्लसन"
+      ],
+      "correctIndex": 3,
+      "explanation": "नॉर्वे के मैग्नस कार्लसन ने एडिज़ गुरेल को हराकर दसवां विश्व ब्लिट्ज खिताब जीता; महिला वर्ग में झू जिनेर विजेता रहीं।"
+    },
+    {
+      "id": "ca_en_20270101_8",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "Bihar CA / BPSC",
+      "question": "Bihar's 35% horizontal reservation for women in state services: vacant posts will now be filled by whom if eligible women are unavailable?",
+      "options": [
+        "Male candidates of the same category in the same recruitment year",
+        "Candidates from other states",
+        "Only general category women",
+        "Posts will remain vacant for five years"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Bihar Cabinet decided on 30 December 2026 that vacant women's quota posts will go to male candidates of the corresponding category in the same recruitment year."
+    },
+    {
+      "id": "ca_hi_20270101_8",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Bihar CA / BPSC",
+      "question": "बिहार अंतरिक्ष प्रौद्योगिकी केंद्र (BSTC) किसके अंतर्गत स्थापित किया जाएगा?",
+      "options": [
+        "बिहार राज्य प्रदूषण बोर्ड",
+        "बिहार मौसम सेवा केंद्र",
+        "पटना विश्वविद्यालय",
+        "बिहार विज्ञान परिषद"
+      ],
+      "correctIndex": 1,
+      "explanation": "BSTC बिहार मौसम सेवा केंद्र के अंतर्गत स्थापित होगा, जिसके लिए पांच वर्षों में ₹44.35 करोड़ स्वीकृत हुए हैं।"
+    },
+    {
+      "id": "ca_en_20270101_9",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "State CA / UPPSC",
+      "question": "Uttar Pradesh raised monthly social pensions to what amount from 1 January 2027?",
+      "options": [
+        "₹1,200",
+        "₹2,000",
+        "₹1,500",
+        "₹1,800"
+      ],
+      "correctIndex": 2,
+      "explanation": "UP raised monthly pensions for senior citizens, destitute women and persons with disabilities from ₹1,000 to ₹1,500 from 1 January 2027."
+    },
+    {
+      "id": "ca_hi_20270101_9",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "State CA / GPSC",
+      "question": "गुजरात की संपीड़ित बायो-गैस (CBG) नीति 2026 में प्रति परियोजना अधिकतम पूंजी सहायता कितनी है?",
+      "options": [
+        "₹5 करोड़",
+        "₹10 करोड़",
+        "₹25 करोड़",
+        "₹15 करोड़"
+      ],
+      "correctIndex": 3,
+      "explanation": "गुजरात CBG नीति 2026 में प्रति परियोजना ₹15 करोड़ तक पूंजी सहायता का प्रावधान है।"
+    },
+    {
+      "id": "ssc_hi_20270101_1",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL",
+      "question": "₹1,200 अंकित मूल्य वाली वस्तु पर 25% छूट मिलने पर विक्रय मूल्य कितना होगा?",
+      "options": [
+        "₹900",
+        "₹950",
+        "₹1,000",
+        "₹850"
+      ],
+      "correctIndex": 0,
+      "explanation": "25% छूट = ₹300, इसलिए विक्रय मूल्य = 1200 − 300 = ₹900।"
+    },
+    {
+      "id": "ssc_en_20270101_1",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "SSC GD",
+      "question": "What is the chemical symbol of sodium?",
+      "options": [
+        "So",
+        "Sd",
+        "Na",
+        "N"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sodium's symbol is Na, from its Latin name natrium."
+    },
+    {
+      "id": "ssc_en_20270101_2",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "SSC CGL",
+      "question": "Which Indian state has the largest forest cover by area?",
+      "options": [
+        "Chhattisgarh",
+        "Odisha",
+        "Arunachal Pradesh",
+        "Madhya Pradesh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Madhya Pradesh has the largest forest cover by area among Indian states, as per India State of Forest Report."
+    },
+    {
+      "id": "railways_hi_20270101_1",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "रेल कोच फैक्ट्री (Rail Coach Factory) कहाँ स्थित है?",
+      "options": [
+        "कपूरथला",
+        "पेरंबूर",
+        "रायबरेली",
+        "चेन्नई"
+      ],
+      "correctIndex": 0,
+      "explanation": "रेल कोच फैक्ट्री पंजाब के कपूरथला में स्थित है; पेरंबूर में इंटीग्रल कोच फैक्ट्री है।"
+    },
+    {
+      "id": "railways_en_20270101_1",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "Banaras Locomotive Works (formerly Diesel Locomotive Works) is located in which city?",
+      "options": [
+        "Patiala",
+        "Varanasi",
+        "Chittaranjan",
+        "Jamalpur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Banaras Locomotive Works is in Varanasi, Uttar Pradesh; Chittaranjan Locomotive Works is in West Bengal."
+    },
+    {
+      "id": "railways_hi_20270101_2",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "RRB Group D",
+      "question": "एक ट्रेन 72 किमी/घंटा की चाल से 15 मिनट में कितनी दूरी तय करेगी?",
+      "options": [
+        "15 किमी",
+        "20 किमी",
+        "12 किमी",
+        "18 किमी"
+      ],
+      "correctIndex": 3,
+      "explanation": "72 किमी/घंटा = 1.2 किमी/मिनट; 15 मिनट में दूरी = 1.2 × 15 = 18 किमी।"
+    },
+    {
+      "id": "upsc_en_20270101_1",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "Under which Article of the Indian Constitution can Parliament amend the Constitution?",
+      "options": [
+        "Article 356",
+        "Article 368",
+        "Article 370",
+        "Article 352"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 368 lays down the power and procedure of Parliament to amend the Constitution."
+    },
+    {
+      "id": "upsc_hi_20270101_1",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) का उल्लेख संविधान के किस अनुच्छेद में है?",
+      "options": [
+        "अनुच्छेद 76",
+        "अनुच्छेद 124",
+        "अनुच्छेद 148",
+        "अनुच्छेद 165"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 148 में भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) के पद का प्रावधान है।"
+    },
+    {
+      "id": "upsc_en_20270101_2",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Hard",
+      "examTag": "UPSC Prelims",
+      "question": "Which of the following is a west-flowing river of peninsular India?",
+      "options": [
+        "Godavari",
+        "Krishna",
+        "Mahanadi",
+        "Narmada"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Narmada flows westward into the Gulf of Khambhat; Godavari, Krishna and Mahanadi flow east into the Bay of Bengal."
+    },
+    {
+      "id": "banking_hi_20270101_1",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "IBPS Clerk",
+      "question": "प्रधानमंत्री जन-धन योजना (PMJDY) किस वर्ष शुरू की गई थी?",
+      "options": [
+        "2014",
+        "2015",
+        "2016",
+        "2013"
+      ],
+      "correctIndex": 0,
+      "explanation": "PMJDY 28 अगस्त 2014 को शुरू की गई थी, जिसका उद्देश्य हर परिवार को बैंक खाता उपलब्ध कराना था।"
+    },
+    {
+      "id": "banking_en_20270101_1",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "IBPS PO",
+      "question": "NEFT in banking stands for:",
+      "options": [
+        "National Electronic Fund Transfer",
+        "National Electronic Funds Transfer",
+        "New Electronic Funds Transfer",
+        "National Exchange Funds Transfer"
+      ],
+      "correctIndex": 1,
+      "explanation": "NEFT stands for National Electronic Funds Transfer, operated by the RBI."
+    },
+    {
+      "id": "banking_hi_20270101_2",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "SBI PO",
+      "question": "भारतीय लघु उद्योग विकास बैंक (SIDBI) का मुख्यालय कहाँ है?",
+      "options": [
+        "मुंबई",
+        "नई दिल्ली",
+        "लखनऊ",
+        "हैदराबाद"
+      ],
+      "correctIndex": 2,
+      "explanation": "SIDBI का मुख्यालय लखनऊ, उत्तर प्रदेश में है; इसकी स्थापना 1990 में हुई थी।"
+    },
+    {
+      "id": "state_psc_en_20270101_1",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "MPPSC / State PSC",
+      "question": "Which is the largest state of India by area?",
+      "options": [
+        "Maharashtra",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rajasthan is India's largest state by area (about 3.42 lakh sq km), followed by Madhya Pradesh."
+    },
+    {
+      "id": "state_psc_hi_20270101_1",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "Assam PSC / State PSC",
+      "question": "असम की राजधानी कौन-सी है?",
+      "options": [
+        "दिसपुर",
+        "गुवाहाटी",
+        "शिलांग",
+        "इटानगर"
+      ],
+      "correctIndex": 0,
+      "explanation": "असम की राजधानी दिसपुर है, जो गुवाहाटी का ही एक भाग है; शिलांग मेघालय की राजधानी है।"
+    },
+    {
+      "id": "state_psc_en_20270101_2",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "OPSC / State PSC",
+      "question": "The famous Rath Yatra of Lord Jagannath is held every year at which place in Odisha?",
+      "options": [
+        "Cuttack",
+        "Puri",
+        "Bhubaneswar",
+        "Konark"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Rath Yatra is held at Puri, Odisha, where the deities are taken to the Gundicha Temple."
+    },
+    {
+      "id": "defence_hi_20270101_1",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "NDA / Defence",
+      "question": "'अग्नि' श्रृंखला की मिसाइलें किस प्रकार की हैं?",
+      "options": [
+        "क्रूज मिसाइल",
+        "हवा-से-हवा मिसाइल",
+        "बैलिस्टिक मिसाइल",
+        "टैंक-रोधी मिसाइल"
+      ],
+      "correctIndex": 2,
+      "explanation": "अग्नि श्रृंखला सतह-से-सतह पर मार करने वाली बैलिस्टिक मिसाइलें हैं, जिन्हें DRDO ने विकसित किया है।"
+    },
+    {
+      "id": "defence_en_20270101_1",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "AFCAT / Defence",
+      "question": "The headquarters of Hindustan Aeronautics Limited (HAL) is located at:",
+      "options": [
+        "Hyderabad",
+        "Pune",
+        "Nasik",
+        "Bengaluru"
+      ],
+      "correctIndex": 3,
+      "explanation": "HAL, India's state-owned aerospace and defence company, is headquartered in Bengaluru, Karnataka."
+    },
+    {
+      "id": "defence_hi_20270101_2",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "Agniveer / Defence",
+      "question": "भारतीय थल सेना का आदर्श वाक्य (motto) क्या है?",
+      "options": [
+        "सेवा परमो धर्मः",
+        "नभः स्पृशं दीप्तम्",
+        "शं नो वरुणः",
+        "सत्यमेव जयते"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारतीय थल सेना का आदर्श वाक्य 'सेवा परमो धर्मः' है; 'नभः स्पृशं दीप्तम्' वायु सेना का और 'शं नो वरुणः' नौसेना का है।"
     }
   ]
 }

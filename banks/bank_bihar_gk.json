@@ -1,7 +1,7 @@
 {
   "version": 1,
   "subjectId": "bihar_gk",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "questions": [
     {
       "id": "bihar_gk_his_en_001",
@@ -238,6 +238,231 @@
       "level": "Graduation",
       "sourceType": "Official Syllabus Original MCQ",
       "sourceRef": "BPSC CCE Official Syllabus - History of Bihar (bpsc.bihar.gov.in)",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_en_001",
+      "question": "The Ganga enters Bihar at which place?",
+      "options": [
+        "Buxar",
+        "Patna",
+        "Bhagalpur",
+        "Munger"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Ganga enters Bihar near Buxar (Chausa) and flows eastward past Patna, Munger and Bhagalpur.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Bihar Geography",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "Rivers of Bihar",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_en_002",
+      "question": "Which river of Bihar is known as the 'Sorrow of Bihar'?",
+      "options": [
+        "Gandak",
+        "Kosi",
+        "Son",
+        "Punpun"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Kosi is called the Sorrow of Bihar because of its frequent floods and shifting course in north Bihar.",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • Bihar Geography",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_inter",
+        "bihar_police"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "Rivers of Bihar",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_en_003",
+      "question": "Which is the largest district of Bihar by area?",
+      "options": [
+        "Gaya",
+        "East Champaran",
+        "West Champaran",
+        "Rohtas"
+      ],
+      "correctIndex": 2,
+      "explanation": "West Champaran is Bihar's largest district by area; it also houses the Valmiki Tiger Reserve.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Bihar Geography",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "Districts of Bihar",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_en_004",
+      "question": "The Vikramshila Gangetic Dolphin Sanctuary is located in which district of Bihar?",
+      "options": [
+        "Patna",
+        "Saran",
+        "Vaishali",
+        "Bhagalpur"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Vikramshila Gangetic Dolphin Sanctuary, India's only dolphin sanctuary, lies in Bhagalpur district.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Bihar Environment",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "Environment of Bihar",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_hi_001",
+      "question": "सोन नदी का उद्गम कहाँ से होता है?",
+      "options": [
+        "अमरकंटक",
+        "नेपाल हिमालय",
+        "राजमहल पहाड़ियाँ",
+        "कैमूर पहाड़ियाँ"
+      ],
+      "correctIndex": 0,
+      "explanation": "सोन नदी मध्य प्रदेश के अमरकंटक से निकलती है और बिहार में पटना के पास गंगा में मिलती है।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • बिहार भूगोल",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "बिहार की नदियाँ",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_hi_002",
+      "question": "वाल्मीकि बाघ अभयारण्य बिहार के किस जिले में है?",
+      "options": [
+        "पूर्वी चंपारण",
+        "पश्चिमी चंपारण",
+        "सीतामढ़ी",
+        "गोपालगंज"
+      ],
+      "correctIndex": 1,
+      "explanation": "वाल्मीकि बाघ अभयारण्य पश्चिमी चंपारण जिले में नेपाल सीमा के पास स्थित है।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • बिहार पर्यावरण",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_police",
+        "bssc_inter"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "बिहार का पर्यावरण",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_hi_003",
+      "question": "बिहार की सबसे ऊँची पहाड़ी/चोटी सोमेश्वर किला किस जिले में स्थित है?",
+      "options": [
+        "रोहतास",
+        "गया",
+        "पश्चिमी चंपारण",
+        "नवादा"
+      ],
+      "correctIndex": 2,
+      "explanation": "सोमेश्वर किला (लगभग 880 मीटर) पश्चिमी चंपारण में स्थित बिहार की सबसे ऊँची चोटी है।",
+      "category": "state_psc",
+      "difficulty": "Hard",
+      "language": "hi",
+      "examTag": "GRADUATION • बिहार भूगोल",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "बिहार की पहाड़ियाँ",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
+      "verified": true
+    },
+    {
+      "id": "bihar_gk_geo_hi_004",
+      "question": "गंडक नदी बिहार में किस स्थान के पास गंगा में मिलती है?",
+      "options": [
+        "बक्सर",
+        "मुंगेर",
+        "भागलपुर",
+        "हाजीपुर–पटना के पास"
+      ],
+      "correctIndex": 3,
+      "explanation": "गंडक नदी हाजीपुर के पास, पटना के सामने गंगा में मिलती है।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • बिहार भूगोल",
+      "examIds": [
+        "bpsc_cce",
+        "bihar_daroga",
+        "bssc_cgl"
+      ],
+      "subjectId": "bihar_gk",
+      "chapterId": "bihar_gk_geo",
+      "topic": "बिहार की नदियाँ",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "BPSC Official Syllabus - Bihar Geography",
       "verified": true
     }
   ]
