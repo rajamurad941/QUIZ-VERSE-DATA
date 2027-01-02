@@ -1,7 +1,7 @@
 {
   "version": 1,
   "subjectId": "science",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-02",
   "questions": [
     {
       "id": "sci_phy_en_001",
@@ -224,6 +224,246 @@
       "level": "12th",
       "sourceType": "Official Syllabus Original MCQ",
       "sourceRef": "UPSC Official Syllabus - General Science",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_en_002",
+      "question": "What is the pH value of a neutral solution at 25°C?",
+      "options": [
+        "0",
+        "1",
+        "7",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "A neutral solution has pH 7 at 25°C.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Acids and Bases",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "pH Scale",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_en_003",
+      "question": "Which gas is released when a metal reacts with a dilute acid?",
+      "options": [
+        "Oxygen",
+        "Hydrogen",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metals reacting with dilute acids generally release hydrogen gas.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Chemical Reactions",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Acids",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_en_004",
+      "question": "The chemical formula of washing soda is:",
+      "options": [
+        "NaHCO3",
+        "Na2CO3·10H2O",
+        "NaOH",
+        "NaCl"
+      ],
+      "correctIndex": 1,
+      "explanation": "Washing soda is sodium carbonate decahydrate, Na2CO3·10H2O.",
+      "category": "ssc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "10TH • Salts",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Common Salts",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_en_005",
+      "question": "Which element is a liquid metal at room temperature?",
+      "options": [
+        "Iron",
+        "Mercury",
+        "Copper",
+        "Aluminium"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mercury is a liquid metal at room temperature.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Metals",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Metals",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_hi_002",
+      "question": "जल का रासायनिक सूत्र क्या है?",
+      "options": [
+        "H2O2",
+        "H2O",
+        "CO2",
+        "CH4"
+      ],
+      "correctIndex": 1,
+      "explanation": "जल का सूत्र H2O है।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Chemistry Basics",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Compounds",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_hi_003",
+      "question": "साधारण नमक का रासायनिक नाम क्या है?",
+      "options": [
+        "सोडियम कार्बोनेट",
+        "सोडियम क्लोराइड",
+        "कैल्शियम क्लोराइड",
+        "पोटैशियम नाइट्रेट"
+      ],
+      "correctIndex": 1,
+      "explanation": "साधारण नमक सोडियम क्लोराइड (NaCl) है।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Salts",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Common Salts",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_hi_004",
+      "question": "किस गैस को 'हँसाने वाली गैस' (laughing gas) कहा जाता है?",
+      "options": [
+        "नाइट्रस ऑक्साइड",
+        "कार्बन मोनोऑक्साइड",
+        "सल्फर डाइऑक्साइड",
+        "अमोनिया"
+      ],
+      "correctIndex": 0,
+      "explanation": "नाइट्रस ऑक्साइड (N2O) को हँसाने वाली गैस कहते हैं।",
+      "category": "ssc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "10TH • Gases",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Gases",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
+      "verified": true
+    },
+    {
+      "id": "sci_chem_hi_005",
+      "question": "लोहे में जंग लगने के लिए किन दो चीजों की आवश्यकता होती है?",
+      "options": [
+        "ऑक्सीजन और नमी",
+        "नाइट्रोजन और प्रकाश",
+        "कार्बन डाइऑक्साइड और ताप",
+        "हाइड्रोजन और नमी"
+      ],
+      "correctIndex": 0,
+      "explanation": "जंग लगने के लिए ऑक्सीजन और नमी दोनों चाहिए।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Corrosion",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_gd",
+        "rrb_ntpc",
+        "rrb_group_d",
+        "upsc_nda"
+      ],
+      "subjectId": "science",
+      "chapterId": "sci_chem",
+      "topic": "Corrosion",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC/RRB Official Syllabus - General Science Chemistry",
       "verified": true
     }
   ]

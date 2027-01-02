@@ -1,7 +1,7 @@
 {
   "version": 1,
   "subjectId": "up_gk",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-02",
   "questions": [
     {
       "id": "up_gk_geo_en_001",
@@ -218,6 +218,238 @@
       "level": "Graduation",
       "sourceType": "Official Syllabus Original MCQ",
       "sourceRef": "UPPSC Official Syllabus - UP Geography",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_en_002",
+      "question": "The Battle of Chausa in 1539 was fought between Humayun and whom?",
+      "options": [
+        "Sher Shah Suri",
+        "Babur",
+        "Akbar",
+        "Ibrahim Lodi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sher Shah Suri defeated Humayun at Chausa in 1539.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • UP History",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "Medieval UP",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - History of UP",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_en_003",
+      "question": "Fatehpur Sikri was founded as capital by which Mughal emperor?",
+      "options": [
+        "Babur",
+        "Humayun",
+        "Akbar",
+        "Shah Jahan"
+      ],
+      "correctIndex": 2,
+      "explanation": "Akbar founded Fatehpur Sikri and made it his capital.",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "GRADUATION • UP History",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "Mughal UP",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - History of UP",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_en_004",
+      "question": "The Chauri Chaura incident of 1922 took place in which present district of Uttar Pradesh?",
+      "options": [
+        "Gorakhpur",
+        "Lucknow",
+        "Kanpur",
+        "Meerut"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chauri Chaura is in Gorakhpur district.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • Freedom Struggle",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "Freedom Movement",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - Modern History",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_en_005",
+      "question": "Who led the 1857 revolt in Lucknow?",
+      "options": [
+        "Rani Lakshmibai",
+        "Begum Hazrat Mahal",
+        "Nana Saheb",
+        "Kunwar Singh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Begum Hazrat Mahal led the revolt in Lucknow.",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "GRADUATION • 1857 Revolt",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "1857 Revolt",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - Modern History",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_hi_002",
+      "question": "कन्नौज किस प्राचीन साम्राज्य की राजधानी के रूप में प्रसिद्ध रहा?",
+      "options": [
+        "मौर्य",
+        "गुप्त",
+        "हर्षवर्धन का साम्राज्य",
+        "चोल"
+      ],
+      "correctIndex": 2,
+      "explanation": "हर्षवर्धन ने कन्नौज को अपनी राजधानी बनाया था।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • UP History",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "Ancient UP",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - History of UP",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_hi_003",
+      "question": "झांसी की रानी लक्ष्मीबाई का मूल नाम क्या था?",
+      "options": [
+        "मणिकर्णिका",
+        "अहिल्याबाई",
+        "ताराबाई",
+        "दुर्गावती"
+      ],
+      "correctIndex": 0,
+      "explanation": "रानी लक्ष्मीबाई का मूल नाम मणिकर्णिका था।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • 1857 Revolt",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "1857 Revolt",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - Modern History",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_hi_004",
+      "question": "प्रयागराज में आयोजित प्रसिद्ध कुंभ मेला किस संगम पर होता है?",
+      "options": [
+        "गंगा-यमुना-सरस्वती",
+        "गंगा-घाघरा",
+        "यमुना-चंबल",
+        "गंगा-गोमती"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रयागराज में गंगा, यमुना और सरस्वती के संगम पर कुंभ होता है।",
+      "category": "state_psc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "GRADUATION • UP Culture",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "Culture",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - Culture of UP",
+      "verified": true
+    },
+    {
+      "id": "up_gk_his_hi_005",
+      "question": "उत्तर प्रदेश का गठन संयुक्त प्रांत के नाम परिवर्तन से किस वर्ष हुआ?",
+      "options": [
+        "1947",
+        "1950",
+        "1956",
+        "1960"
+      ],
+      "correctIndex": 1,
+      "explanation": "24 जनवरी 1950 को संयुक्त प्रांत का नाम उत्तर प्रदेश हुआ।",
+      "category": "state_psc",
+      "difficulty": "Medium",
+      "language": "hi",
+      "examTag": "GRADUATION • UP History",
+      "examIds": [
+        "uppsc_pcs",
+        "uppsc_ro_aro",
+        "up_police_si",
+        "upsssc_pet"
+      ],
+      "subjectId": "up_gk",
+      "chapterId": "up_gk_his",
+      "topic": "State Formation",
+      "level": "Graduation",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "UPPSC Official Syllabus - History of UP",
       "verified": true
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "notes": [
     {
       "id": "note_20261227_1",
@@ -105,6 +105,22 @@
       "type": "Short Note",
       "language": "English",
       "content": "• Tropic of Cancer (23.5°N) passes through 8 Indian states\n• West to east: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram\n• Trick: 'GRMCJ WTM' — Gujarat-Rajasthan-MP-Chhattisgarh-Jharkhand-West Bengal-Tripura-Mizoram\n• It passes closest to Mahi river (crosses it twice) in MP/Gujarat region\n• Standard meridian 82.5°E and Tropic of Cancer intersect in Chhattisgarh (near Surajpur)"
+    },
+    {
+      "id": "note_20270102_1",
+      "title": "Polity — पाँच रिट (Writs) एक नज़र में",
+      "subject": "Polity",
+      "type": "One-Liner",
+      "language": "Hindi",
+      "content": "• बंदी प्रत्यक्षीकरण (Habeas Corpus) — अवैध हिरासत से मुक्ति\n• परमादेश (Mandamus) — कर्तव्य पालन का आदेश\n• प्रतिषेध (Prohibition) — निचली अदालत को अधिकार-क्षेत्र से बाहर जाने से रोकना\n• उत्प्रेषण (Certiorari) — निचली अदालत का आदेश रद्द करना\n• अधिकार पृच्छा (Quo Warranto) — पद धारण करने के अधिकार की जाँच\n• उच्चतम न्यायालय अनुच्छेद 32 और उच्च न्यायालय अनुच्छेद 226 के तहत रिट जारी करते हैं।"
+    },
+    {
+      "id": "note_20270102_2",
+      "title": "Maths — Percentage Trick for SSC/Banking",
+      "subject": "Maths",
+      "type": "Trick",
+      "language": "English",
+      "content": "• x% of y = y% of x (swap trick): 16% of 25 = 25% of 16 = 4\n• Increase by 20% then decrease by 20% = net 4% decrease\n• Successive change a% and b% = a + b + ab/100\n• If price rises by 25%, consumption must fall by 20% to keep expense same: 25/(100+25)×100"
     }
   ]
 }

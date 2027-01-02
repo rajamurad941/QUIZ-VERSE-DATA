@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "questions": [
     {
       "id": "ca_hi_20261227_1",
@@ -3201,6 +3201,582 @@
       ],
       "correctIndex": 0,
       "explanation": "भारतीय थल सेना का आदर्श वाक्य 'सेवा परमो धर्मः' है; 'नभः स्पृशं दीप्तम्' वायु सेना का और 'शं नो वरुणः' नौसेना का है।"
+    },
+    {
+      "id": "ca_en_20270102_1",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "India CA",
+      "question": "Under the 21st Rozgar Mela announced on 1 January 2027, how many appointment letters were to be distributed?",
+      "options": [
+        "51,000",
+        "61,000",
+        "71,000+",
+        "1,01,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "More than 71,000 appointment letters were to be distributed under the 21st Rozgar Mela."
+    },
+    {
+      "id": "ca_hi_20270102_1",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "दिसंबर 2026 में भारत का सकल GST संग्रह कितना रहा?",
+      "options": [
+        "₹1.74 लाख करोड़",
+        "₹1.98 लाख करोड़",
+        "₹2.16 लाख करोड़",
+        "₹2.40 लाख करोड़"
+      ],
+      "correctIndex": 2,
+      "explanation": "दिसंबर 2026 में सकल GST संग्रह ₹2,16,363 करोड़ अर्थात लगभग ₹2.16 लाख करोड़ रहा।"
+    },
+    {
+      "id": "ca_en_20270102_2",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "India CA",
+      "question": "Pariksha Pe Charcha 2027 is which edition of the programme?",
+      "options": [
+        "8th",
+        "9th",
+        "10th",
+        "12th"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pariksha Pe Charcha 2027 is the tenth edition."
+    },
+    {
+      "id": "ca_hi_20270102_2",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "SAJAG डैशबोर्ड किससे संबंधित है?",
+      "options": [
+        "राष्ट्रीय उपभोक्ता हेल्पलाइन शिकायतें",
+        "किसान मौसम सलाह",
+        "रेल टिकट बुकिंग",
+        "पासपोर्ट सेवा"
+      ],
+      "correctIndex": 0,
+      "explanation": "SAJAG राष्ट्रीय उपभोक्ता हेल्पलाइन पर मिली शिकायतों के विश्लेषण के लिए है।"
+    },
+    {
+      "id": "ca_en_20270102_3",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "Appointments",
+      "question": "Who took charge as Chairman of the Central Board of Direct Taxes on 1 January 2027?",
+      "options": [
+        "Sunil Kumar Singh",
+        "Sanjay Malhotra",
+        "Tuhin Kanta Pandey",
+        "Ajay Seth"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sunil Kumar Singh took charge as CBDT Chairman on 1 January 2027."
+    },
+    {
+      "id": "ca_hi_20270102_3",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "दिसंबर 2026 में भारत का कोयला प्रेषण कितना रहा?",
+      "options": [
+        "84.95 मिलियन टन",
+        "94.95 मिलियन टन",
+        "104.95 मिलियन टन",
+        "114.95 मिलियन टन"
+      ],
+      "correctIndex": 2,
+      "explanation": "दिसंबर 2026 में कोयला प्रेषण 104.95 मिलियन टन रहा।"
+    },
+    {
+      "id": "ca_en_20270102_4",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "Economy CA",
+      "question": "Customs duty exemption on cotton imports was extended till which date?",
+      "options": [
+        "31 March 2027",
+        "30 June 2027",
+        "30 September 2027",
+        "31 December 2027"
+      ],
+      "correctIndex": 1,
+      "explanation": "The exemption was extended until 30 June 2027."
+    },
+    {
+      "id": "ca_hi_20270102_4",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Defence CA",
+      "question": "1 जनवरी 2027 को भारत-पाकिस्तान परमाणु प्रतिष्ठानों की सूची का आदान-प्रदान कितनीवीं बार हुआ?",
+      "options": [
+        "30वीं",
+        "33वीं",
+        "36वीं",
+        "40वीं"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह 36वां लगातार आदान-प्रदान था, पहला 1 जनवरी 1992 को हुआ था।"
+    },
+    {
+      "id": "ca_en_20270102_5",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "India CA",
+      "question": "The 19th Pravasi Bharatiya Divas Convention in January 2027 will be held in which city?",
+      "options": [
+        "Varanasi",
+        "Kolkata",
+        "Indore",
+        "Bhubaneswar"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 19th Pravasi Bharatiya Divas Convention will be held in Kolkata."
+    },
+    {
+      "id": "ca_hi_20270102_5",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "ब्रिटेन में तंबाकू बिक्री प्रतिबंध किस तिथि को या उसके बाद जन्मे लोगों पर लागू हुआ?",
+      "options": [
+        "1 जनवरी 2005",
+        "1 जनवरी 2007",
+        "1 जनवरी 2009",
+        "1 जनवरी 2011"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रतिबंध 1 जनवरी 2009 को या उसके बाद जन्मे लोगों पर लागू है।"
+    },
+    {
+      "id": "ca_en_20270102_6",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "Which country took over the chairmanship of OSCE for 2027?",
+      "options": [
+        "Switzerland",
+        "Norway",
+        "Finland",
+        "Austria"
+      ],
+      "correctIndex": 1,
+      "explanation": "Norway took over the OSCE chairmanship for 2027."
+    },
+    {
+      "id": "ca_hi_20270102_6",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "World CA",
+      "question": "यूरोपीय संघ ने 1 जनवरी 2027 से किस देश के LNG आयात पर पूर्ण प्रतिबंध लागू किया?",
+      "options": [
+        "कतर",
+        "नॉर्वे",
+        "रूस",
+        "अल्जीरिया"
+      ],
+      "correctIndex": 2,
+      "explanation": "EU ने रूसी LNG आयात पर पूर्ण प्रतिबंध लागू किया।"
+    },
+    {
+      "id": "ca_en_20270102_7",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "Bihar CA / BPSC",
+      "question": "The ADB loan signed on 1 January 2027 will upgrade how many kilometres of major district roads in Bihar?",
+      "options": [
+        "125 km",
+        "175 km",
+        "225 km",
+        "325 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "The loan will upgrade and widen 225 km of major district roads in Bihar."
+    },
+    {
+      "id": "ca_hi_20270102_7",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "Bihar CA / BPSC",
+      "question": "बिहार में PPP मॉडल के तहत कितने ब्राउनफील्ड मेडिकल कॉलेज चलाने को मंजूरी मिली?",
+      "options": [
+        "10",
+        "12",
+        "16",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "बिहार में 16 ब्राउनफील्ड मेडिकल कॉलेज PPP मॉडल पर चलाने को मंजूरी मिली।"
+    },
+    {
+      "id": "ca_en_20270102_8",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "State CA",
+      "question": "Five cheetah cubs were born on New Year's Day 2027 at which national park?",
+      "options": [
+        "Ranthambore",
+        "Kuno",
+        "Bandhavgarh",
+        "Gir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Five cubs were born at Kuno National Park in Madhya Pradesh."
+    },
+    {
+      "id": "ca_hi_20270102_8",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "State CA",
+      "question": "मोढेरा सूर्य मंदिर किस राज्य में स्थित है, जिसके 1,000 वर्ष मनाए गए?",
+      "options": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "गुजरात",
+        "ओडिशा"
+      ],
+      "correctIndex": 2,
+      "explanation": "मोढेरा सूर्य मंदिर गुजरात में स्थित है।"
+    },
+    {
+      "id": "ca_en_20270102_9",
+      "category": "current_affairs",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "Tamil Nadu sanctioned how much for Pongal bonus and gifts in January 2027?",
+      "options": [
+        "Rs 82.26 crore",
+        "Rs 122.26 crore",
+        "Rs 182.26 crore",
+        "Rs 282.26 crore"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tamil Nadu sanctioned Rs 182.26 crore for Pongal bonus and gifts."
+    },
+    {
+      "id": "ca_hi_20270102_9",
+      "category": "current_affairs",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "State CA",
+      "question": "राष्ट्रपति मुर्मू ने 1 जनवरी 2027 को ओडिशा में कौन-सी नई दैनिक एक्सप्रेस ट्रेन हरी झंडी दिखाकर रवाना की?",
+      "options": [
+        "बदामपहाड़-पुरी एक्सप्रेस",
+        "पुरी-हावड़ा एक्सप्रेस",
+        "भुवनेश्वर-दिल्ली एक्सप्रेस",
+        "कटक-रांची एक्सप्रेस"
+      ],
+      "correctIndex": 0,
+      "explanation": "बदामपहाड़ और पुरी के बीच नई दैनिक एक्सप्रेस ट्रेन रवाना की गई।"
+    },
+    {
+      "id": "ssc_en_20270102_1",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "SSC CGL",
+      "question": "What is the average of first 10 natural numbers?",
+      "options": [
+        "5",
+        "5.5",
+        "6",
+        "6.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sum 1 to 10 is 55, average is 5.5."
+    },
+    {
+      "id": "ssc_hi_20270102_1",
+      "category": "ssc",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "SSC GD",
+      "question": "√625 का मान क्या है?",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "35"
+      ],
+      "correctIndex": 2,
+      "explanation": "25 × 25 = 625, इसलिए √625 = 25 है।"
+    },
+    {
+      "id": "ssc_en_20270102_2",
+      "category": "ssc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "SSC CGL",
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mars is known as the Red Planet."
+    },
+    {
+      "id": "railways_hi_20270102_1",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "RRB NTPC",
+      "question": "पश्चिम रेलवे (Western Railway) का मुख्यालय कहाँ है?",
+      "options": [
+        "चर्चगेट, मुंबई",
+        "हावड़ा",
+        "चेन्नई",
+        "सिकंदराबाद"
+      ],
+      "correctIndex": 0,
+      "explanation": "पश्चिम रेलवे का मुख्यालय चर्चगेट, मुंबई में है।"
+    },
+    {
+      "id": "railways_en_20270102_1",
+      "category": "railways",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "RRB NTPC",
+      "question": "The first Shatabdi Express in India ran between New Delhi and which city?",
+      "options": [
+        "Lucknow",
+        "Bhopal",
+        "Jaipur",
+        "Chandigarh"
+      ],
+      "correctIndex": 1,
+      "explanation": "The first Shatabdi Express ran between New Delhi and Bhopal in 1988."
+    },
+    {
+      "id": "railways_hi_20270102_2",
+      "category": "railways",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "RRB Group D",
+      "question": "भारतीय रेलवे में 'रेल बजट' को आम बजट में किस वर्ष मिलाया गया?",
+      "options": [
+        "2014",
+        "2016",
+        "2017",
+        "2020"
+      ],
+      "correctIndex": 2,
+      "explanation": "रेल बजट को 2017-18 से आम बजट में मिला दिया गया।"
+    },
+    {
+      "id": "upsc_en_20270102_1",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "The 73rd Constitutional Amendment Act is related to which subject?",
+      "options": [
+        "Municipalities",
+        "Panchayati Raj",
+        "Cooperative Societies",
+        "Tribunals"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 73rd Amendment gave constitutional status to Panchayati Raj institutions."
+    },
+    {
+      "id": "upsc_hi_20270102_1",
+      "category": "upsc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "UPSC Prelims",
+      "question": "निर्वाचन आयोग का उल्लेख संविधान के किस अनुच्छेद में है?",
+      "options": [
+        "अनुच्छेद 312",
+        "अनुच्छेद 324",
+        "अनुच्छेद 338",
+        "अनुच्छेद 352"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुच्छेद 324 में निर्वाचन आयोग का प्रावधान है।"
+    },
+    {
+      "id": "upsc_en_20270102_2",
+      "category": "upsc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "UPSC Prelims",
+      "question": "Fundamental Duties are contained in which Article of the Constitution?",
+      "options": [
+        "Article 19",
+        "Article 21",
+        "Article 51A",
+        "Article 370"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fundamental Duties are in Article 51A."
+    },
+    {
+      "id": "banking_en_20270102_1",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "IBPS PO",
+      "question": "The headquarters of the Reserve Bank of India is located at:",
+      "options": [
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
+      ],
+      "correctIndex": 1,
+      "explanation": "RBI headquarters is in Mumbai."
+    },
+    {
+      "id": "banking_hi_20270102_1",
+      "category": "banking",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "IBPS Clerk",
+      "question": "बैंक जमा बीमा के तहत प्रति जमाकर्ता अधिकतम बीमित राशि कितनी है?",
+      "options": [
+        "₹1 लाख",
+        "₹2 लाख",
+        "₹5 लाख",
+        "₹10 लाख"
+      ],
+      "correctIndex": 2,
+      "explanation": "DICGC के तहत प्रति जमाकर्ता अधिकतम ₹5 लाख तक जमा बीमित है।"
+    },
+    {
+      "id": "banking_en_20270102_2",
+      "category": "banking",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "SBI PO",
+      "question": "MUDRA in Pradhan Mantri MUDRA Yojana stands for:",
+      "options": [
+        "Micro Units Development and Refinance Agency",
+        "Medium Units Development and Rural Agency",
+        "Micro Urban Development and Refinance Authority",
+        "Mutual Units Development and Refinance Agency"
+      ],
+      "correctIndex": 0,
+      "explanation": "MUDRA means Micro Units Development and Refinance Agency."
+    },
+    {
+      "id": "state_psc_en_20270102_1",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "State PSC",
+      "question": "What is the capital of Madhya Pradesh?",
+      "options": [
+        "Indore",
+        "Bhopal",
+        "Jabalpur",
+        "Gwalior"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bhopal is the capital of Madhya Pradesh."
+    },
+    {
+      "id": "state_psc_hi_20270102_1",
+      "category": "state_psc",
+      "language": "Hindi",
+      "difficulty": "Medium",
+      "examTag": "JPSC",
+      "question": "झारखंड राज्य का गठन किस तिथि को हुआ था?",
+      "options": [
+        "1 नवंबर 2000",
+        "9 नवंबर 2000",
+        "15 नवंबर 2000",
+        "26 जनवरी 2001"
+      ],
+      "correctIndex": 2,
+      "explanation": "झारखंड का गठन 15 नवंबर 2000 को हुआ था।"
+    },
+    {
+      "id": "state_psc_en_20270102_2",
+      "category": "state_psc",
+      "language": "English",
+      "difficulty": "Easy",
+      "examTag": "CGPSC",
+      "question": "Raipur is the capital of which state?",
+      "options": [
+        "Jharkhand",
+        "Chhattisgarh",
+        "Odisha",
+        "Telangana"
+      ],
+      "correctIndex": 1,
+      "explanation": "Raipur is the capital of Chhattisgarh."
+    },
+    {
+      "id": "defence_hi_20270102_1",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "NDA / CDS",
+      "question": "भारतीय नौसेना का आदर्श वाक्य क्या है?",
+      "options": [
+        "शं नो वरुणः",
+        "नभः स्पृशं दीप्तम्",
+        "सेवा परमो धर्मः",
+        "बलस्य मूलं विज्ञानम्"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारतीय नौसेना का आदर्श वाक्य 'शं नो वरुणः' है।"
+    },
+    {
+      "id": "defence_en_20270102_1",
+      "category": "defence",
+      "language": "English",
+      "difficulty": "Medium",
+      "examTag": "NDA / CDS",
+      "question": "Who was the first recipient of the Param Vir Chakra?",
+      "options": [
+        "Major Somnath Sharma",
+        "Captain Vikram Batra",
+        "Lieutenant Arun Khetarpal",
+        "Major Dhyan Chand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Major Somnath Sharma was the first Param Vir Chakra recipient."
+    },
+    {
+      "id": "defence_hi_20270102_2",
+      "category": "defence",
+      "language": "Hindi",
+      "difficulty": "Easy",
+      "examTag": "Agniveer",
+      "question": "भारतीय वायु सेना का मुख्यालय कहाँ स्थित है?",
+      "options": [
+        "मुंबई",
+        "नई दिल्ली",
+        "बेंगलुरु",
+        "हैदराबाद"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारतीय वायु सेना का मुख्यालय नई दिल्ली में है।"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "subjectId": "maths",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-02",
   "questions": [
     {
       "id": "mth_arith_en_001",
@@ -223,6 +223,246 @@
       "level": "Graduation",
       "sourceType": "Official Syllabus Original MCQ",
       "sourceRef": "SSC CGL Official Syllabus - Trigonometry",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_en_003",
+      "question": "What is 20% of 350?",
+      "options": [
+        "50",
+        "60",
+        "70",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "20% of 350 = 70.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Percentage",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Percentage",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_en_004",
+      "question": "The average of 12, 18 and 24 is:",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "22"
+      ],
+      "correctIndex": 1,
+      "explanation": "(12+18+24)/3 = 54/3 = 18.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Average",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Average",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_en_005",
+      "question": "If a number is increased by 10% to become 550, the original number is:",
+      "options": [
+        "480",
+        "500",
+        "520",
+        "540"
+      ],
+      "correctIndex": 1,
+      "explanation": "Original = 550/1.10 = 500.",
+      "category": "ssc",
+      "difficulty": "Medium",
+      "language": "en",
+      "examTag": "10TH • Percentage",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Percentage",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_en_006",
+      "question": "Ratio 45:60 in simplest form is:",
+      "options": [
+        "2:3",
+        "3:4",
+        "4:5",
+        "5:6"
+      ],
+      "correctIndex": 1,
+      "explanation": "45:60 divided by 15 gives 3:4.",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "en",
+      "examTag": "10TH • Ratio",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Ratio",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_hi_003",
+      "question": "किसी संख्या का 30% यदि 90 है, तो संख्या क्या है?",
+      "options": [
+        "270",
+        "300",
+        "330",
+        "360"
+      ],
+      "correctIndex": 1,
+      "explanation": "संख्या = 90 × 100/30 = 300।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Percentage",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Percentage",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_hi_004",
+      "question": "5, 10, 15, 20 का औसत क्या है?",
+      "options": [
+        "10",
+        "12.5",
+        "15",
+        "17.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "योग 50 है, औसत = 50/4 = 12.5।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Average",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Average",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_hi_005",
+      "question": "₹2,000 पर 5% वार्षिक साधारण ब्याज से 3 वर्ष का ब्याज कितना होगा?",
+      "options": [
+        "₹200",
+        "₹250",
+        "₹300",
+        "₹350"
+      ],
+      "correctIndex": 2,
+      "explanation": "ब्याज = 2000×5×3/100 = ₹300।",
+      "category": "banking",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Simple Interest",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Simple Interest",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
+      "verified": true
+    },
+    {
+      "id": "mth_arith_hi_006",
+      "question": "एक वस्तु ₹600 में खरीदकर ₹720 में बेची गई। लाभ प्रतिशत कितना है?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "लाभ ₹120 है, लाभ% = 120/600×100 = 20%।",
+      "category": "ssc",
+      "difficulty": "Easy",
+      "language": "hi",
+      "examTag": "10TH • Profit and Loss",
+      "examIds": [
+        "ssc_cgl",
+        "ssc_chsl",
+        "rrb_ntpc",
+        "ibps_clerk",
+        "up_police_constable"
+      ],
+      "subjectId": "maths",
+      "chapterId": "mth_arith",
+      "topic": "Profit Loss",
+      "level": "10th",
+      "sourceType": "Official Syllabus Original MCQ",
+      "sourceRef": "SSC Official Syllabus - Quantitative Aptitude Arithmetic",
       "verified": true
     }
   ]
